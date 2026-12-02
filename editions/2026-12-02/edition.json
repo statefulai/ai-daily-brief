@@ -1,0 +1,366 @@
+{
+  "schema_version": "1",
+  "edition_id": "2026-12-02",
+  "timezone": "Asia/Shanghai",
+  "cutoff_at": "2026-12-02T08:00:00+08:00",
+  "generated_at": "2026-12-02T14:07:58.269704+08:00",
+  "attempt": 1,
+  "status": "published_candidate",
+  "sources": [
+    {
+      "id": "hackernews",
+      "status": "success",
+      "item_count": 30,
+      "error": null
+    },
+    {
+      "id": "github_trending",
+      "status": "success",
+      "item_count": 1,
+      "error": null
+    },
+    {
+      "id": "huggingface",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "hf_papers",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "openai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "anthropic",
+      "status": "success",
+      "item_count": 24,
+      "error": null
+    },
+    {
+      "id": "anthropic_news",
+      "status": "success",
+      "item_count": 26,
+      "error": null
+    },
+    {
+      "id": "google_ai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "huggingface_blog",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "github",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "theverge",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "techcrunch",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "jiqizhixin",
+      "status": "skipped",
+      "item_count": 0,
+      "error": null
+    },
+    {
+      "id": "arxiv_ai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "mistral",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "xai",
+      "status": "success",
+      "item_count": 3,
+      "error": null
+    },
+    {
+      "id": "deepseek",
+      "status": "success",
+      "item_count": 3,
+      "error": null
+    },
+    {
+      "id": "ms_ai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "parliament",
+      "status": "skipped",
+      "item_count": 0,
+      "error": null
+    },
+    {
+      "id": "ruanyf_weekly",
+      "status": "success",
+      "item_count": 20,
+      "error": null
+    },
+    {
+      "id": "reddit",
+      "status": "failed",
+      "item_count": 0,
+      "error": "Reddit failed: r/LocalLLaMA: HTTP 404"
+    }
+  ],
+  "events": [
+    {
+      "id": "amazon-ergo",
+      "placement": "lead",
+      "window": "in_window",
+      "title": "亚马逊发布开源权重模型 Ergo",
+      "kicker": "模型 · 亚马逊",
+      "facts": [
+        "About Amazon 页面 Introducing Amazon Ergo 的 datePublished 是 2026-12-01T17:45:05.191Z。正文写 Today we are introducing Amazon Ergo。",
+        "Ergo 是混合专家模型，总参数 1.1 万亿，每个 token 使用 550 亿参数。",
+        "同一页写，Ergo 在 Amazon Bedrock 上由 Trainium3 提供，输出超过每秒 400 token，价格为每百万输入 token 1 美元、每百万输出 token 3 美元。",
+        "Turbo 跑在 Trainium3SR 上，输出每秒 2200 token。页面写该模式是 limited preview。模型卡写价格稍后公布。",
+        "模型卡写缓存输入价为每百万 token 0.03 美元，并写 Bedrock 上 zero data retention：不存储提示和输出，也不用于训练。",
+        "模型卡的 Release date 是 December 1, 2026。Hugging Face 提交 Amazon Ergo release 的时间是 2026-12-01T17:33:36.000Z。MXFP4 仓库下载体积 626 GB。",
+        "许可证允许免费运行、微调、修改、再分发，并放进商业产品，但要遵守可接受使用政策。",
+        "模型卡列出 DeepSWE 74.2%、FrontierSWE v2 31.5、Terminal-Bench 4.0 46.2%。未标独立榜单的格子是亚马逊自己跑的。",
+        "发布页写 Ergo will be available in Kiro today。自托管或微调的部署由客户自己做安全和数据防护。"
+      ],
+      "conditions": [
+        "Turbo 模式是有限预览，价格未公布。",
+        "商业使用要遵守 Amazon Ergo Open-Weights License 的可接受使用政策。"
+      ],
+      "background": [
+        "仓库对象的 createdAt 是 2026-11-23。发布提交和公告日期都在 12 月 1 日。本期按公告和这次提交记为发布。"
+      ],
+      "sources": [
+        {
+          "label": "About Amazon",
+          "url": "https://www.aboutamazon.com/amazon-ergo",
+          "kind": "primary",
+          "published_at": "2026-12-01T17:45:05.191Z",
+          "verified": true,
+          "note": "核验说明（About Amazon）：datePublished 是 2026-12-01T17:45:05.191Z。1.1 万亿参数、550 亿活跃参数、Bedrock 上超过每秒 400 token、输入 1 美元和输出 3 美元每百万 token、Turbo 每秒 2200 token 且为 limited preview，均取自该页。"
+        },
+        {
+          "label": "Hugging Face",
+          "url": "https://huggingface.co/Amazon-FMR/Ergo",
+          "kind": "secondary",
+          "published_at": "2026-12-01T17:33:36.000Z",
+          "verified": true,
+          "note": "核验说明（Hugging Face）：模型卡 Release date 写 December 1, 2026。提交 Amazon Ergo release 的时间是 2026-12-01T17:33:36.000Z。缓存输入 0.03 美元、626 GB、三组编程分数和许可证范围取自模型卡。"
+        }
+      ],
+      "lede": "亚马逊发布开源权重模型 Ergo，面向编程和长任务。总参数 1.1 万亿，每个 token 只用 550 亿。Bedrock 上用 Trainium3，输出超过每秒 400 token，输入每百万 1 美元，输出每百万 3 美元。",
+      "caveat": "Turbo 每秒 2200 token 仍是有限预览，价格未公布。"
+    },
+    {
+      "id": "openai-aws-daybreak",
+      "placement": "story",
+      "window": "in_window",
+      "title": "OpenAI 把网络安全模型接到 Amazon Bedrock",
+      "kicker": "产品 · OpenAI",
+      "facts": [
+        "OpenAI 页面标题是 OpenAI and AWS expand partnership at re:Invent。可见日期是 December 1, 2026，页面没有钟点。",
+        "符合条件的 AWS 客户现在可以通过 Daybreak Red 使用 GPT-6 Cyber，通过 Daybreak Blue 使用 GPT-6 Sol 和 GPT-6 Luna。",
+        "GPT-6.2 Cyber 写的是即将进入 Bedrock，还不能用。Amazon Bedrock Managed Agents for OpenAI 处于 public preview。",
+        "OpenAI 出资的 AWS 额度总额最高 2500 万美元，面向关键服务行业里符合条件的客户。每个符合条件的客户 5 万美元，用于 Bedrock 上符合条件的 Daybreak 模型，2027 年 3 月 31 日到期。",
+        "页面举例说摩根大通在 Bedrock 上用这些网络安全模型做红队和渗透测试。"
+      ],
+      "conditions": [
+        "GPT-6.2 Cyber 尚未在 Bedrock 提供。",
+        "额度有行业和资格限制，不是对所有 AWS 账户开放。"
+      ],
+      "background": [
+        "11 月 6 日已出刊期次写过 GPT-6 Cyber 发布。这次新的事实是 Bedrock 上的 Daybreak 入口和额度。"
+      ],
+      "sources": [
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com/index/openai-aws-reinvent-2026",
+          "kind": "primary",
+          "published_at": null,
+          "verified": true,
+          "note": "核验说明（OpenAI）：页面可见日期是 December 1, 2026，没有钟点。RSS 将该条留在窗口内。额度、模型名单和 Managed Agents 的预览状态取自该页。"
+        }
+      ],
+      "lede": "OpenAI 把 GPT-6 Cyber、Sol 和 Luna 接到 Bedrock 的 Daybreak。符合条件的 AWS 客户现在可以用它们做攻防测试。另有最高 2500 万美元额度，每户 5 万美元，用到 2027 年 3 月 31 日。",
+      "caveat": "额度只给符合条件的关键服务行业客户。"
+    },
+    {
+      "id": "dr-tulu-2",
+      "placement": "story",
+      "window": "in_window",
+      "title": "Ai2 放出 40 亿参数的 DR Tulu 2",
+      "kicker": "开源 · 研究",
+      "facts": [
+        "Hugging Face 上 Ai2 文章的 datePublished 是 2026-12-01T15:56:55.200Z。文章写发布 DR Tulu 2，以及用来自动构造模拟训练环境的 DR-Anything。",
+        "DR-Tulu2-4B 为 40 亿参数，没有蒸馏。文章写它在 10 个开放深度研究基准的 9 个上达到开放代理的新高。",
+        "对照是带页面摘要器的 Tongyi DeepResearch，十项平均高 9.7 分，范围包括一般网页、金融和科学研究。",
+        "同时放出权重、方法、DR-Anything 训练设施和模拟环境。文章称这是 Beyond the Model 系列当周的第二次发布。"
+      ],
+      "conditions": [
+        "9.7 分和 9/10 的领先都是 Ai2 的自报，本期没有复跑。"
+      ],
+      "background": [],
+      "sources": [
+        {
+          "label": "Hugging Face",
+          "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+          "kind": "primary",
+          "published_at": "2026-12-01T15:56:55.200Z",
+          "verified": true,
+          "note": "核验说明（Hugging Face）：datePublished 是 2026-12-01T15:56:55.200Z。40 亿参数、9/10 基准、相对 Tongyi DeepResearch 平均高 9.7 分，以及权重和 DR-Anything 一并公开，取自该文。"
+        }
+      ],
+      "lede": "Ai2 放出 DR Tulu 2 和配套的 DR-Anything。模型 40 亿参数，没有蒸馏。作者写它在 10 项开放研究基准里的 9 项上领先，平均高出 Tongyi DeepResearch 9.7 分。",
+      "caveat": "9.7 分是作者自己的十项平均，不是独立复测。"
+    },
+    {
+      "id": "voxtral-transcribe-3",
+      "placement": "story",
+      "window": "in_window",
+      "title": "Mistral 说明 Voxtral Transcribe 3，语言扩到 53 种",
+      "kicker": "模型 · Mistral",
+      "facts": [
+        "Mistral 文章 Voxtral Transcribe 3: Under the hood 的 datePublished 是 2026-12-01T12:00:23.000Z。",
+        "前代支持 9 种和 13 种语言，Transcribe 3 扩到 53 种，其中 22 种是欧盟官方语言。",
+        "Mini 基于 Ministral 3B，单段音频最长 60 分钟，价格 0.003 美元每分钟。Small 基于 Mistral Small 4。",
+        "Small 在 Switchboard 上的 cpWER 为 6.6%，是文中的自报结果。实时版 Mini 的延迟可设 80 到 1200 毫秒，另有一档 2400 毫秒，作者建议默认 480 毫秒。",
+        "多语种归一化工具随文开源。本期没有调用转写 API。"
+      ],
+      "conditions": [
+        "规格和价格来自 Mistral 的技术说明，不是第三方复测。"
+      ],
+      "background": [],
+      "sources": [
+        {
+          "label": "Mistral",
+          "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
+          "kind": "primary",
+          "published_at": "2026-12-01T12:00:23.000Z",
+          "verified": true,
+          "note": "核验说明（Mistral）：datePublished 是 2026-12-01T12:00:23.000Z。53 种语言、Mini 每分钟 0.003 美元、60 分钟上限，以及 Switchboard cpWER 6.6%，取自该文。"
+        }
+      ],
+      "lede": "Mistral 说明 Voxtral Transcribe 3。支持语言扩到 53 种。Mini 版最长 60 分钟，价格每分钟 0.003 美元。Small 版在 Switchboard 上的 cpWER 是 6.6%。",
+      "caveat": "6.6% 是 Mistral 自己测的，本期没有复测。"
+    },
+    {
+      "id": "claude-apple-watch",
+      "placement": "story",
+      "window": "in_window",
+      "title": "Claude 的 Apple Watch 应用已经可用",
+      "kicker": "产品 · Anthropic",
+      "facts": [
+        "帮助页写 Claude for Apple Watch 覆盖 Free、Pro、Max、Ultra、Team 和 Enterprise。Enterprise 上线时默认关闭，所有者可以打开。",
+        "不适用于 Claude for Intune，也不适用于启用 HIPAA、客户管理加密密钥、FERPA，或关闭 Chat 的组织。",
+        "需要 watchOS 26 或更新版本，以及配对 iPhone 上的最新 Claude for iOS。手表在 Wi-Fi 或蜂窝下可以离开手机使用。大约每 14 天需要手机在附近重新登录。",
+        "位置、日历和提醒只有 Allow once 和 Decline。Team 和 Enterprise 没有位置。",
+        "TechCrunch 的 datePublished 是 2026-12-01T23:25:16+00:00，文中链接指向这份帮助页。帮助页本身没有发布时间。"
+      ],
+      "conditions": [
+        "Enterprise 默认关闭。Intune、HIPAA、CMEK、FERPA 和关闭 Chat 的组织不可用。"
+      ],
+      "background": [],
+      "sources": [
+        {
+          "label": "Anthropic",
+          "url": "https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch",
+          "kind": "primary",
+          "published_at": null,
+          "verified": true,
+          "note": "核验说明（Anthropic）：帮助页确认免费档可用、watchOS 26、企业版默认关闭，以及 HIPAA、CMEK、FERPA 和 Intune 的排除范围。页面没有发布时间。"
+        },
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+          "kind": "secondary",
+          "published_at": "2026-12-01T23:25:16+00:00",
+          "verified": true,
+          "note": "核验说明（TechCrunch）：datePublished 是 2026-12-01T23:25:16+00:00。文章把规格指向 Anthropic 帮助页。窗口内的时间取自这篇。"
+        }
+      ],
+      "lede": "Anthropic 的帮助页写，Apple Watch 上的 Claude 已经开放，免费方案也包含。需要 watchOS 26，以及配对 iPhone 里的最新 Claude。企业方案默认是关的。",
+      "caveat": "企业版默认关闭。HIPAA、CMEK、FERPA 组织不能用。"
+    },
+    {
+      "id": "kyber-galaxy",
+      "placement": "story",
+      "window": "in_window",
+      "title": "英伟达公布与 SpaceX 合作的 Kyber Galaxy",
+      "kicker": "行业 · 算力",
+      "facts": [
+        "英伟达新闻室页面可见日期是 December 1, 2026，没有钟点。标题是 NVIDIA Launches Vera Rubin NVL72 Space Computing Platform in Partnership With SpaceX。正文写 NVIDIA today announced Kyber Galaxy，并写它与 SpaceX 共同设计。",
+        "同一页写，Kyber Galaxy 连接 72 块 NVIDIA Rubin GPU 和 36 颗 NVIDIA Vera CPU，算力密度与地面对应机型相同，体积是三分之一，无缆，并具备辐射耐受。液体冷却回路和可展开散热器把热排到真空。",
+        "新闻稿末尾写，文中许多产品和功能仍处于不同阶段，将在可用时提供，不构成承诺。",
+        "The Verge 的 datePublished 是 2026-12-01T14:55:32+00:00。第一套计划 2027 年发射的说法标注来自 CNBC，新闻室页面没有写出发射年份。",
+        "TechCrunch 的 datePublished 是 2026-12-01T21:31:12+00:00，并写功耗约 220 千瓦。标题里每年 190 亿美元是按市场研究把单台芯片约 400 万美元乘到星座规模，不是英伟达或 SpaceX 的报价。"
+      ],
+      "conditions": [
+        "新闻稿写这些功能何时提供仍可能变化，不构成交付承诺。",
+        "2027 年发射来自 The Verge 对 CNBC 的转述，不是新闻室页面上的日期。"
+      ],
+      "background": [
+        "72 块 GPU、36 颗 CPU 和三分之一体积取自英伟达新闻室。The Verge 与 TechCrunch 的数量与此一致。"
+      ],
+      "sources": [
+        {
+          "label": "NVIDIA",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+          "kind": "primary",
+          "published_at": null,
+          "verified": true,
+          "note": "核验说明（NVIDIA）：页面可见日期是 December 1, 2026，没有钟点。72 块 Rubin GPU、36 颗 Vera CPU、与地面机型相同的算力密度、三分之一体积，取自这篇新闻稿。"
+        },
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+          "kind": "secondary",
+          "published_at": "2026-12-01T14:55:32+00:00",
+          "verified": true,
+          "note": "核验说明（The Verge）：datePublished 是 2026-12-01T14:55:32+00:00。2027 年首飞计划在这篇里标注为 CNBC。GPU 与 CPU 数量与英伟达新闻室一致。"
+        },
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+          "kind": "secondary",
+          "published_at": "2026-12-01T21:31:12+00:00",
+          "verified": true,
+          "note": "核验说明（TechCrunch）：datePublished 是 2026-12-01T21:31:12+00:00。约 220 千瓦取自正文。每年 190 亿美元是标题上的推算，不是公司报价。"
+        }
+      ],
+      "lede": "英伟达新闻室写，与 SpaceX 设计的 Kyber Galaxy 连接 72 块 Rubin GPU 和 36 颗 Vera CPU，体积是地面同密度机型的三分之一。发射年份新闻稿没有写。",
+      "caveat": "190 亿美元是报道标题的推算，新闻稿没有这个数。"
+    }
+  ],
+  "contribution_count": 0,
+  "failure": null,
+  "content_hash": "sha256:00ebe9b62c89fbb1e81fc35d1a5babe6c5d01c89d14f983ad6bc99ba79685c9b"
+}
