@@ -143,7 +143,7 @@
       "kicker": "模型 · 亚马逊",
       "facts": [
         "About Amazon 页面 Introducing Amazon Ergo 的 datePublished 是 2026-12-01T17:45:05.191Z。正文写 Today we are introducing Amazon Ergo。",
-        "Ergo 是混合专家模型，总参数 1.1 万亿，每个 token 使用 55 亿参数。",
+        "Ergo 是混合专家模型，总参数 1.1 万亿，每个 token 使用 550 亿参数。",
         "同一页写，Ergo 在 Amazon Bedrock 上由 Trainium3 提供，输出超过每秒 400 token，价格为每百万输入 token 1 美元、每百万输出 token 3 美元。",
         "Turbo 跑在 Trainium3SR 上，输出每秒 2200 token。页面写该模式是 limited preview。模型卡写价格稍后公布。",
         "模型卡写缓存输入价为每百万 token 0.03 美元，并写 Bedrock 上 zero data retention：不存储提示和输出，也不用于训练。",
@@ -166,7 +166,7 @@
           "kind": "primary",
           "published_at": "2026-12-01T17:45:05.191Z",
           "verified": true,
-          "note": "核验说明（About Amazon）：datePublished 是 2026-12-01T17:45:05.191Z。1.1 万亿参数、55 亿活跃参数、Bedrock 上超过每秒 400 token、输入 1 美元和输出 3 美元每百万 token、Turbo 每秒 2200 token 且为 limited preview，均取自该页。"
+          "note": "核验说明（About Amazon）：datePublished 是 2026-12-01T17:45:05.191Z。1.1 万亿参数、550 亿活跃参数、Bedrock 上超过每秒 400 token、输入 1 美元和输出 3 美元每百万 token、Turbo 每秒 2200 token 且为 limited preview，均取自该页。"
         },
         {
           "label": "Hugging Face",
@@ -177,7 +177,7 @@
           "note": "核验说明（Hugging Face）：模型卡 Release date 写 December 1, 2026。提交 Amazon Ergo release 的时间是 2026-12-01T17:33:36.000Z。缓存输入 0.03 美元、626 GB、三组编程分数和许可证范围取自模型卡。"
         }
       ],
-      "lede": "亚马逊发布开源权重模型 Ergo，面向编程和长任务。总参数 1.1 万亿，每个 token 只用 55 亿。Bedrock 上用 Trainium3，输出超过每秒 400 token，输入每百万 1 美元，输出每百万 3 美元。",
+      "lede": "亚马逊发布开源权重模型 Ergo，面向编程和长任务。总参数 1.1 万亿，每个 token 只用 550 亿。Bedrock 上用 Trainium3，输出超过每秒 400 token，输入每百万 1 美元，输出每百万 3 美元。",
       "caveat": "Turbo 每秒 2200 token 仍是有限预览，价格未公布。"
     },
     {
@@ -212,68 +212,6 @@
       ],
       "lede": "OpenAI 把 GPT-6 Cyber、Sol 和 Luna 接到 Bedrock 的 Daybreak。符合条件的 AWS 客户现在可以用它们做攻防测试。另有最高 2500 万美元额度，每户 5 万美元，用到 2027 年 3 月 31 日。",
       "caveat": "额度只给符合条件的关键服务行业客户。"
-    },
-    {
-      "id": "google-ai-training-opt-out",
-      "placement": "story",
-      "window": "in_window",
-      "title": "谷歌将允许保留搜索记录并退出 AI 训练",
-      "kicker": "政策 · 谷歌",
-      "facts": [
-        "The Verge 文章的 datePublished 是 2026-12-01T22:15:33+00:00。",
-        "文章引用谷歌的说明：可以保持 Search Services History 开启，并选择不把搜索服务中的未来活动用于训练生成式 AI 模型。点名 Google Search、Maps 和 Shopping。",
-        "文章写设置将在未来几个月推出，到时从 Search Services History 页面调整。旧做法是，要阻止 AI 训练就必须关掉 Search Services History。",
-        "文章写自动完成和查看过往搜索可以保留。没有打开谷歌域名上的页面。"
-      ],
-      "conditions": [
-        "设置还没上线，文章写要等未来几个月。"
-      ],
-      "background": [],
-      "sources": [
-        {
-          "label": "The Verge",
-          "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
-          "kind": "primary",
-          "published_at": "2026-12-01T22:15:33+00:00",
-          "verified": true,
-          "note": "核验说明（The Verge）：datePublished 是 2026-12-01T22:15:33+00:00。谷歌那段关于新设置的引文、未来几个月才推出，以及旧政策必须关掉搜索记录，都取自这篇。没有谷歌官方页。"
-        }
-      ],
-      "lede": "谷歌准备加一个设置，让人保留搜索记录，同时不把以后的搜索、地图和购物活动用于训练生成式模型。现在要退出训练，还得关掉整段搜索记录。新设置要几个月才上线，自动完成仍可保留。",
-      "caveat": "说法来自 The Verge 的引文，没有谷歌公告页。"
-    },
-    {
-      "id": "character-ai-data-auction",
-      "placement": "story",
-      "window": "in_window",
-      "title": "Character.AI 拟以 1000 万美元出售美国账户数据",
-      "kicker": "行业 · 数据",
-      "facts": [
-        "TechCrunch 文章的 datePublished 是 2026-12-01T21:21:29+00:00。",
-        "文章写拍卖覆盖 2100 万个美国账户，包括对话、IP 地址、位置元数据，以及部分账户的内部风险分。",
-        "目前披露的唯一投标人是特拉华州 Smirks and Pangs Acquisition LLC，在入选前一天注册。出价 1000 万美元。若卖给其他买家，该公司获得 35 万美元分手费。",
-        "文章写北卡罗来纳州总检察长 Jeff Jackson 与另外 41 名总检察长此前已提出异议，理由是买家不必遵守 Character.AI 的隐私政策。异议不是这篇里的新动作。",
-        "文章还写各州总检察长新闻稿称仍有 1200 万现有用户，平均每天使用 2 小时。这些新闻稿和破产案卷没有打开。"
-      ],
-      "conditions": [
-        "出售尚未完成。",
-        "42 名总检察长的异议发生在这篇报道之前。"
-      ],
-      "background": [
-        "10 月已出刊期次写过 Character.AI 申请美国破产保护。这次新增的是账户数据拍卖和这笔出价。"
-      ],
-      "sources": [
-        {
-          "label": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
-          "kind": "primary",
-          "published_at": "2026-12-01T21:21:29+00:00",
-          "verified": true,
-          "note": "核验说明（TechCrunch）：datePublished 是 2026-12-01T21:21:29+00:00。2100 万账户、1000 万美元、35 万美元分手费和此前的总检察长异议，都取自这篇。法庭文件和总检察长新闻稿没有打开。"
-        }
-      ],
-      "lede": "Character.AI 正在拍卖 2100 万个美国账户的对话、IP 和位置数据。目前公开的出价来自一家匿名公司，金额 1000 万美元。如果改卖给别人，要付 35 万美元分手费。",
-      "caveat": "数字来自 TechCrunch，法庭文件没有打开。"
     },
     {
       "id": "dr-tulu-2",
@@ -379,25 +317,35 @@
       "title": "英伟达公布与 SpaceX 合作的 Kyber Galaxy",
       "kicker": "行业 · 算力",
       "facts": [
-        "The Verge 的 datePublished 是 2026-12-01T14:55:32+00:00。文章写英伟达称与 SpaceX 共同设计 Kyber Galaxy，可连接 72 块 Rubin GPU 和 36 颗 Vera CPU。",
-        "同一篇写，算力密度与地面服务器相当，体积是三分之一，无缆、耐辐射，用液体冷却回路和可展开散热器把热排进真空。第一套计划明年发射，该句标注来自 CNBC 对一场电话的报道。",
-        "TechCrunch 的 datePublished 是 2026-12-01T21:31:12+00:00，GPU 和 CPU 数量一致，并写功耗约 220 千瓦，接近 Starmind 航天器的设计供电。它取代从未出货的 Vera Rubin Space-1。",
-        "TechCrunch 标题的每年 190 亿美元是按市场研究把单台芯片价值约 400 万美元乘到星座规模，不是 SpaceX 或英伟达的报价。"
+        "英伟达新闻室页面可见日期是 December 1, 2026，没有钟点。标题是 NVIDIA Launches Vera Rubin NVL72 Space Computing Platform in Partnership With SpaceX。正文写 NVIDIA today announced Kyber Galaxy，并写它与 SpaceX 共同设计。",
+        "同一页写，Kyber Galaxy 连接 72 块 NVIDIA Rubin GPU 和 36 颗 NVIDIA Vera CPU，算力密度与地面对应机型相同，体积是三分之一，无缆，并具备辐射耐受。液体冷却回路和可展开散热器把热排到真空。",
+        "新闻稿末尾写，文中许多产品和功能仍处于不同阶段，将在可用时提供，不构成承诺。",
+        "The Verge 的 datePublished 是 2026-12-01T14:55:32+00:00。第一套计划 2027 年发射的说法标注来自 CNBC，新闻室页面没有写出发射年份。",
+        "TechCrunch 的 datePublished 是 2026-12-01T21:31:12+00:00，并写功耗约 220 千瓦。标题里每年 190 亿美元是按市场研究把单台芯片约 400 万美元乘到星座规模，不是英伟达或 SpaceX 的报价。"
       ],
       "conditions": [
-        "第一套的发射时间是报道中的计划，不是已经发射。"
+        "新闻稿写这些功能何时提供仍可能变化，不构成交付承诺。",
+        "2027 年发射来自 The Verge 对 CNBC 的转述，不是新闻室页面上的日期。"
       ],
       "background": [
-        "本期没有打开英伟达或 SpaceX 的原始发布页。两篇报道的 GPU、CPU 数量一致。"
+        "72 块 GPU、36 颗 CPU 和三分之一体积取自英伟达新闻室。The Verge 与 TechCrunch 的数量与此一致。"
       ],
       "sources": [
         {
+          "label": "NVIDIA",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+          "kind": "primary",
+          "published_at": null,
+          "verified": true,
+          "note": "核验说明（NVIDIA）：页面可见日期是 December 1, 2026，没有钟点。72 块 Rubin GPU、36 颗 Vera CPU、与地面机型相同的算力密度、三分之一体积，取自这篇新闻稿。"
+        },
+        {
           "label": "The Verge",
           "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
-          "kind": "primary",
+          "kind": "secondary",
           "published_at": "2026-12-01T14:55:32+00:00",
           "verified": true,
-          "note": "核验说明（The Verge）：datePublished 是 2026-12-01T14:55:32+00:00。72 块 Rubin GPU、36 颗 Vera CPU、三分之一体积和 2027 年计划，取自这篇。没有英伟达自己的页面。"
+          "note": "核验说明（The Verge）：datePublished 是 2026-12-01T14:55:32+00:00。2027 年首飞计划在这篇里标注为 CNBC。GPU 与 CPU 数量与英伟达新闻室一致。"
         },
         {
           "label": "TechCrunch",
@@ -405,51 +353,14 @@
           "kind": "secondary",
           "published_at": "2026-12-01T21:31:12+00:00",
           "verified": true,
-          "note": "核验说明（TechCrunch）：datePublished 是 2026-12-01T21:31:12+00:00。220 千瓦和约 400 万美元的单机芯片估算取自正文。每年 190 亿美元是标题上的推算，不是公司报价。"
+          "note": "核验说明（TechCrunch）：datePublished 是 2026-12-01T21:31:12+00:00。约 220 千瓦取自正文。每年 190 亿美元是标题上的推算，不是公司报价。"
         }
       ],
-      "lede": "英伟达称与 SpaceX 设计了太空服务器 Kyber Galaxy，可接 72 块 Rubin GPU 和 36 颗 Vera CPU，体积约是地面同密度方案的三分之一。报道写第一套计划 2027 年发射。",
-      "caveat": "规格来自两家报道。标题里的 190 亿美元不是公司报价。"
-    },
-    {
-      "id": "muse-charm",
-      "placement": "story",
-      "window": "in_window",
-      "title": "Muse Charm 标价 299 美元，可以口头下单",
-      "kicker": "产品 · Meta",
-      "facts": [
-        "The Verge 的 datePublished 是 2026-12-01T17:34:13+00:00。文章写 Meta 公布售价 299 美元，现在可以对 Muse 助手下单。",
-        "文章写设备兼容 iPhone 和 Android，附带 12 个月 Verizon 5G 且不另收费，电池最长 24 小时，有前后摄像头，防护等级 IP54。",
-        "门店周四开卖出自彭博，由 The Verge 转述。TechCrunch 的 datePublished 是 2026-12-01T20:11:18+00:00，也写 299 美元和本周开卖，并写扎克伯格在 Threads 说可以订购。",
-        "没有打开 Meta 新闻稿、Threads 原帖或彭博原文。"
-      ],
-      "conditions": [
-        "门店日期不是在 Meta 页面上核对过的时间。"
-      ],
-      "background": [],
-      "sources": [
-        {
-          "label": "The Verge",
-          "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
-          "kind": "primary",
-          "published_at": "2026-12-01T17:34:13+00:00",
-          "verified": true,
-          "note": "核验说明（The Verge）：datePublished 是 2026-12-01T17:34:13+00:00。299 美元、口头下单、12 个月 Verizon 5G、24 小时电池、摄像头和 IP54 取自这篇。门店周四开卖标注为彭博。"
-        },
-        {
-          "label": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
-          "kind": "secondary",
-          "published_at": "2026-12-01T20:11:18+00:00",
-          "verified": true,
-          "note": "核验说明（TechCrunch）：datePublished 是 2026-12-01T20:11:18+00:00。售价 299 美元与 The Verge 一致。Threads 原帖没有打开。"
-        }
-      ],
-      "lede": "Meta 的 Muse Charm 标价 299 美元，现在可以对 Muse 口头下单。设备带 12 个月 Verizon 5G，不另收费，电池最长 24 小时，前后都有摄像头，防护等级 IP54。",
-      "caveat": "门店开卖日来自彭博，经 The Verge 转述。"
+      "lede": "英伟达新闻室写，与 SpaceX 设计的 Kyber Galaxy 连接 72 块 Rubin GPU 和 36 颗 Vera CPU，体积是地面同密度机型的三分之一。发射年份新闻稿没有写。",
+      "caveat": "190 亿美元是报道标题的推算，新闻稿没有这个数。"
     }
   ],
   "contribution_count": 0,
   "failure": null,
-  "content_hash": "sha256:bc87fcad4f13c660769c5fd2d4b0dd4b2798c2ec1e5c4900b7203a8a55846670"
+  "content_hash": "sha256:00ebe9b62c89fbb1e81fc35d1a5babe6c5d01c89d14f983ad6bc99ba79685c9b"
 }
