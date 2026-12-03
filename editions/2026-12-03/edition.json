@@ -187,13 +187,13 @@
       "facts": [
         "Google 博客的 published_time 是 2026-12-02T17:00:00+00:00。页面写 Gemini 4 Live 比 Gemini 3.8 Live 快 3 倍以上，初始延迟从超过 1 秒降到 0.39 秒。",
         "Gemini 4 Live Translate 把开口等待从超过 3 秒降到 2 秒以内，实时语音翻译覆盖 70 多种语言。开发者可用的预设声音超过 2000 种。两款模型的每路音频都带听不见的 SynthID 水印。",
-        "页面写，从今天起 Gemini 4 Live 面向所有人进入 Gemini 应用里的 Gemini Live 和 Search Live。开发者在 Antigravity、Google AI Studio 和 Gemini Live API 中是预览。自定义声音复刻给 Gemini API 的 Tier 3 项目。企业版 Gemini 接口还是即将推出。",
+        "推送名单写，从今天起 Gemini 4 Live 面向所有人进入 Gemini 应用里的 Gemini Live 和 Search Live，眼镜可预订、12 月 10 日上架。同一页另写，Search Live 里配合语音的可视回复会在未来几周全球陆续开放。开发者在 Antigravity、Google AI Studio 和 Gemini Live API 中是预览。自定义声音复刻给 Gemini API 的 Tier 3 项目。企业版 Gemini 接口还是即将推出。",
         "Gemini 4 Live Translate 从今天起在 Android 和 iOS 的 Google Translate 全球推送，也可用于符合条件的 Google AI 订阅者的 Google Meet。眼镜先在美国和韩国，12 月 10 日上架。企业版翻译接口和 Workspace 的 Meet 翻译仍是即将推出。",
         "主动视频写在 Google AI Studio：平时不说话，需要视觉提示时才开口。Aira 正在让受邀测试者和人工视觉解说一起试一个原型，新东西进入画面时会说出来。"
       ],
       "conditions": [
         "0.39 秒、3 倍和翻译等待都是谷歌自己的测量。",
-        "开发者入口是预览。企业版接口还没开放。眼镜 12 月 10 日才上架。"
+        "开发者入口是预览。企业版接口还没开放。眼镜 12 月 10 日才上架。Search Live 的可视回复在未来几周陆续开放。"
       ],
       "background": [],
       "sources": [
@@ -203,7 +203,7 @@
           "kind": "primary",
           "published_at": "2026-12-02T17:00:00+00:00",
           "verified": true,
-          "note": "核验说明（Google）：published_time 是 2026-12-02T17:00:00+00:00。3 倍以上、0.39 秒、翻译从超过 3 秒到 2 秒以内、70 多种语言、2000 多种声音、SynthID、应用和 Search Live 的推送范围、开发者预览，以及 Aira 的受邀原型，取自这篇。没有调用语音接口。"
+          "note": "核验说明（Google）：published_time 是 2026-12-02T17:00:00+00:00。3 倍以上、0.39 秒、翻译等待、70 多种语言、2000 多种声音、SynthID、Gemini 应用从今天起推送，以及 Search Live 可视回复在未来几周开放，取自这篇。没有调用语音接口。"
         },
         {
           "label": "The Verge",
@@ -224,16 +224,20 @@
       "title": "Mistral Cloud 上架 GLM-5.4，输入价每百万 1.4 美元",
       "kicker": "模型 · 智谱",
       "facts": [
-        "Mistral 文章 datePublished 是 2026-12-02T05:19:19.436Z。页面写 GLM-5.4 在发布当天进入 Mistral Cloud，已经在用 GLM-5.3 的客户走同一套 API。",
-        "页面写这是 Z.ai 第一款 Loop Transformer 模型，把 GLM-5 基座的 28 层重复两轮，加深推理而不增加参数，并接受图像输入。",
-        "上下文最多 100 万 token，输出最多 12.8 万 token。规格表写活跃参数 7500 亿。支持思考模式、函数调用、结构化输出和上下文缓存。",
-        "标价与 GLM-5.3 的列表价相同：输入每百万 token 1.4 美元，缓存输入 0.14 美元，输出 4.4 美元。",
-        "页面写由 Mistral 提供服务，包含零数据保留、欧盟端点和优先吞吐。这是公司自己的服务说明。"
+        "Mistral 文章 datePublished 是 2026-12-02T05:19:19.436Z。页面写 GLM-5.4 在这一天进入 Mistral Cloud，已经在用 GLM-5.3 的客户走同一套 API。页面用 on day zero 描述这次上架。",
+        "Z.ai 博客组件里的日期是 2026-11-23，标题是 GLM-5.4: Toward Generalized Coding with Our First Loop Transformer。试用入口列出 GLM Coding Plan、ZCode 和 Z.ai Chat。API 写成 Coming Soon。页面没有写只向 Coding Plan 订阅用户开放。",
+        "Z.ai 写这是第一款 Loop Transformer 旗舰，把 GLM-5 基座的 28 层循环两轮，并写这次改造在 750B 规模上。文中讨论 100 万 token 上下文下的部署成本。",
+        "Mistral 规格表写上下文最多 100 万 token，输出最多 12.8 万 token，活跃参数 7500 亿，并接受图像输入。支持思考模式、函数调用、结构化输出和上下文缓存。",
+        "Mistral 写标价与它自己的 GLM-5.3 列表价相同：输入每百万 token 1.4 美元，缓存输入 0.14 美元，输出 4.4 美元。Z.ai 价目表同一行是输入 1.4 美元、缓存输入 0.26 美元、缓存输入存储限时免费、输出 4.4 美元，单位都是每百万 token。",
+        "Mistral 写由自己提供服务，包含零数据保留、欧盟端点和优先吞吐。这是公司自己的服务说明。"
       ],
       "conditions": [
-        "价格、7500 亿活跃参数和零数据保留都没有在本期复测。"
+        "0.14 美元的缓存价只属于 Mistral。Z.ai 价目表的缓存输入是 0.26 美元。",
+        "7500 亿活跃参数、12.8 万输出和图像输入来自 Mistral 的规格表。Z.ai 博客写的是 750B 规模和 100 万上下文下的部署成本。"
       ],
-      "background": [],
+      "background": [
+        "Z.ai 博客写 API 仍是即将推出，并计划在安全加固后开源权重。12 月 2 日新发生的是 Mistral Cloud 上架。"
+      ],
       "sources": [
         {
           "label": "Mistral",
@@ -241,11 +245,27 @@
           "kind": "primary",
           "published_at": "2026-12-02T05:19:19.436Z",
           "verified": true,
-          "note": "核验说明（Mistral）：datePublished 是 2026-12-02T05:19:19.436Z。当天上架、28 层两轮、100 万上下文、12.8 万输出、7500 亿活跃参数，以及 1.4、0.14、4.4 美元的列表价，取自这篇。没有调用 API。"
+          "note": "核验说明（Mistral）：datePublished 是 2026-12-02T05:19:19.436Z。当天上架、1.4、0.14、4.4 美元的列表价、100 万上下文、12.8 万输出、7500 亿活跃参数和图像输入，取自这篇。没有调用 API。"
+        },
+        {
+          "label": "Z.ai",
+          "url": "https://z.ai/blog/glm-5.4",
+          "kind": "secondary",
+          "published_at": null,
+          "verified": true,
+          "note": "核验说明（Z.ai）：博客日期是 2026-11-23，页面没有钟点。28 层循环两轮、750B 规模、Coding Plan、ZCode、Z.ai Chat，以及 API 写成 Coming Soon，取自这篇。"
+        },
+        {
+          "label": "Z.ai",
+          "url": "https://docs.z.ai/guides/overview/pricing",
+          "kind": "secondary",
+          "published_at": null,
+          "verified": true,
+          "note": "核验说明（Z.ai）：价目表 GLM-5.4 一行是输入 1.4 美元、缓存输入 0.26 美元、缓存输入存储限时免费、输出 4.4 美元，单位是每百万 token。页面没有写出发布时间。"
         }
       ],
-      "lede": "Mistral Cloud 在 12 月 2 日上架智谱 GLM-5.4。上下文最多 100 万 token，活跃参数 7500 亿，输出最多 12.8 万 token。标价和 GLM-5.3 相同，输入每百万 token 1.4 美元，缓存输入 0.14 美元，输出 4.4 美元。",
-      "caveat": "价格和参数来自 Mistral 页面，没有第三方复测。"
+      "lede": "Mistral Cloud 在 12 月 2 日上架智谱 GLM-5.4。Z.ai 博客的发布日期是 11 月 23 日。Mistral 标价为输入每百万 token 1.4 美元、缓存输入 0.14 美元、输出 4.4 美元。Z.ai 价目表的缓存输入是 0.26 美元。",
+      "caveat": "缓存价 0.14 美元是 Mistral 的。Z.ai 价目表是 0.26 美元。"
     },
     {
       "id": "aws-ai-factories-onprem",
@@ -344,7 +364,7 @@
       "facts": [
         "Instagram 创作者博客的标题是 Evolving Our Approach to Labeling AI-Generated Content on Instagram，可见日期是 December 2, 2026，页面没有钟点。",
         "页面写，从今天起，未标注的逼真人工智能内容，以及部分持续发布这类内容的主页，不能进入 Instagram 推荐。系统发现该标未标时会通知创作者，补上标注或申请复核后可以恢复推荐。",
-        "除了原本要求标注的逼真视频和听起来真实的音频，现在也必须标注人工智能生成的逼真照片。页面写，如果别人能把内容合理看成真实照片、视频或录音，就需要标签。只有轻微人工智能修改，或明显是卡通、动画的内容，不要求标签。",
+        "除了原本要求标注的逼真视频和听起来真实的音频，现在也必须标注人工智能生成的逼真照片。页面写，如果别人能把内容合理看成真实照片、视频或录音，就需要标签。只有轻微人工智能修改，或者漫画、动画等明显风格化的内容，不要求标签。",
         "页面写，人工智能标签是中性说明，Instagram 不因为贴了标签而降权。反复发布未标注的逼真人工智能内容时，主页和全部内容也可能退出推荐。",
         "页面写检测做不到每条都识别，系统也会判错。创作者可以申请复核。发布前，Instagram 和 Edits 会在文件带有人工智能信号时给出提示。"
       ],
@@ -359,7 +379,7 @@
           "kind": "primary",
           "published_at": null,
           "verified": true,
-          "note": "核验说明（Instagram）：可见日期是 December 2, 2026，页面没有钟点。未标注的逼真内容退出推荐、逼真照片也要标注、标签本身不降权、反复不标会连主页一起退出推荐，取自这篇。"
+          "note": "核验说明（Instagram）：可见日期是 December 2, 2026，页面没有钟点。未标注的逼真内容退出推荐、逼真照片也要标注、漫画和动画等明显风格化内容不用标、标签本身不降权、反复不标时主页也可能退出推荐，取自这篇。"
         },
         {
           "label": "The Verge",
@@ -378,23 +398,23 @@
           "note": "核验说明（TechCrunch）：article:published_time 是 2026-12-02T16:00:00+00:00。Facebook 把 AI creator 换成 AI-generated Page，以及不标的主页可能降低分发，取自这篇。"
         }
       ],
-      "lede": "Instagram 从 12 月 2 日起，不把没标明的逼真人工智能内容送进推荐。看起来像真实照片、视频或录音的内容要标注。漫画、明显的数字艺术和轻微修改不用标。反复不标的账号，整个主页也会退出推荐。",
+      "lede": "Instagram 从 12 月 2 日起，不把没标明的逼真人工智能内容送进推荐。看起来像真实照片、视频或录音的内容要标注。漫画、动画等明显风格化的内容和轻微修改不用标。反复不标的账号，主页也可能退出推荐。",
       "caveat": "标签本身不降权。没标的逼真内容才会被限制推荐。"
     },
     {
       "id": "mistral-output-marking",
       "placement": "story",
       "window": "in_window",
-      "title": "Mistral 给生成结果加水印，Vibe 默认打开",
+      "title": "Mistral 给生成结果加水印，Vibe 始终开启",
       "kicker": "产品 · Mistral",
       "facts": [
         "Mistral 产品文 datePublished 是 2026-12-02T10:43:32.758Z。页面写即日起提供生成结果标记，包含水印和符合 C2PA 的元数据。",
-        "Vibe 默认打开，覆盖里面托管的 Mistral 和第三方模型，OCR 和语音转写除外。接口和 Studio 默认关闭。企业可以在 Studio 里打开，接口用请求参数逐次打开。",
+        "正文写 Vibe 的输出标记 always on，覆盖 Vibe 里托管的 Mistral 和第三方模型，OCR 和语音转写除外。文首摘要另写 enabled by default。本期按正文记为始终开启。接口和 Studio 默认关闭，企业可以在 Studio 里打开，接口用请求参数逐次打开。",
         "有些输出因为法律或技术原因完全不标记。页面给出的检测入口是接口和 mistral.ai/verify。这次没有提交一条生成结果去做检测。",
         "同日技术文的 datePublished 是 2026-12-02T10:46:44.258Z。文中写，在多样性成本对齐、256 token 的 ML4 输出、假阳性目标 0.1% 时，Keyrings 和 Keyrings + Copula 检出 91% 到 95% 的水印回答。这是作者自己的测试。"
       ],
       "conditions": [
-        "接口和 Studio 默认关闭。OCR 和语音转写不标记。",
+        "接口和 Studio 默认关闭。OCR 和语音转写的排除只写在 Vibe 那一句。",
         "91% 到 95% 只覆盖文中那一组测试，不是独立复测。"
       ],
       "background": [],
@@ -405,7 +425,7 @@
           "kind": "primary",
           "published_at": "2026-12-02T10:43:32.758Z",
           "verified": true,
-          "note": "核验说明（Mistral）：datePublished 是 2026-12-02T10:43:32.758Z。Vibe 默认打开、接口和 Studio 默认关闭、OCR 与语音转写除外、C2PA，以及部分输出不标记，取自这篇。没有调用检测接口。"
+          "note": "核验说明（Mistral）：datePublished 是 2026-12-02T10:43:32.758Z。正文写 Vibe always on，OCR 与语音转写的排除也在这句。接口和 Studio 默认关闭、C2PA，以及部分输出不标记，取自这篇。没有调用检测接口。"
         },
         {
           "label": "Mistral",
@@ -416,11 +436,11 @@
           "note": "核验说明（Mistral）：datePublished 是 2026-12-02T10:46:44.258Z。256 token、假阳性目标 0.1%、Keyrings 和 Keyrings + Copula 检出 91% 到 95%，取自这篇技术文，是作者自己的测试。"
         }
       ],
-      "lede": "Mistral 从 12 月 2 日起给生成结果加水印和 C2PA 元数据。Vibe 默认打开，接口和 Studio 默认关闭。语音转写和 OCR 不加。技术文写，256 token、假阳性目标 0.1% 时，Keyrings 和 Copula 版本检出 91% 到 95%。",
+      "lede": "Mistral 从 12 月 2 日起给生成结果加水印和 C2PA 元数据。Vibe 始终开启，接口和 Studio 默认关闭。Vibe 的转写和 OCR 不加。技术文写，256 token、假阳性目标 0.1% 时，Keyrings 和 Copula 版本检出 91% 到 95%。",
       "caveat": "接口默认不加水印。检出率是 Mistral 自己的测试。"
     }
   ],
   "contribution_count": 0,
   "failure": null,
-  "content_hash": "sha256:b522b13cd316b9e78d6ea8ea6634ceb9072259d6ab68a73d98f554a72570e29f"
+  "content_hash": "sha256:8e2f09e5b2868ded6eb02161a8d98a0c22a63624648ac6ca2ef1aca31be53426"
 }
