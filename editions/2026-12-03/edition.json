@@ -155,7 +155,7 @@
         "20 美元和 100 美元来自 The Verge，不是 OpenAI 这篇页面上的标价。"
       ],
       "background": [
-        "9 月 30 日的发布把 dots 先给了 Pro 和 Business Premium。这次新增的是 Plus，以及欧洲经济区、英国和瑞士。"
+        "9 月 29 日首发，9 月 30 日那期写过。当时先给 Pro 和 Business Premium。这次新增的是 Plus，以及欧洲经济区、英国和瑞士。"
       ],
       "sources": [
         {
@@ -257,16 +257,16 @@
         "About Amazon 的 article:published_time 是 2026-12-02T14:00:05.913Z。页面写，客户第一次可以在自己的数据中心里，通过 AWS AI Factories 和 Amazon Bedrock 运行 Claude，提示和补全留在本地。",
         "同一页写 Claude Managed Agents for Amazon Bedrock 现在是预览。Nitro v7 对 Trainium 和 NVIDIA GPU 提供 Zero Operator Access。模型提供方接触不到客户内容，AWS 和模型提供方都不用客户内容训练。",
         "About Amazon 写可通过这套 Bedrock 使用 Claude Opus、Sonnet、Haiku 和 Fable。Anthropic 页面写 Fable 是否可用视地区而定，AI Factories 只在获准地区提供。Anthropic 页面可见日期是 December 2, 2026，没有钟点，并把 Managed Agents 写成公开预览。",
-        "About Amazon 把 Akbank、Forlex 和 Petrobras 写成准备把 Claude 放进本地 AI Factories 的机构，不是已经在本地运行。",
-        "AWS What's New 的 postDateTime 是 2026-12-02T08:00:00Z，可见文字是 Posted on: Dec 2, 2026。页面写 AI Factories 现在通过 Bedrock，在客户自己的数据中心提供 Anthropic 的 Claude 和 OpenAI 的模型，型号可用性随地区变化。页面没有点名具体的 OpenAI 模型。"
+        "About Amazon 把 Akbank、Forlex 和 Petrobras 写成准备把 Claude 放进本地 AI Factories 的机构，不是已经在本地运行。"
       ],
       "conditions": [
         "Managed Agents 是预览，不是普遍可用。",
-        "Fable 和 OpenAI 模型是否能用，要看地区。页面没有列出 OpenAI 的具体型号。",
+        "Fable 是否可用视地区而定。",
         "Akbank、Forlex、Petrobras 是意向，不是已经上线的客户。"
       ],
       "background": [
-        "12 月 2 日那期写的是 OpenAI 网络安全模型接上云上的 Bedrock。这次是客户自己机房里的 AI Factories。"
+        "12 月 2 日那期写的是 OpenAI 网络安全模型接上云上的 Bedrock。这次是客户自己机房里的 AI Factories。",
+        "About Amazon 在 12 月 1 日已写，AWS AI Factories 可通过 Bedrock 把 OpenAI 模型放到客户数据中心，没有点名具体型号。那次公布早于本期窗口。"
       ],
       "sources": [
         {
@@ -283,7 +283,7 @@
           "kind": "secondary",
           "published_at": "2026-12-02T08:00:00Z",
           "verified": true,
-          "note": "核验说明（AWS What's New）：postDateTime 是 2026-12-02T08:00:00Z，可见文字只有 Posted on: Dec 2, 2026。Claude 和 OpenAI 模型都进入客户数据中心、型号随地区变化，取自这篇。没有型号清单。"
+          "note": "核验说明（AWS What's New）：postDateTime 是 2026-12-02T08:00:00Z，可见文字只有 Posted on: Dec 2, 2026。页面同时写 Claude 与 OpenAI 模型进入客户数据中心，没有型号清单。OpenAI 这一句最早见于 12 月 1 日的 About Amazon 页面。"
         },
         {
           "label": "Anthropic",
@@ -292,9 +292,17 @@
           "published_at": null,
           "verified": true,
           "note": "核验说明（Anthropic）：可见日期是 December 2, 2026，页面没有钟点。获准地区、Fable 视地区而定、Managed Agents 公开预览，取自这篇。"
+        },
+        {
+          "label": "About Amazon",
+          "url": "https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai",
+          "kind": "secondary",
+          "published_at": "2026-12-01T16:39:10.800Z",
+          "verified": true,
+          "note": "核验说明（About Amazon）：datePublished 是 2026-12-01T16:39:10.800Z，可见发布日期是 December 01, 2026。页面写 AWS AI Factories 通过 Bedrock 把 OpenAI 模型放到客户数据中心，没有点名具体型号。dateModified 是 2026-12-02T14:10:03.191Z。这次公布早于本期窗口。"
         }
       ],
-      "lede": "亚马逊与 Anthropic 宣布，客户能在自己机房通过 AWS AI Factories 运行 Claude，推理不出机房。Managed Agents 是公开预览。AWS 另写，这套机房也能提供 OpenAI 模型，可用型号看地区。",
+      "lede": "亚马逊与 Anthropic 宣布，客户第一次能在自己机房通过 AWS AI Factories 运行 Claude，提示和补全留在本地。Managed Agents 现在是公开预览。",
       "caveat": "Managed Agents 仍是预览。点名的机构还没在本地跑起来。"
     },
     {
@@ -334,24 +342,32 @@
       "title": "Instagram 不把没标注的逼真人工智能内容送进推荐",
       "kicker": "平台 · Instagram",
       "facts": [
-        "The Verge 和 TechCrunch 的 article:published_time 都是 2026-12-02T16:00:00+00:00。",
-        "两篇都写，没按要求标注的逼真人工智能内容不能进入推荐。创作者会收到通知，补标或申请复核后可以恢复。反复不标注时，整个主页也会失去推荐。",
-        "The Verge 引用 Meta：如果别人能把内容合理看成真实照片、视频或录音，就需要标签。漫画、动画和只有轻微人工智能修改的内容不要标签。检测用 C2PA 和 IPTC 一类信号。Meta 写技术会出错，也会漏掉该标的内容。",
-        "TechCrunch 写，人工智能标签本身是说明，不影响分发。Facebook 把 AI creator 换成 AI-generated Page。主动标注的主页不影响触达，不标的主页可能降低分发并失去推荐。"
+        "Instagram 创作者博客的标题是 Evolving Our Approach to Labeling AI-Generated Content on Instagram，可见日期是 December 2, 2026，页面没有钟点。",
+        "页面写，从今天起，未标注的逼真人工智能内容，以及部分持续发布这类内容的主页，不能进入 Instagram 推荐。系统发现该标未标时会通知创作者，补上标注或申请复核后可以恢复推荐。",
+        "除了原本要求标注的逼真视频和听起来真实的音频，现在也必须标注人工智能生成的逼真照片。页面写，如果别人能把内容合理看成真实照片、视频或录音，就需要标签。只有轻微人工智能修改，或明显是卡通、动画的内容，不要求标签。",
+        "页面写，人工智能标签是中性说明，Instagram 不因为贴了标签而降权。反复发布未标注的逼真人工智能内容时，主页和全部内容也可能退出推荐。",
+        "页面写检测做不到每条都识别，系统也会判错。创作者可以申请复核。发布前，Instagram 和 Edits 会在文件带有人工智能信号时给出提示。"
       ],
       "conditions": [
-        "创作者博客这次没有取到正文。规则来自 The Verge 和 TechCrunch 对同一天公告的转述。",
-        "检测会漏标，也会把不该标的内容标上。"
+        "检测做不到每条都识别，也会把不该标的内容标上。创作者可以申请复核。"
       ],
       "background": [],
       "sources": [
         {
+          "label": "Instagram",
+          "url": "https://creators.instagram.com/blog/evolving-our-approach-to-labeling-ai-generated-content",
+          "kind": "primary",
+          "published_at": null,
+          "verified": true,
+          "note": "核验说明（Instagram）：可见日期是 December 2, 2026，页面没有钟点。未标注的逼真内容退出推荐、逼真照片也要标注、标签本身不降权、反复不标会连主页一起退出推荐，取自这篇。"
+        },
+        {
           "label": "The Verge",
           "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
-          "kind": "primary",
+          "kind": "secondary",
           "published_at": "2026-12-02T16:00:00+00:00",
           "verified": true,
-          "note": "核验说明（The Verge）：article:published_time 是 2026-12-02T16:00:00+00:00。推荐限制、照片视频录音都要标签、漫画和轻微修改除外、反复违规连主页一起退出推荐、C2PA 和 IPTC，以及 Meta 承认会标错，取自这篇。creators.instagram.com 的公告页没有取到正文。"
+          "note": "核验说明（The Verge）：article:published_time 是 2026-12-02T16:00:00+00:00。报道转述同一天的标注规则，并写检测使用 C2PA 和 IPTC。规则以 Instagram 创作者博客为准。"
         },
         {
           "label": "TechCrunch",
@@ -359,7 +375,7 @@
           "kind": "secondary",
           "published_at": "2026-12-02T16:00:00+00:00",
           "verified": true,
-          "note": "核验说明（TechCrunch）：article:published_time 是 2026-12-02T16:00:00+00:00。标签本身不影响分发、Facebook 的 AI-generated Page，以及不标的主页可能降低分发，取自这篇。"
+          "note": "核验说明（TechCrunch）：article:published_time 是 2026-12-02T16:00:00+00:00。Facebook 把 AI creator 换成 AI-generated Page，以及不标的主页可能降低分发，取自这篇。"
         }
       ],
       "lede": "Instagram 从 12 月 2 日起，不把没标明的逼真人工智能内容送进推荐。看起来像真实照片、视频或录音的内容要标注。漫画、明显的数字艺术和轻微修改不用标。反复不标的账号，整个主页也会退出推荐。",
@@ -406,5 +422,5 @@
   ],
   "contribution_count": 0,
   "failure": null,
-  "content_hash": "sha256:1997342a53ff8b67a4259503a5ccc1722c266122d1963e690718425f629e9825"
+  "content_hash": "sha256:152e72ec1ecdddae2953a230b740cc20340a1b49305365254b53c075a9ac8d7a"
 }
