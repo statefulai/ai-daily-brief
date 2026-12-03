@@ -302,7 +302,7 @@
           "note": "核验说明（About Amazon）：datePublished 是 2026-12-01T16:39:10.800Z，可见发布日期是 December 01, 2026。页面写 AWS AI Factories 通过 Bedrock 把 OpenAI 模型放到客户数据中心，没有点名具体型号。dateModified 是 2026-12-02T14:10:03.191Z。这次公布早于本期窗口。"
         }
       ],
-      "lede": "亚马逊与 Anthropic 宣布，客户第一次能在自己机房通过 AWS AI Factories 运行 Claude，提示和补全留在本地。Managed Agents 现在是公开预览。",
+      "lede": "亚马逊与 Anthropic 宣布，客户能在自己机房通过 AWS AI Factories 运行 Claude，推理不出机房。Managed Agents 是公开预览。",
       "caveat": "Managed Agents 仍是预览。点名的机构还没在本地跑起来。"
     },
     {
@@ -422,5 +422,5 @@
   ],
   "contribution_count": 0,
   "failure": null,
-  "content_hash": "sha256:152e72ec1ecdddae2953a230b740cc20340a1b49305365254b53c075a9ac8d7a"
+  "content_hash": "sha256:b522b13cd316b9e78d6ea8ea6634ceb9072259d6ab68a73d98f554a72570e29f"
 }
