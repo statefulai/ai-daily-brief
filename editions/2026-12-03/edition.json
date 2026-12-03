@@ -1,0 +1,446 @@
+{
+  "schema_version": "1",
+  "edition_id": "2026-12-03",
+  "timezone": "Asia/Shanghai",
+  "cutoff_at": "2026-12-03T08:00:00+08:00",
+  "generated_at": "2026-12-03T10:13:38.687783+08:00",
+  "attempt": 1,
+  "status": "published_candidate",
+  "sources": [
+    {
+      "id": "hackernews",
+      "status": "success",
+      "item_count": 30,
+      "error": null
+    },
+    {
+      "id": "github_trending",
+      "status": "success",
+      "item_count": 3,
+      "error": null
+    },
+    {
+      "id": "huggingface",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "hf_papers",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "openai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "anthropic",
+      "status": "success",
+      "item_count": 24,
+      "error": null
+    },
+    {
+      "id": "anthropic_news",
+      "status": "success",
+      "item_count": 26,
+      "error": null
+    },
+    {
+      "id": "google_ai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "huggingface_blog",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "github",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "theverge",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "techcrunch",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "jiqizhixin",
+      "status": "skipped",
+      "item_count": 0,
+      "error": null
+    },
+    {
+      "id": "arxiv_ai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "mistral",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "xai",
+      "status": "success",
+      "item_count": 3,
+      "error": null
+    },
+    {
+      "id": "deepseek",
+      "status": "success",
+      "item_count": 3,
+      "error": null
+    },
+    {
+      "id": "ms_ai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "parliament",
+      "status": "skipped",
+      "item_count": 0,
+      "error": null
+    },
+    {
+      "id": "ruanyf_weekly",
+      "status": "success",
+      "item_count": 20,
+      "error": null
+    },
+    {
+      "id": "reddit",
+      "status": "failed",
+      "item_count": 0,
+      "error": "Reddit failed: r/LocalLLaMA: HTTP 404"
+    }
+  ],
+  "events": [
+    {
+      "id": "openai-dots-plus",
+      "placement": "lead",
+      "window": "in_window",
+      "title": "OpenAI 把 dots 开放给 ChatGPT Plus",
+      "kicker": "产品 · OpenAI",
+      "facts": [
+        "OpenAI 页面标题是 Bringing dots to more people in ChatGPT，可见日期是 December 2, 2026，页面没有钟点。",
+        "页面写，正在把 dots 带给全球的 ChatGPT Plus，并把各档可用性扩到欧洲经济区、英国和瑞士。dots 现在在全球的 Plus、Pro、Business Standard 和 Business Premium 上可用，ChatGPT Enterprise 默认开启。",
+        "The Verge 的 article:published_time 是 2026-12-02T14:30:00+00:00。文中写 Plus 每月 20 美元，Pro 从每月 100 美元起。标题里的 80 美元是这两档月费的差，不是 OpenAI 页面写出的降价。",
+        "OpenAI 页面写插件目录超过 10000 个。ChatGPT Wallet 与 American Express、Chase、Mastercard 和 Visa 合作，用户批准每一笔付款，卡号不给 dot 和商家，只对美国的 Plus 和 Pro 开放。",
+        "页面写，符合条件的 Pro 用户今天可以通过 iMessage 或 RCS 给 dot 发短信，也可以在 ChatGPT 或 Slack 里联系它，或通过 Apple CarPlay 打电话。dot 自己的邮箱仍写成即将推出。",
+        "The Verge 写活动记录和邮箱都还要再等，并引述 OpenAI 技术员工 Samir Ahmed，免费档没有时间表。发言人 Shaokyi Amdo 说，手机版改版先给 Pro、Plus 和 Business，免费档没有具体时间。OpenAI 页面写可以点 dot 的头像查看进行中的工作。活动视图是否已经对用户开放，两篇说法不一致。"
+      ],
+      "conditions": [
+        "免费档没有时间表。邮箱还没开放。",
+        "钱包结账只限美国的 Plus 和 Pro。",
+        "20 美元和 100 美元来自 The Verge，不是 OpenAI 这篇页面上的标价。"
+      ],
+      "background": [
+        "9 月 29 日首发，9 月 30 日那期写过。当时先给 Pro 和 Business Premium。这次新增的是 Plus，以及欧洲经济区、英国和瑞士。"
+      ],
+      "sources": [
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+          "kind": "primary",
+          "published_at": null,
+          "verified": true,
+          "note": "核验说明（OpenAI）：可见日期是 December 2, 2026，页面没有钟点。Plus、Pro、Business Standard、Business Premium、Enterprise 默认开启、欧洲经济区、英国、瑞士、超过 10000 个插件、美国 Plus 和 Pro 的 Wallet，以及 Pro 的 iMessage 或 RCS，取自这篇。没有完成一次订阅。"
+        },
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+          "kind": "secondary",
+          "published_at": "2026-12-02T14:30:00+00:00",
+          "verified": true,
+          "note": "核验说明（The Verge）：article:published_time 是 2026-12-02T14:30:00+00:00。Plus 每月 20 美元、Pro 从每月 100 美元起、免费档没有时间表，以及活动记录和邮箱都还要再等，取自这篇。80 美元是标题用两档月费相减，OpenAI 页面没有写这个降价。"
+        }
+      ],
+      "lede": "OpenAI 在 12 月 2 日把 dots 开放给 ChatGPT Plus，并写 Plus、Pro 和 Business 已在全球可用，Enterprise 默认开启。欧洲经济区、英国和瑞士也开放了。The Verge 写 Plus 每月 20 美元，Pro 从 100 美元起。",
+      "caveat": "免费档没有时间表。钱包付款只限美国的 Plus 和 Pro。"
+    },
+    {
+      "id": "gemini-4-live",
+      "placement": "story",
+      "window": "in_window",
+      "title": "谷歌发布 Gemini 4 Live，初始延迟降到 0.39 秒",
+      "kicker": "模型 · 谷歌",
+      "facts": [
+        "Google 博客的 published_time 是 2026-12-02T17:00:00+00:00。页面写 Gemini 4 Live 比 Gemini 3.8 Live 快 3 倍以上，初始延迟从超过 1 秒降到 0.39 秒。",
+        "Gemini 4 Live Translate 把开口等待从超过 3 秒降到 2 秒以内，实时语音翻译覆盖 70 多种语言。开发者可用的预设声音超过 2000 种。两款模型的每路音频都带听不见的 SynthID 水印。",
+        "推送名单写，从今天起 Gemini 4 Live 面向所有人进入 Gemini 应用里的 Gemini Live 和 Search Live，眼镜可预订、12 月 10 日上架。同一页另写，Search Live 里配合语音的可视回复会在未来几周全球陆续开放。开发者在 Antigravity、Google AI Studio 和 Gemini Live API 中是预览。自定义声音复刻给 Gemini API 的 Tier 3 项目。企业版 Gemini 接口还是即将推出。",
+        "Gemini 4 Live Translate 从今天起在 Android 和 iOS 的 Google Translate 全球推送，也可用于符合条件的 Google AI 订阅者的 Google Meet。眼镜先在美国和韩国，12 月 10 日上架。企业版翻译接口和 Workspace 的 Meet 翻译仍是即将推出。",
+        "主动视频写在 Google AI Studio：平时不说话，需要视觉提示时才开口。Aira 正在让受邀测试者和人工视觉解说一起试一个原型，新东西进入画面时会说出来。"
+      ],
+      "conditions": [
+        "0.39 秒、3 倍和翻译等待都是谷歌自己的测量。",
+        "开发者入口是预览。企业版接口还没开放。眼镜 12 月 10 日才上架。Search Live 的可视回复在未来几周陆续开放。"
+      ],
+      "background": [],
+      "sources": [
+        {
+          "label": "Google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+          "kind": "primary",
+          "published_at": "2026-12-02T17:00:00+00:00",
+          "verified": true,
+          "note": "核验说明（Google）：published_time 是 2026-12-02T17:00:00+00:00。3 倍以上、0.39 秒、翻译等待、70 多种语言、2000 多种声音、SynthID、Gemini 应用从今天起推送，以及 Search Live 可视回复在未来几周开放，取自这篇。没有调用语音接口。"
+        },
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+          "kind": "secondary",
+          "published_at": "2026-12-02T19:01:43+00:00",
+          "verified": true,
+          "note": "核验说明（The Verge）：article:published_time 是 2026-12-02T19:01:43+00:00。报道链接到上面的 Google 博客。延迟数字以博客为准。"
+        }
+      ],
+      "lede": "谷歌发布 Gemini 4 Live，称它比 Gemini 3.8 Live 快 3 倍以上，初始延迟从超过 1 秒降到 0.39 秒。实时翻译把开口等待从 3 秒以上降到 2 秒以内，覆盖 70 多种语言。Gemini 应用里的语音从 12 月 2 日起推送。",
+      "caveat": "延迟和倍数是谷歌自测。企业版接口还没开放。"
+    },
+    {
+      "id": "glm-5-4-mistral",
+      "placement": "story",
+      "window": "in_window",
+      "title": "Mistral Cloud 上架 GLM-5.4，输入价每百万 1.4 美元",
+      "kicker": "模型 · 智谱",
+      "facts": [
+        "Mistral 文章 datePublished 是 2026-12-02T05:19:19.436Z。页面写 GLM-5.4 在这一天进入 Mistral Cloud，已经在用 GLM-5.3 的客户走同一套 API。页面用 on day zero 描述这次上架。",
+        "Z.ai 博客组件里的日期是 2026-11-23，标题是 GLM-5.4: Toward Generalized Coding with Our First Loop Transformer。试用入口列出 GLM Coding Plan、ZCode 和 Z.ai Chat。API 写成 Coming Soon。页面没有写只向 Coding Plan 订阅用户开放。",
+        "Z.ai 写这是第一款 Loop Transformer 旗舰，把 GLM-5 基座的 28 层循环两轮，并写这次改造在 750B 规模上。文中讨论 100 万 token 上下文下的部署成本。",
+        "Mistral 规格表写上下文最多 100 万 token，输出最多 12.8 万 token，活跃参数 7500 亿，并接受图像输入。支持思考模式、函数调用、结构化输出和上下文缓存。",
+        "Mistral 写标价与它自己的 GLM-5.3 列表价相同：输入每百万 token 1.4 美元，缓存输入 0.14 美元，输出 4.4 美元。Z.ai 价目表同一行是输入 1.4 美元、缓存输入 0.26 美元、缓存输入存储限时免费、输出 4.4 美元，单位都是每百万 token。",
+        "Mistral 写由自己提供服务，包含零数据保留、欧盟端点和优先吞吐。这是公司自己的服务说明。"
+      ],
+      "conditions": [
+        "0.14 美元的缓存价只属于 Mistral。Z.ai 价目表的缓存输入是 0.26 美元。",
+        "7500 亿活跃参数、12.8 万输出和图像输入来自 Mistral 的规格表。Z.ai 博客写的是 750B 规模和 100 万上下文下的部署成本。"
+      ],
+      "background": [
+        "Z.ai 博客写 API 仍是即将推出，并计划在安全加固后开源权重。12 月 2 日新发生的是 Mistral Cloud 上架。"
+      ],
+      "sources": [
+        {
+          "label": "Mistral",
+          "url": "https://mistral.ai/news/glm-5-4/",
+          "kind": "primary",
+          "published_at": "2026-12-02T05:19:19.436Z",
+          "verified": true,
+          "note": "核验说明（Mistral）：datePublished 是 2026-12-02T05:19:19.436Z。当天上架、1.4、0.14、4.4 美元的列表价、100 万上下文、12.8 万输出、7500 亿活跃参数和图像输入，取自这篇。没有调用 API。"
+        },
+        {
+          "label": "Z.ai",
+          "url": "https://z.ai/blog/glm-5.4",
+          "kind": "secondary",
+          "published_at": null,
+          "verified": true,
+          "note": "核验说明（Z.ai）：博客日期是 2026-11-23，页面没有钟点。28 层循环两轮、750B 规模、Coding Plan、ZCode、Z.ai Chat，以及 API 写成 Coming Soon，取自这篇。"
+        },
+        {
+          "label": "Z.ai",
+          "url": "https://docs.z.ai/guides/overview/pricing",
+          "kind": "secondary",
+          "published_at": null,
+          "verified": true,
+          "note": "核验说明（Z.ai）：价目表 GLM-5.4 一行是输入 1.4 美元、缓存输入 0.26 美元、缓存输入存储限时免费、输出 4.4 美元，单位是每百万 token。页面没有写出发布时间。"
+        }
+      ],
+      "lede": "Mistral Cloud 在 12 月 2 日上架智谱 GLM-5.4。Z.ai 博客的发布日期是 11 月 23 日。Mistral 标价为输入每百万 token 1.4 美元、缓存输入 0.14 美元、输出 4.4 美元。Z.ai 价目表的缓存输入是 0.26 美元。",
+      "caveat": "缓存价 0.14 美元是 Mistral 的。Z.ai 价目表是 0.26 美元。"
+    },
+    {
+      "id": "aws-ai-factories-onprem",
+      "placement": "story",
+      "window": "in_window",
+      "title": "客户可以在自己的机房里运行 Claude",
+      "kicker": "云 · 亚马逊",
+      "facts": [
+        "About Amazon 的 article:published_time 是 2026-12-02T14:00:05.913Z。页面写，客户第一次可以在自己的数据中心里，通过 AWS AI Factories 和 Amazon Bedrock 运行 Claude，提示和补全留在本地。",
+        "同一页写 Claude Managed Agents for Amazon Bedrock 现在是预览。Nitro v7 对 Trainium 和 NVIDIA GPU 提供 Zero Operator Access。模型提供方接触不到客户内容，AWS 和模型提供方都不用客户内容训练。",
+        "About Amazon 写可通过这套 Bedrock 使用 Claude Opus、Sonnet、Haiku 和 Fable。Anthropic 页面写 Fable 是否可用视地区而定，AI Factories 只在获准地区提供。Anthropic 页面可见日期是 December 2, 2026，没有钟点，并把 Managed Agents 写成公开预览。",
+        "About Amazon 把 Akbank、Forlex 和 Petrobras 写成准备把 Claude 放进本地 AI Factories 的机构，不是已经在本地运行。"
+      ],
+      "conditions": [
+        "Managed Agents 是预览，不是普遍可用。",
+        "Fable 是否可用视地区而定。",
+        "Akbank、Forlex、Petrobras 是意向，不是已经上线的客户。"
+      ],
+      "background": [
+        "12 月 2 日那期写的是 OpenAI 网络安全模型接上云上的 Bedrock。这次是客户自己机房里的 AI Factories。",
+        "About Amazon 在 12 月 1 日已写，AWS AI Factories 可通过 Bedrock 把 OpenAI 模型放到客户数据中心，没有点名具体型号。那次公布早于本期窗口。"
+      ],
+      "sources": [
+        {
+          "label": "About Amazon",
+          "url": "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents",
+          "kind": "primary",
+          "published_at": "2026-12-02T14:00:05.913Z",
+          "verified": true,
+          "note": "核验说明（About Amazon）：article:published_time 是 2026-12-02T14:00:05.913Z。本地推理、Managed Agents 预览、Nitro v7、Opus、Sonnet、Haiku、Fable，以及 Akbank、Forlex、Petrobras 仍是意向，取自这篇。"
+        },
+        {
+          "label": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/",
+          "kind": "secondary",
+          "published_at": "2026-12-02T08:00:00Z",
+          "verified": true,
+          "note": "核验说明（AWS What's New）：postDateTime 是 2026-12-02T08:00:00Z，可见文字只有 Posted on: Dec 2, 2026。页面同时写 Claude 与 OpenAI 模型进入客户数据中心，没有型号清单。OpenAI 这一句最早见于 12 月 1 日的 About Amazon 页面。"
+        },
+        {
+          "label": "Anthropic",
+          "url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
+          "kind": "secondary",
+          "published_at": null,
+          "verified": true,
+          "note": "核验说明（Anthropic）：可见日期是 December 2, 2026，页面没有钟点。获准地区、Fable 视地区而定、Managed Agents 公开预览，取自这篇。"
+        },
+        {
+          "label": "About Amazon",
+          "url": "https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai",
+          "kind": "secondary",
+          "published_at": "2026-12-01T16:39:10.800Z",
+          "verified": true,
+          "note": "核验说明（About Amazon）：datePublished 是 2026-12-01T16:39:10.800Z，可见发布日期是 December 01, 2026。页面写 AWS AI Factories 通过 Bedrock 把 OpenAI 模型放到客户数据中心，没有点名具体型号。dateModified 是 2026-12-02T14:10:03.191Z。这次公布早于本期窗口。"
+        }
+      ],
+      "lede": "亚马逊与 Anthropic 宣布，客户能在自己机房通过 AWS AI Factories 运行 Claude，推理不出机房。Managed Agents 是公开预览。",
+      "caveat": "Managed Agents 仍是预览。点名的机构还没在本地跑起来。"
+    },
+    {
+      "id": "molmoweb-2",
+      "placement": "story",
+      "window": "in_window",
+      "title": "Ai2 放出 MolmoWeb 2，Odysseys 完成率 46.0%",
+      "kicker": "开源 · Ai2",
+      "facts": [
+        "Hugging Face 上 Ai2 文章的 datePublished 是 2026-12-02T15:59:23.000Z。文章宣布 MolmoWeb 2，并放出权重、训练数据、技术报告、数据生成流程、训练代码和评测工具。",
+        "尺寸从 40 亿到 270 亿参数，底模是 Qwen3.5。",
+        "文章写 270 亿版本在 Odysseys 上完整完成 46.0% 的复杂浏览任务，高于文中列出的 Claude Opus 4.6 的 44.5%。WebTailBench-Refusals 上拒绝 95.5% 的有害请求。这些数字都出自这篇文章。"
+      ],
+      "conditions": [
+        "46.0%、44.5% 和 95.5% 没有在本期复跑。"
+      ],
+      "background": [
+        "12 月 2 日那期写过同一家实验室的 DR Tulu 2。MolmoWeb 2 是另一个网页代理，不是那次发布。"
+      ],
+      "sources": [
+        {
+          "label": "Hugging Face",
+          "url": "https://huggingface.co/blog/allenai/molmoweb2",
+          "kind": "primary",
+          "published_at": "2026-12-02T15:59:23.000Z",
+          "verified": true,
+          "note": "核验说明（Hugging Face）：datePublished 是 2026-12-02T15:59:23.000Z。权重和代码的放出、40 亿到 270 亿、Qwen3.5、Odysseys 46.0%、文中的 Opus 4.6 44.5%，以及拒绝率 95.5%，取自这篇。没有下载权重。"
+        }
+      ],
+      "lede": "Ai2 放出视觉网页代理 MolmoWeb 2 的权重、训练数据和代码，模型从 40 亿到 270 亿参数。公司称 270 亿版本在 Odysseys 上完整做完 46.0% 的任务，文中列出的 Claude Opus 4.6 是 44.5%。有害请求拒绝率写成 95.5%。",
+      "caveat": "46.0% 和 44.5% 都取自 Ai2 自己的文章。"
+    },
+    {
+      "id": "instagram-unlabeled-ai",
+      "placement": "story",
+      "window": "in_window",
+      "title": "Instagram 不把没标注的逼真人工智能内容送进推荐",
+      "kicker": "平台 · Instagram",
+      "facts": [
+        "Instagram 创作者博客的标题是 Evolving Our Approach to Labeling AI-Generated Content on Instagram，可见日期是 December 2, 2026，页面没有钟点。",
+        "页面写，从今天起，未标注的逼真人工智能内容，以及部分持续发布这类内容的主页，不能进入 Instagram 推荐。系统发现该标未标时会通知创作者，补上标注或申请复核后可以恢复推荐。",
+        "除了原本要求标注的逼真视频和听起来真实的音频，现在也必须标注人工智能生成的逼真照片。页面写，如果别人能把内容合理看成真实照片、视频或录音，就需要标签。只有轻微人工智能修改，或者漫画、动画等明显风格化的内容，不要求标签。",
+        "页面写，人工智能标签是中性说明，Instagram 不因为贴了标签而降权。反复发布未标注的逼真人工智能内容时，主页和全部内容也可能退出推荐。",
+        "页面写检测做不到每条都识别，系统也会判错。创作者可以申请复核。发布前，Instagram 和 Edits 会在文件带有人工智能信号时给出提示。"
+      ],
+      "conditions": [
+        "检测做不到每条都识别，也会把不该标的内容标上。创作者可以申请复核。"
+      ],
+      "background": [],
+      "sources": [
+        {
+          "label": "Instagram",
+          "url": "https://creators.instagram.com/blog/evolving-our-approach-to-labeling-ai-generated-content",
+          "kind": "primary",
+          "published_at": null,
+          "verified": true,
+          "note": "核验说明（Instagram）：可见日期是 December 2, 2026，页面没有钟点。未标注的逼真内容退出推荐、逼真照片也要标注、漫画和动画等明显风格化内容不用标、标签本身不降权、反复不标时主页也可能退出推荐，取自这篇。"
+        },
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+          "kind": "secondary",
+          "published_at": "2026-12-02T16:00:00+00:00",
+          "verified": true,
+          "note": "核验说明（The Verge）：article:published_time 是 2026-12-02T16:00:00+00:00。报道转述同一天的标注规则，并写检测使用 C2PA 和 IPTC。规则以 Instagram 创作者博客为准。"
+        },
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+          "kind": "secondary",
+          "published_at": "2026-12-02T16:00:00+00:00",
+          "verified": true,
+          "note": "核验说明（TechCrunch）：article:published_time 是 2026-12-02T16:00:00+00:00。Facebook 把 AI creator 换成 AI-generated Page，以及不标的主页可能降低分发，取自这篇。"
+        }
+      ],
+      "lede": "Instagram 从 12 月 2 日起，不把没标明的逼真人工智能内容送进推荐。看起来像真实照片、视频或录音的内容要标注。漫画、动画等明显风格化的内容和轻微修改不用标。反复不标的账号，主页也可能退出推荐。",
+      "caveat": "标签本身不降权。没标的逼真内容才会被限制推荐。"
+    },
+    {
+      "id": "mistral-output-marking",
+      "placement": "story",
+      "window": "in_window",
+      "title": "Mistral 给生成结果加水印，Vibe 始终开启",
+      "kicker": "产品 · Mistral",
+      "facts": [
+        "Mistral 产品文 datePublished 是 2026-12-02T10:43:32.758Z。页面写即日起提供生成结果标记，包含水印和符合 C2PA 的元数据。",
+        "正文写 Vibe 的输出标记 always on，覆盖 Vibe 里托管的 Mistral 和第三方模型，OCR 和语音转写除外。文首摘要另写 enabled by default。本期按正文记为始终开启。接口和 Studio 默认关闭，企业可以在 Studio 里打开，接口用请求参数逐次打开。",
+        "有些输出因为法律或技术原因完全不标记。页面给出的检测入口是接口和 mistral.ai/verify。这次没有提交一条生成结果去做检测。",
+        "同日技术文的 datePublished 是 2026-12-02T10:46:44.258Z。文中写，在多样性成本对齐、256 token 的 ML4 输出、假阳性目标 0.1% 时，Keyrings 和 Keyrings + Copula 检出 91% 到 95% 的水印回答。这是作者自己的测试。"
+      ],
+      "conditions": [
+        "接口和 Studio 默认关闭。OCR 和语音转写的排除只写在 Vibe 那一句。",
+        "91% 到 95% 只覆盖文中那一组测试，不是独立复测。"
+      ],
+      "background": [],
+      "sources": [
+        {
+          "label": "Mistral",
+          "url": "https://mistral.ai/news/content-authenticity/",
+          "kind": "primary",
+          "published_at": "2026-12-02T10:43:32.758Z",
+          "verified": true,
+          "note": "核验说明（Mistral）：datePublished 是 2026-12-02T10:43:32.758Z。正文写 Vibe always on，OCR 与语音转写的排除也在这句。接口和 Studio 默认关闭、C2PA，以及部分输出不标记，取自这篇。没有调用检测接口。"
+        },
+        {
+          "label": "Mistral",
+          "url": "https://mistral.ai/news/keyrings-textorca-watermark/",
+          "kind": "secondary",
+          "published_at": "2026-12-02T10:46:44.258Z",
+          "verified": true,
+          "note": "核验说明（Mistral）：datePublished 是 2026-12-02T10:46:44.258Z。256 token、假阳性目标 0.1%、Keyrings 和 Keyrings + Copula 检出 91% 到 95%，取自这篇技术文，是作者自己的测试。"
+        }
+      ],
+      "lede": "Mistral 从 12 月 2 日起给生成结果加水印和 C2PA 元数据。Vibe 始终开启，接口和 Studio 默认关闭。Vibe 的转写和 OCR 不加。技术文写，256 token、假阳性目标 0.1% 时，Keyrings 和 Copula 版本检出 91% 到 95%。",
+      "caveat": "接口默认不加水印。检出率是 Mistral 自己的测试。"
+    }
+  ],
+  "contribution_count": 0,
+  "failure": null,
+  "content_hash": "sha256:8e2f09e5b2868ded6eb02161a8d98a0c22a63624648ac6ca2ef1aca31be53426"
+}
