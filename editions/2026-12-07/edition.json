@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "edition_id": "2026-12-07",
+  "timezone": "Asia/Shanghai",
+  "cutoff_at": "2026-12-07T08:00:00+08:00",
+  "generated_at": "2026-12-07T12:27:19.869076+08:00",
+  "attempt": 1,
+  "status": "published_candidate",
+  "sources": [
+    {
+      "id": "hackernews",
+      "status": "success",
+      "item_count": 30,
+      "error": null
+    },
+    {
+      "id": "github_trending",
+      "status": "success",
+      "item_count": 2,
+      "error": null
+    },
+    {
+      "id": "huggingface",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "hf_papers",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "openai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "anthropic",
+      "status": "success",
+      "item_count": 24,
+      "error": null
+    },
+    {
+      "id": "anthropic_news",
+      "status": "success",
+      "item_count": 29,
+      "error": null
+    },
+    {
+      "id": "google_ai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "huggingface_blog",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "github",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "theverge",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "techcrunch",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "jiqizhixin",
+      "status": "skipped",
+      "item_count": 0,
+      "error": null
+    },
+    {
+      "id": "arxiv_ai",
+      "status": "no_candidates",
+      "item_count": 0,
+      "error": null
+    },
+    {
+      "id": "mistral",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "xai",
+      "status": "success",
+      "item_count": 3,
+      "error": null
+    },
+    {
+      "id": "deepseek",
+      "status": "success",
+      "item_count": 3,
+      "error": null
+    },
+    {
+      "id": "ms_ai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "parliament",
+      "status": "skipped",
+      "item_count": 0,
+      "error": null
+    },
+    {
+      "id": "ruanyf_weekly",
+      "status": "success",
+      "item_count": 20,
+      "error": null
+    },
+    {
+      "id": "reddit",
+      "status": "failed",
+      "item_count": 0,
+      "error": "Reddit failed: r/LocalLLaMA: HTTP 404"
+    }
+  ],
+  "events": [
+    {
+      "id": "blanche-nvidia-no-evidence",
+      "placement": "lead",
+      "window": "in_window",
+      "title": "司法部长说，没有证据表明英伟达触犯刑法",
+      "kicker": "政策 · 美国司法部",
+      "facts": [
+        "NBC News 的 article:published_time 是 2026-12-06T15:53:58.296Z。页面可见文字写 Dec. 6, 2026, 10:10 AM EST / Updated Dec. 6, 2026, 10:53 AM EST。schema 的 dateModified 是 2026-12-07T00:02:54.784Z，比本期窗口终点晚约两分钟。下面的引语取自这次打开的正文。",
+        "Todd Blanche 在 NBC《Meet the Press》上说，他不认为黄仁勋或英伟达违法，依据是 “based on watching the hearing”。正文写，司法部没有证据表明英伟达正在违反美国刑法，并称它是良好的企业公民。这句在正文里印成 “a a good corporate citizen”。",
+        "他称司法部有 “multiple investigations”，查的是购买英伟达产品的公司如何把产品运进中国。原话是：这些公司要把服务器运到中国，就得对英伟达撒谎，存在虚假文书，也有人做出完全虚构的照片，向英伟达声称自己在遵守美国法律。",
+        "他在周日还说，司法部会继续确认英伟达的合规计划是在做该做的事、没有违法，但仍然没有刑事不法的证据。他没有排除司法部会找黄仁勋谈话，并说这由检察官决定。被问到司法部是否问过黄仁勋芯片被走私到中国，他没有直接回答。",
+        "被问到是否告诉过特朗普黄仁勋已被洗清时，他强调的是部里没有犯罪证据。他转述特朗普问的是：司法部有没有证据表明这个人犯了罪。文章另写，特朗普早前在 CNBC 说调查觉得他本人已被洗清。这句是总统先前的说法，不是 Blanche 周日作出的新结论。",
+        "同一节目的另一场访谈里，参议员 Elizabeth Warren 说，黄仁勋用自己的行为表明他把美国国家安全置于风险之中。她说自己预计将在下一届国会主持的参议院银行委员会正在调查芯片如何进入中国，并推动立法阻止相关芯片和制芯设备进入中国，以及给出口芯片加追踪标记。"
+      ],
+      "conditions": [
+        "没有证据、良好企业公民，都是他看完听证会后的公开说法，不是结案。",
+        "多项调查没有给出件数。调查对象写成英伟达的客户，不是已经认定英伟达有罪。",
+        "他没有直接回答黄仁勋是否接受过问询。"
+      ],
+      "background": [
+        "文章写黄仁勋上周四在国会作证。那次听证不在本期窗口里，这里不重写听证过程。",
+        "同一篇写，NBC 先前报道司法部曾向英伟达送达传票，身份是证人而不是调查对象，涉及 Megaspeed 和 Super Micro。那篇旧报道这次没有打开。"
+      ],
+      "sources": [
+        {
+          "label": "NBC News",
+          "url": "https://www.nbcnews.com/politics/justice-department/attorney-general-todd-blanche-evidence-nvidia-ceo-jensen-huang-crimes-rcna613080",
+          "kind": "primary",
+          "published_at": "2026-12-06T15:53:58.296Z",
+          "verified": true,
+          "note": "核验说明（NBC News）：article:published_time 是 2026-12-06T15:53:58.296Z。可见文字写 Dec. 6, 2026, 10:10 AM EST / Updated Dec. 6, 2026, 10:53 AM EST。dateModified 是 2026-12-07T00:02:54.784Z，比本期窗口终点晚约两分钟。没有证据、基于看完听证会、多项调查、客户须向英伟达撒谎、没有直接回答是否问过黄仁勋，以及 Warren 的同场说法，取自这篇。没有收看节目录像。"
+        },
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+          "kind": "secondary",
+          "published_at": "2026-12-06T20:29:22+00:00",
+          "verified": true,
+          "note": "核验说明（TechCrunch）：article:published_time 是 2026-12-06T20:29:22+00:00。Meet the Press 上没有证据、称英伟达是良好企业公民，以及客户要把服务器运到中国就得对英伟达撒谎，与 NBC 一致。文中另写他在 Face the Nation 说不确定某人是不是间谍。这次没有打开该节目文字稿，这句不采用。"
+        }
+      ],
+      "lede": "美国司法部长 Todd Blanche 12 月 6 日在《Meet the Press》上说，没有证据表明英伟达违反美国刑法，称它是良好企业公民。多项调查在查客户如何把服务器运进中国，客户得向英伟达撒谎。Warren 同场说黄仁勋置国家安全于风险之中。",
+      "caveat": "“没破法”是看完听证会后的判断。没有证据不是结案，也没回答是否问过黄仁勋。"
+    }
+  ],
+  "contribution_count": 0,
+  "failure": null,
+  "content_hash": "sha256:4f748d0b5a2c33c840d09f385099c6cfcf4d3274a866628d14d5a0d0c15936ff"
+}
