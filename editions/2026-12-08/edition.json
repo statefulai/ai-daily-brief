@@ -1,0 +1,277 @@
+{
+  "schema_version": "1",
+  "edition_id": "2026-12-08",
+  "timezone": "Asia/Shanghai",
+  "cutoff_at": "2026-12-08T08:00:00+08:00",
+  "generated_at": "2026-12-08T10:28:32.776468+08:00",
+  "attempt": 1,
+  "status": "published_candidate",
+  "sources": [
+    {
+      "id": "hackernews",
+      "status": "success",
+      "item_count": 30,
+      "error": null
+    },
+    {
+      "id": "github_trending",
+      "status": "success",
+      "item_count": 2,
+      "error": null
+    },
+    {
+      "id": "huggingface",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "hf_papers",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "openai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "anthropic",
+      "status": "success",
+      "item_count": 24,
+      "error": null
+    },
+    {
+      "id": "anthropic_news",
+      "status": "success",
+      "item_count": 29,
+      "error": null
+    },
+    {
+      "id": "google_ai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "huggingface_blog",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "github",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "theverge",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "techcrunch",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "jiqizhixin",
+      "status": "skipped",
+      "item_count": 0,
+      "error": null
+    },
+    {
+      "id": "arxiv_ai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "mistral",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "xai",
+      "status": "success",
+      "item_count": 3,
+      "error": null
+    },
+    {
+      "id": "deepseek",
+      "status": "success",
+      "item_count": 3,
+      "error": null
+    },
+    {
+      "id": "ms_ai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "parliament",
+      "status": "skipped",
+      "item_count": 0,
+      "error": null
+    },
+    {
+      "id": "ruanyf_weekly",
+      "status": "success",
+      "item_count": 20,
+      "error": null
+    },
+    {
+      "id": "reddit",
+      "status": "failed",
+      "item_count": 0,
+      "error": "Reddit failed: r/LocalLLaMA: HTTP 404"
+    }
+  ],
+  "events": [
+    {
+      "id": "copilot-fusion-ga",
+      "placement": "lead",
+      "window": "in_window",
+      "title": "GitHub 把 Copilot Fusion 做成正式版",
+      "kicker": "产品 · GitHub",
+      "facts": [
+        "GitHub Blog 的 article:published_time 和 datePublished 都是 2026-12-07T16:54:29.000Z，dateModified 相同。页面写 December 7, 2026。",
+        "博文称 Copilot Fusion 从研究预览 Project HydraFusion 长出来，现在所有 Copilot 计划都能用。使用者在 Standard、High、Max 里选档。每一轮由它决定用哪些模型、怎么配合、各自用多大力气推理。三种工作流写的是：Single，一个模型做完；Cascade，较省的模型起草，只读评委打 1 到 5 分，3 分及以上接受，否则交给更强的模型修；Critique，一个模型起草，最多三个来自另一模型家族的批评者复查，原模型再改。",
+        "博文的表是 Artificial Analysis Coding Agent Index v2.1，来源写成 December 4, 2026，评的是 GitHub Copilot CLI 里的 Fusion Max。Fusion Max 得分 60，每项任务 4.13 美元、770 万 token、30 分钟，写明在 17 个智能体里排第一，也是前五里单价最低。同表：Antigravity CLI 配 Gemini 4 Neon（xhigh）59 分、6.86 美元；Claude Code 配 Claude Fable 5.2（xhigh）58 分、15.47 美元；Devin Fusion（Claude Opus 5.5 max 加 GPT-6 Luna high）58 分、8.75 美元；Claude Code 配 Claude Opus 5.5（max）58 分、12.61 美元。相对最后这一档，博文称每项任务少花 67%，token 大约一半，时间不到一半。",
+        "Terminal-Bench 4.1 写成官方榜截至 December 4, 2026。Fusion Max 是 71.2%，比 Claude Code 配 Opus 5.5（max）或 Fable 5.2（max）高 5.4 个百分点。评测总花费写成 2.0k 美元，对照是 4.7k 和 16.5k。脚注写费用用标价，不含促销折扣和订阅计划。",
+        "计费按 Fusion 实际调用的每个模型的标准价，Fusion 本身不另收费。到 2026 年 12 月 31 日，付费 Copilot 计划使用 Fusion 的模型费打九折。文档是同一句。文档写已正式提供的位置有 Visual Studio Code、Visual Studio、Copilot CLI、GitHub Copilot 应用、JetBrains、github.com 上的 Copilot 和 GitHub Mobile。可用模型还受计划、管理员政策以及数据驻留等限制；如果一个可用模型都没有，选择器里不会出现 Fusion。文档另有 Fusion Fast，写明用户不能选，只用于 Visual Studio Code 的行内聊天。按计划对照的那张表是图标，这次没有读出每一格。",
+        "博文还写了自己的实验：默认保持根模型后，根模型切换从 52% 降到 37% 的轮次；在 Copilot CLI 里按会话中的近期消息重判，相对每会话只路由一次，用户流失降 10.5%，成本高 7%。Fusion Max 在上述指数上的缓存命中率写成 95%。AT&T 的 Hari Pokhrel 只说 Standard 提高了 token 效率，没有给数字。",
+        "Artificial Analysis 的榜单页打开后是前端应用，正文里没有读到 60 分和 4.13 美元。这两项只采用博文里的表。"
+      ],
+      "conditions": [
+        "正式版不等于每个计划都能用每一档、每一个模型。",
+        "4.13 美元是标价对照，不是扣掉年底九折之后的价格。",
+        "指数和 Terminal-Bench 的日期都写成 12 月 4 日，不是 12 月 7 日新跑的。"
+      ],
+      "background": [
+        "2026-10-01 期写过 HydraFusion 以研究预览进入 VS Code 和 Copilot 应用，工作流是 Single、Cascade、Critique。",
+        "2026-10-15 期写过 HydraFusion Max，当时仍要打开研究预览。本期是同一条产品线改为正式版，并给出外部指数上的名次和单价。"
+      ],
+      "sources": [
+        {
+          "label": "GitHub Blog",
+          "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+          "kind": "primary",
+          "published_at": "2026-12-07T16:54:29.000Z",
+          "verified": true,
+          "note": "核验说明（GitHub Blog）：article:published_time 与 datePublished 都是 2026-12-07T16:54:29.000Z。正式版、三档、三种工作流、指数表、Terminal-Bench 71.2%、九折和实验数字都取自这篇。指数和 Terminal-Bench 的日期写成 December 4, 2026。榜单页本身没有核对到这张表。"
+        },
+        {
+          "label": "GitHub Docs",
+          "url": "https://docs.github.com/en/copilot/concepts/models/copilot-fusion",
+          "kind": "secondary",
+          "published_at": null,
+          "verified": true,
+          "note": "核验说明（GitHub Docs）：正式提供的客户端、按模型计费、付费计划到 2026 年 12 月 31 日模型费九折，以及 Fusion Fast 不能手选，取自这篇。按计划列出的档位表是图标，没有读出每一格。页面没有单独的发布时间。"
+        }
+      ],
+      "lede": "GitHub 12 月 7 日把 Copilot Fusion 从研究预览改为正式版。博文称 Fusion Max 在编程智能体指数上得 60 分、排第一，每项任务 4.13 美元，约是 Claude Code 配 Opus 5.5 的三分之一。付费计划到 12 月 31 日模型费九折。",
+      "caveat": "60 分和 4.13 美元是博文引用的 12 月 4 日榜，九折不在这张标价里。"
+    },
+    {
+      "id": "interoperable-context",
+      "placement": "story",
+      "window": "in_window",
+      "title": "四家公司承诺让智能体的上下文互通",
+      "kicker": "行业 · 多家公司",
+      "facts": [
+        "The Verge 的 article:published_time 是 2026-12-07T18:26:12+00:00，dateModified 相同。可见时间是 Dec 7, 2026, 6:26 PM UTC。作者 Emma Roth。",
+        "正文写 OpenAI、Nvidia、Microsoft 和 Notion 支持一项新倡议，要让不同平台的智能体连起来，并写早些时候 Bloomberg 已经报道。它把这项安排称为 “Interoperable Context”，说这些公司承诺采用新的和已有的标准，以便在不同智能体之间共享 skills、plugins 和 instructions。",
+        "正文引文是：Moving forward, we, the companies building agents and context systems, commit to expanding support for standards that enable interoperable context. Where standards already exist, we will adopt and extend them. Where they don’t, we will develop them together as AI evolves.",
+        "正文写它们承认已有的 Model Context Protocol、AGENTS.md、Agent Skills 和 Agent Plugins，并说这些 “are just the start.” 没有写出新规范的名称、版本或上线日期。",
+        "Bloomberg 的 datePublished 是 2026-12-07T16:30:00.000Z，作者是 Dina Bass。页面描述写 Nvidia、Microsoft 和 OpenAI 在组建联盟，让用户能在不同人工智能智能体之间交换数据。可见文字还写到 Notion，以及它们承诺扩展对新旧标准的支持，以便共享数据和上下文，并写它们发了一封信邀请其他公司加入。这句话后面被截断。文章在付费墙后面，没有读完。"
+      ],
+      "conditions": [
+        "这是采用或共同制定标准的承诺，不是已经发布的新协议。",
+        "公开信全文没有打开。彭博的正文没有读完。"
+      ],
+      "background": [
+        "MCP、AGENTS.md、Agent Skills 和 Agent Plugins 是文中点到的已有做法，不是这次新发布的规范。"
+      ],
+      "sources": [
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+          "kind": "primary",
+          "published_at": "2026-12-07T18:26:12+00:00",
+          "verified": true,
+          "note": "核验说明（The Verge）：article:published_time 是 2026-12-07T18:26:12+00:00。四家公司、Interoperable Context、共享 skills、plugins 和 instructions 的承诺，以及 MCP、AGENTS.md、Agent Skills、Agent Plugins “are just the start”，取自这篇。没有打开公开信。"
+        },
+        {
+          "label": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful",
+          "kind": "secondary",
+          "published_at": "2026-12-07T16:30:00.000Z",
+          "verified": true,
+          "note": "核验说明（Bloomberg）：datePublished 是 2026-12-07T16:30:00.000Z。描述里的联盟和交换数据，以及可见文字里的 Notion、扩展标准和邀请信，取自这次打开的页面。正文在付费墙后，没有读完。"
+        }
+      ],
+      "lede": "OpenAI、英伟达、微软和 Notion 承诺让不同智能体共享技能、插件和说明：已有标准就采用并扩展，没有就一起做。The Verge 写它们点了 MCP、AGENTS.md、Agent Skills 和 Agent Plugins，并说这些只是开始。",
+      "caveat": "这是互通承诺，不是已经发布的新协议。公开信和彭博正文没有读完。"
+    },
+    {
+      "id": "cohere-transcribe-2",
+      "placement": "story",
+      "window": "in_window",
+      "title": "Cohere 发布转写模型 Transcribe 2，另有 4.5 亿参数的 Nano",
+      "kicker": "开源 · Cohere",
+      "facts": [
+        "Cohere 博文的 datePublished 是 2026-12-07T14:00:59.654Z，dateModified 是 2026-12-07T14:00:00.000Z。页面说明写，Transcribe 2 是截至 December 2026 词错误率最低的开放权重英语转写模型，并带有 4.5 亿参数的 Nano 和词级时间戳。",
+        "博文称它是 Open ASR Leaderboard 上最准确的开放权重模型。七项公开英语集的词错误率写成 4.39%，比 Cohere Transcribe（03-2026）低 1.87 个百分点，比 OpenAI Whisper large-v3 低 3.45 个百分点。Nano 在同一项写成 5.22%，并称这项上胜过 ElevenLabs Scribe v3 和 Mistral Voxtral Mini Transcribe 3。数字注明 figures correct as of publication。FLEURS 上 14 种语言平均写成 2.99%。远场榜写成领先下一名 2.21 个百分点。许可是 Apache 2.0，权重在 Hugging Face，也可走 Cohere API 和 Model Vault。",
+        "Hugging Face 上 CohereLabs/cohere-transcribe-2.0 的 createdAt 是 2026-12-04T16:26:20.000Z，lastModified 是 2026-12-07T14:20:39.000Z。Nano 仓库的 createdAt 是 2026-12-04T16:26:26.000Z，lastModified 是 2026-12-07T14:20:40.000Z。12 月 4 日的提交标题是 “Add Cohere Transcribe 2”。12 月 7 日的提交包括更新榜单表，以及补上 vLLM 速度图并写 finalize release links。模型卡把 2B 的 safetensors 参数量写成 2,147,302,279，Nano 写成 456,018,823，卡上的整数是 450M。卡上的表标题写 Open ASR Leaderboard v1.18.0、4 December 2026。九项平均是 4.97，Nano 是 5.77，前代是 6.72；七项公开集与博文一致，是 4.39、5.22 和 6.26。斜体表示他们自己跑的。同一张表里 Zoom Scribe v2.1 Pro 的九项平均是 4.87。卡上另写，一台 H100 用 vLLM 跑长音频达到 4,310 RTFx；英语听评里，相对前代，70.8% 的比较更偏好 Transcribe 2。",
+        "TechCrunch 的 article:published_time 是 2026-12-07T14:00:00+00:00，dateModified 是 2026-12-07T18:33:23+00:00。文章写周一发布，Nano 可在消费级设备上跑，并称它是开放模型里排名最高、也胜过 ElevenLabs Scribe v3。它没有写出 4.39%。排名以博文和模型卡的表为准，不采用这句概括。"
+      ],
+      "conditions": [
+        "权重 12 月 4 日已经在 Hugging Face。12 月 7 日是博文、模型卡更新和报道，不是当天第一次上传。",
+        "4.39% 和 5.22% 是公司按 Open ASR 公开集写的，不是这次另行复测的。",
+        "没有在本机转写过音频。"
+      ],
+      "background": [
+        "2026-12-02 期写过 Mistral 的 Voxtral Transcribe 3。那是另一家的模型，词错误率不能并到这一条。"
+      ],
+      "sources": [
+        {
+          "label": "Cohere",
+          "url": "https://cohere.com/blog/transcribe-2",
+          "kind": "primary",
+          "published_at": "2026-12-07T14:00:59.654Z",
+          "verified": true,
+          "note": "核验说明（Cohere）：datePublished 是 2026-12-07T14:00:59.654Z，dateModified 是 2026-12-07T14:00:00.000Z。4.39%、1.87 个百分点、Nano 的 5.22%、Apache 2.0、FLEURS 2.99% 和远场榜领先 2.21 个百分点，取自这篇。九项平均和 Zoom 的 4.87 不在这篇的这段对比里。"
+        },
+        {
+          "label": "Hugging Face",
+          "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+          "kind": "secondary",
+          "published_at": "2026-12-07T14:20:39.000Z",
+          "verified": true,
+          "note": "核验说明（Hugging Face）：仓库 createdAt 是 2026-12-04T16:26:20.000Z，lastModified 是 2026-12-07T14:20:39.000Z。九项平均 4.97、七项公开集 4.39、Zoom 的 4.87、参数量、4,310 RTFx 和 70.8% 听评，取自模型卡。Nano 仓库的时间另见卡上链接，createdAt 是 2026-12-04T16:26:26.000Z。"
+        },
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+          "kind": "secondary",
+          "published_at": "2026-12-07T14:00:00+00:00",
+          "verified": true,
+          "note": "核验说明（TechCrunch）：article:published_time 是 2026-12-07T14:00:00+00:00。周一发布、450M 可在消费级设备上跑，与博文一致。文中“开放模型排名最高、胜过 Scribe v3”没有写出 4.39%，不采用这句概括。"
+        }
+      ],
+      "lede": "Cohere 12 月 7 日发布开源转写模型 Transcribe 2，并给出 4.5 亿参数的 Nano。博文称 2B 版在 Open ASR 七项公开英语集上的词错误率是 4.39%，比前代低 1.87 个百分点。权重按 Apache 2.0 放上 Hugging Face。",
+      "caveat": "4.39% 是公司按榜单写的。权重 12 月 4 日已在仓库，这篇是发布说明。"
+    }
+  ],
+  "contribution_count": 0,
+  "failure": null,
+  "content_hash": "sha256:67a00d3329866872f0e732b41281375809bb71b2934763448041e64c9c44bebd"
+}
