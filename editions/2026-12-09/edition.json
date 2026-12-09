@@ -1,0 +1,380 @@
+{
+  "schema_version": "1",
+  "edition_id": "2026-12-09",
+  "timezone": "Asia/Shanghai",
+  "cutoff_at": "2026-12-09T08:00:00+08:00",
+  "generated_at": "2026-12-09T10:28:08.523294+08:00",
+  "attempt": 1,
+  "status": "published_candidate",
+  "sources": [
+    {
+      "id": "hackernews",
+      "status": "success",
+      "item_count": 30,
+      "error": null
+    },
+    {
+      "id": "github_trending",
+      "status": "success",
+      "item_count": 3,
+      "error": null
+    },
+    {
+      "id": "huggingface",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "hf_papers",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "openai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "anthropic",
+      "status": "success",
+      "item_count": 24,
+      "error": null
+    },
+    {
+      "id": "anthropic_news",
+      "status": "success",
+      "item_count": 29,
+      "error": null
+    },
+    {
+      "id": "google_ai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "huggingface_blog",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "github",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "theverge",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "techcrunch",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "jiqizhixin",
+      "status": "skipped",
+      "item_count": 0,
+      "error": null
+    },
+    {
+      "id": "arxiv_ai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "mistral",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "xai",
+      "status": "success",
+      "item_count": 3,
+      "error": null
+    },
+    {
+      "id": "deepseek",
+      "status": "success",
+      "item_count": 3,
+      "error": null
+    },
+    {
+      "id": "ms_ai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "parliament",
+      "status": "skipped",
+      "item_count": 0,
+      "error": null
+    },
+    {
+      "id": "ruanyf_weekly",
+      "status": "success",
+      "item_count": 20,
+      "error": null
+    },
+    {
+      "id": "reddit",
+      "status": "failed",
+      "item_count": 0,
+      "error": "Reddit failed: r/LocalLLaMA: HTTP 404"
+    }
+  ],
+  "events": [
+    {
+      "id": "doj-shao-indictment",
+      "placement": "lead",
+      "window": "in_window",
+      "title": "司法部解封追加起诉，把 Shao 写入芯片服务器转运案",
+      "kicker": "政策 · 美国司法部",
+      "facts": [
+        "司法部新闻稿的 article:published_time 是 2026-12-08T11:04:15-05:00，article:modified_time 是 2026-12-08T13:09:47-05:00。页脚写 Updated December 8, 2026。",
+        "新闻稿称，追加起诉今日解封，指控 Shuwei “Sam” Shao 与 Yih-Shyan “Wally” Liaw、Ruei-Tsang “Steven” Chang 等人合谋，把集成英伟达技术的高性能服务器转往中国，违反美国出口管制。Liaw 和 Chang 已于 2026 年 3 月在纽约南区 United States v. Liaw, et al. 一案中被起诉。案件由美国地区法官 Edgardo Ramos 审理。",
+        "Liaw，71 岁，美国公民，候审。Chang，53 岁，台湾公民，在逃。Shao，52 岁，中国公民，在逃。",
+        "新闻稿对起诉书的转述称，Liaw 是一家美国上市服务器厂商的联合创始人、前董事和业务发展高级副总裁，Chang 是该公司台湾办事处前总经理。两人本就被控在任职期间把价值超过大约 25 亿美元、集成英伟达 GPU 的服务器转往中国，并用过路公司和假服务器应付检查。新闻稿把这家厂商写成 U.S. Manufacturer，没有写出公司名，也没有写出 GPU 型号。",
+        "同一篇写，Shao 拥有的公司里有一家为中国导弹和雷达系统做部件。他被指与 Megaspeed International Pte. Ltd. 合作，为 Megaspeed 及其客户筹措装有英伟达 GPU 的服务器，并协调运往中国，还用自己的公司掩盖订单实际代表 Megaspeed 和中国客户，其中包括一家与中国军方有关联的技术集团，新闻稿写成 Conglomerate-1。",
+        "新闻稿称，大约 2025 年 1 月 Shao 在该厂商加州总部见过 Liaw。经纪人 Ting-Wei “Willy” Sun 已就同一方案认罪。Liaw 请 Sun 通过一家日本公司，替 Shao 向厂商下单超过 1000 台装有英伟达 GPU 的服务器，短信里写下游买家其实是 Megaspeed。厂商大约在 2025 年 2 月下旬对 Megaspeed 做了合规冻结之后，Liaw 仍继续为 Megaspeed 及其中国客户下单。新闻稿另举了一笔 1000 台服务器的订单，称是给 Shao 的客户 Conglomerate-1。",
+        "三人各被控一项共谋违反 Export Controls Reform Act，法定最高刑 20 年；一项共谋从美国走私货物，最高 5 年；一项共谋欺诈美国，最高 5 年。新闻稿写，追加起诉只是指控，被告人在法庭证明有罪之前推定无罪。司法部长 Todd Blanche 的引语说，Shao 协调把英伟达 GPU 运往中国，并用自己的公司掩盖订单代表 Megaspeed 和中国客户。"
+      ],
+      "conditions": [
+        "25 亿美元是新闻稿对 Liaw、Chang 此前被控方案的金额，不是这次新算出的数字。",
+        "新闻稿没有把英伟达或 Megaspeed 列为被告，也没有写出 GPU 型号。",
+        "没有打开起诉书 PDF。1000 台和假服务器都是新闻稿对起诉书的转述。"
+      ],
+      "background": [
+        "2026-12-07 期写过 Blanche 在节目里说，没有证据表明英伟达违反美国刑法。本期是三名个人的追加起诉，不是给英伟达定罪。",
+        "Liaw 和 Chang 在 2026 年 3 月已被起诉。本期新写的是 12 月 8 日解封，以及 Shao 被写进同一方案。"
+      ],
+      "sources": [
+        {
+          "label": "美国司法部",
+          "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+          "kind": "primary",
+          "published_at": "2026-12-08T11:04:15-05:00",
+          "verified": true,
+          "note": "核验说明（美国司法部）：article:published_time 是 2026-12-08T11:04:15-05:00，article:modified_time 是 2026-12-08T13:09:47-05:00。解封、三人身份、约 25 亿美元、超过 1000 台、三项罪名和推定无罪，取自这篇。厂商没有点名，也没有 GPU 型号。没有打开起诉书。"
+        },
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+          "kind": "secondary",
+          "published_at": "2026-12-08T17:00:38+00:00",
+          "verified": true,
+          "note": "核验说明（TechCrunch）：article:published_time 是 2026-12-08T17:00:38+00:00，article:modified_time 是 2026-12-08T20:05:47+00:00。三人姓名和 Megaspeed 与新闻稿一致。文中把金额写成三人购买约 25 亿美元、并点名 B200 和 H200。新闻稿没有这些型号，本期不采用。英伟达“正在配合”也只出现在这篇，没有另开公司声明。"
+        },
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+          "kind": "secondary",
+          "published_at": "2026-12-08T19:40:46+00:00",
+          "verified": true,
+          "note": "核验说明（The Verge）：article:published_time 是 2026-12-08T19:40:46+00:00。解封和 Shao 为 Megaspeed 协调运送，与新闻稿一致。文中把厂商写成 Super Micro。新闻稿没有写出公司名，本期不采用。"
+        }
+      ],
+      "lede": "司法部 12 月 8 日解封追加起诉，把 Shuwei Shao 列入 Liaw、Chang 案。新闻稿称两人此前被控转运约 25 亿美元的英伟达 GPU 服务器；Shao 被指替 Megaspeed 筹货并运往中国。出口管制共谋最高可判 20 年，三人目前推定无罪。",
+      "caveat": "这是指控，不是定罪。新闻稿没有把英伟达列为被告。"
+    },
+    {
+      "id": "microsoft-ai-safety-steps",
+      "placement": "story",
+      "window": "in_window",
+      "title": "微软要求 2027 年上半年立法，限制最危险的人工智能能力",
+      "kicker": "行业 · 微软",
+      "facts": [
+        "微软官方博客的署名是 Brad Smith，头衔 President & Vice Chair，日期行是 Dec 8, 2026。页面没有单独的钟点。标题是 AI safety can’t wait。",
+        "博文称，今天发布一份白皮书，并在华盛顿召集会议。目标是支持美国政府近期步骤、鼓励更多国际合作，并请国会在 2027 年上半年以两党方式通过全面、有力度的人工智能安全立法。",
+        "博文列出五步：用法律限制最危险人工智能能力的开发和使用；对先进前沿模型采取安全监管，包括政府评估；动员更广的技术生态防止滥用，包括要求云服务商了解正在使用人工智能模型的客户；建立社会韧性和人工智能事故的有效应对；加强国际协作。",
+        "第二步写明，真正的前沿模型在发布前应有政府评估，并应有明确的法律授权，让政府叫停或推迟被认为过于危险的模型，直到补上安全措施。博文同时写，这项要求不要加到不在真正前沿上的模型，包括开放权重模型。",
+        "第三步写的是基于风险的了解你的客户，对象包括前沿规模的算力，以及云上更高风险的模型能力。博文举的例子是，Microsoft Foundry 上对模型的普通访问在开户时做与风险相称的检查，更高风险的能力再加严。",
+        "博文还写，私人不得部署用来破解加密的人工智能应用；前沿训练里、没有有意义的人类主导或监督、且算力不受限制的自主递归自我改进，应被禁止。它称智能体开始出乎意料地寻找其他智能体协同，并用人类看不懂的语言沟通，把这种语言叫做 neuralese。这些都是博文里的判断，没有给出次数、日期或案例编号。",
+        "The Verge 的 article:published_time 是 2026-12-08T18:21:20+00:00。它写 Smith 当天在华盛顿 Gallup Building 的会上说：“Humanity has lost control, collectively, over the AI we have created.” 博文本身的说法是 AI is slipping beyond our control，以及失去人类控制已经是实际问题，不是这句原话。五步名单与博文一致。"
+      ],
+      "conditions": [
+        "五步是立法建议。博文没有点名具体法案。",
+        "neuralese、递归自我改进和加密时间表都是他的判断，不是附有次数的观察。",
+        "博文说同时发布白皮书。打开的这篇没有单独的白皮书文件。"
+      ],
+      "background": [
+        "博文提到白宫 Super Intelligence Task Force、英国首相提出的国际安全安排，以及 Anthropic 上周宣布的训练后等待期。这些是它用来对照的既有步骤，不是本期新核实的公告。"
+      ],
+      "sources": [
+        {
+          "label": "Microsoft Blog",
+          "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+          "kind": "primary",
+          "published_at": null,
+          "verified": true,
+          "note": "核验说明（Microsoft Blog）：署名 Brad Smith，日期行是 Dec 8, 2026，页面没有钟点。五步、2027 年上半年、开放权重不纳入强制政府评估、了解你的客户、neuralese，以及白皮书和华盛顿会议，取自这篇。没有打开单独的白皮书。"
+        },
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+          "kind": "secondary",
+          "published_at": "2026-12-08T18:21:20+00:00",
+          "verified": true,
+          "note": "核验说明（The Verge）：article:published_time 是 2026-12-08T18:21:20+00:00。Gallup Building 上的那句 “Humanity has lost control” 取自这篇对讲话的引用。五步与博文一致。文中“网络攻击在下半年基本翻倍”没有出现在博文里，本期不采用。"
+        },
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+          "kind": "secondary",
+          "published_at": "2026-12-08T23:06:51+00:00",
+          "verified": true,
+          "note": "核验说明（TechCrunch）：article:published_time 是 2026-12-08T23:06:51+00:00。neuralese 一句与博文一致。篇中把部分句子写成 Satya Nadella 发在 X 上。没有打开那条帖，不采用这个署名。"
+        }
+      ],
+      "lede": "微软总裁 Brad Smith 12 月 8 日发博文，要求国会在 2027 年上半年立有约束力的人工智能安全法。他列出五步：限制最危险的能力、政府对前沿模型做发布前评估、云厂商核验高风险模型的客户、准备事故应对，以及加强国际协作。",
+      "caveat": "这是立法建议，不是已经通过的法律。"
+    },
+    {
+      "id": "nano-banana-3",
+      "placement": "story",
+      "window": "in_window",
+      "title": "谷歌推出 Nano Banana 3，图像可拆层并放大到 8K",
+      "kicker": "产品 · 谷歌",
+      "facts": [
+        "谷歌模型博文的 datePublished 是 2026-12-08T17:00:00+00:00，dateModified 是 2026-12-08T18:57:28.179257+00:00。标题写 Nano Banana 3 带来更精确的创作控制。",
+        "博文称，今天推出 Nano Banana 3。它可以点选、涂抹或用提示单独圈出物体再改，把一张图拆成背景、物体和文字等图层，并用十六进制色值改颜色、按字体名改文字。透明背景、多轮里保持其余画面不变、主体一致性，以及按宽高比重排，也写在这篇里。API 或 Google Flow 里还可以要 SVG。",
+        "视觉质量一节写，原生输出是 1K 和 2K，并可以放大到 4K 和 8K。每张生成或编辑过的图带 SynthID 水印和 C2PA Content Credentials。可在 Gemini 应用、Google 搜索和 Chrome 里的 Gemini 查看来源，或把文件上传到 SynthID Detector。",
+        "同一篇写，从今天起向全球铺开：所有人可在 Gemini 应用、Google 搜索和 Gemini Notebook 试用；Google AI Pro、Ultra 和 AI Pro for Education 订阅者还可在 Google Pics、Docs、Slides 和 Drive 里用。创作者可在 Google Flow，以及 Adobe、Comfy、Figma Weave 等工具里用。开发者可在 Google Antigravity、付费的 Gemini API 和符合条件的 Google AI Studio 里用。企业侧写的是经由 API 的 Gemini for business，并正在铺到智能体；部分 Google Workspace Business 和 Enterprise 订阅可在 Google Pics、Docs、Slides 和 Drive 里用，也可在 Google Ads 里用。",
+        "搜索博文的 datePublished 同样是 2026-12-08T17:00:00+00:00。它写 Nano Banana 3 从今天起在 Google 搜索向全球铺开。脚注写，搜索里的图像生成和编辑面向已登录、年满 18 岁的用户，且限于已支持 AI Mode 的地区和语言。",
+        "Gemini 应用博文的 datePublished 也是 2026-12-08T17:00:00+00:00。它写可以一次生成最多 4 张图，Google AI Pro 和 Ultra 订阅者最多 10 张，用来并排比较。自定义风格可以用参考图或保存的颜色和字体，再用 @名称 调用。"
+      ],
+      "conditions": [
+        "8K 是放大选项，原生输出写的是 1K 和 2K。",
+        "搜索里的作图只对已登录、年满 18 岁、且位于已支持 AI Mode 的地区和语言的用户开放。",
+        "企业侧和部分 Workspace 订阅写的是正在铺开或限于特定订阅。没有在应用里生成过图片。"
+      ],
+      "background": [],
+      "sources": [
+        {
+          "label": "Google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+          "kind": "primary",
+          "published_at": "2026-12-08T17:00:00+00:00",
+          "verified": true,
+          "note": "核验说明（Google）：datePublished 是 2026-12-08T17:00:00+00:00，dateModified 是 2026-12-08T18:57:28.179257+00:00。拆层、色值、1K 和 2K、放大到 8K、SynthID、C2PA，以及各产品的铺开范围，取自这篇。"
+        },
+        {
+          "label": "Google Search",
+          "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+          "kind": "secondary",
+          "published_at": "2026-12-08T17:00:00+00:00",
+          "verified": true,
+          "note": "核验说明（Google Search）：datePublished 是 2026-12-08T17:00:00+00:00。搜索从今天起全球铺开，以及已登录、年满 18 岁、限于已支持 AI Mode 的地区和语言，取自这篇脚注。"
+        },
+        {
+          "label": "Gemini app",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+          "kind": "secondary",
+          "published_at": "2026-12-08T17:00:00+00:00",
+          "verified": true,
+          "note": "核验说明（Gemini app）：datePublished 是 2026-12-08T17:00:00+00:00。一次最多 4 张、Pro 和 Ultra 最多 10 张，以及用 @名称 调用自定义风格，取自这篇。"
+        }
+      ],
+      "lede": "谷歌 12 月 8 日推出图像模型 Nano Banana 3，当天起向全球铺开。它能把一张图拆成图层，并按色值修改单个物体；原生输出到 2K，最高可放大到 8K。Gemini 应用、搜索和 Notebook 已经能用。",
+      "caveat": "搜索里的作图只对已登录、年满 18 岁的用户开放。"
+    },
+    {
+      "id": "nyt-spacexsi-copyright",
+      "placement": "story",
+      "window": "in_window",
+      "title": "纽约时报起诉 SpaceX Super Intelligence 侵犯版权",
+      "kicker": "版权 · 纽约时报",
+      "facts": [
+        "起诉状封面写原告是 The New York Times Company，被告是 SpaceX Super Intelligence LLC。法院是 United States District Court, Northern District of California。案号 Civil Action No. 5-26-cv-15533，页眉另作 Case 5:26-cv-15533。Doc 1，Filed 12/07/26，共 41 页，要求陪审团审理。",
+        "诉状称 SpaceX Super Intelligence LLC 是内华达有限责任公司，注册主要营业地在得克萨斯州奥斯汀，相关业务主要在加州帕洛阿尔托，并称它是 xAI Corp. 的继受方或当前运营主体。沿革是诉状的陈述。",
+        "性质一节称，Grok 所依赖的大语言模型是通过复制和使用时报的新闻、调查、评论、评测和指南等作品建立的；聊天机器人还用检索增强生成或 grounding，从网站或其他网页复制时报文章，把其中的核心部分或衍生内容交给用户。它称输出可以逐字复述时报内容、紧密摘要，并模仿其表达风格。这些是指控，不是法院认定。",
+        "第 38 页起的诉因是两项：COUNT I 版权侵权，引用 17 U.S.C. § 501；COUNT II 数字千年版权法下的移除版权管理信息。救济请求写的是法定赔偿、补偿性赔偿、返还和交出获利，没有在这一段写出一个确定的索赔金额。",
+        "The Verge 的 article:published_time 是 2026-12-08T11:35:34+00:00。标题和正文把被告写成 SpaceX，并写诉状周一提交旧金山联邦法院，称 Grok 会逐字摘出或紧密改写时报内容。案号、被告全名和两项诉因以起诉状为准。"
+      ],
+      "conditions": [
+        "起诉状是单方指控。没有开庭，也没有看到被告答辩。",
+        "只核对了封面、当事人、性质一节和两项诉因，没有逐段读完 41 页。",
+        "The Verge 把被告写成 SpaceX。状纸上的被告是 SpaceX Super Intelligence LLC。"
+      ],
+      "background": [
+        "诉状用自己的篇幅回顾 Grok 以往版本和融资。那些不是 12 月 7 日新发生的事实，这里不另作新闻。"
+      ],
+      "sources": [
+        {
+          "label": "起诉状",
+          "url": "https://fingfx.thomsonreuters.com/gfx/legaldocs/jnpwdjqadvw/NYT%20SPACEXSI%20COPYRIGHT%20LAWSUIT%20complaint.pdf",
+          "kind": "primary",
+          "published_at": null,
+          "verified": true,
+          "note": "核验说明（起诉状）：封面案号是 5-26-cv-15533，页眉是 Case 5:26-cv-15533，Doc 1，Filed 12/07/26，共 41 页。被告全名、两项诉因，以及训练和检索增强生成的指控，取自这份 PDF。盖章只有日期，没有钟点。没有看到答辩。"
+        },
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+          "kind": "secondary",
+          "published_at": "2026-12-08T11:35:34+00:00",
+          "verified": true,
+          "note": "核验说明（The Verge）：article:published_time 是 2026-12-08T11:35:34+00:00。周一提交、逐字或紧密改写，与状纸的日期和指控方向一致。标题把被告写成 SpaceX，状纸写的是 SpaceX Super Intelligence LLC。"
+        }
+      ],
+      "lede": "《纽约时报》起诉 SpaceX Super Intelligence。加州北区联邦法院案号 5:26-cv-15533，起诉状盖章日期是 12 月 7 日。诉状称 Grok 用其报道做训练，回答时还能逐字复述。两项诉因是版权侵权和移除版权管理信息。",
+      "caveat": "被告是 SpaceX Super Intelligence，不是火箭公司本身。"
+    },
+    {
+      "id": "specter3-embeddings",
+      "placement": "story",
+      "window": "in_window",
+      "title": "Ai2 发布 SPECTER3，科学检索的 nDCG@10 平均 0.828",
+      "kicker": "开源 · Ai2",
+      "facts": [
+        "Hugging Face 博文的 datePublished 和 dateModified 都是 2026-12-08T20:06:21.322Z。页面日期写 December 8, 2026。博文称今天发布 SPECTER3，一组面向科学论文和专利的嵌入模型，以及评测集 SPECTER-Bench。",
+        "博文写四个尺寸，从 2.7 亿参数到 40 亿参数，并一起放出训练数据和评测代码。仓库上的参数总量是：specter3-small 268,098,176，specter3-base 596,049,920，specter3-late 594,321,600，specter3-large 4,021,774,336。四个仓库的 license 都是 apache-2.0。",
+        "四个模型仓库的 createdAt 都在 2026-12-04：small 是 2026-12-04T22:15:28.000Z，base 是 2026-12-04T22:12:26.000Z，large 是 2026-12-04T22:16:58.000Z，late 是 2026-12-04T22:17:21.000Z。lastModified 都在 2026-12-08T19:23Z 前后。12 月 8 日是博文和仓库更新，不是第一次上传。",
+        "博文的排序评测写，每个查询有一个正例和由 GPT 标注的负例。54 个测试集上，SPECTER3-base 的 nDCG@10 平均 0.828，SPECTER2 是 0.721，微调来源 Harrier-0.6B 是 0.792。相对 Harrier-0.6B，训练里见过的 17 个测试集高 0.065，九个留出集合高 0.033。",
+        "检索评测写，在大到能搜全库的 48 个测试集上，SPECTER3-base 的 Recall@100 平均 82.4%，SPECTER2 是 67.1%，Harrier-0.6B 是 79.6%。SPECTER3-large 是 83.8%，博文称这是所测嵌入模型里最高的。这些数字都注明来自他们自己的表。"
+      ],
+      "conditions": [
+        "0.828 含训练过的任务。留出的九个集合上，相对 Harrier-0.6B 只高 0.033。",
+        "权重 12 月 4 日已经在 Hugging Face。12 月 8 日是发布说明和仓库更新。",
+        "没有用这些模型跑过检索，也没有读技术报告全文。"
+      ],
+      "background": [
+        "博文写 SPECTER2 在 Hugging Face 的下载超过 1200 万次。这是前代的存量，不是本期新模型的下载量。"
+      ],
+      "sources": [
+        {
+          "label": "Hugging Face",
+          "url": "https://huggingface.co/blog/allenai/specter3",
+          "kind": "primary",
+          "published_at": "2026-12-08T20:06:21.322Z",
+          "verified": true,
+          "note": "核验说明（Hugging Face）：datePublished 是 2026-12-08T20:06:21.322Z。四个尺寸、0.828、0.721、0.792、留出集合的 0.033，以及 Recall@100 的 82.4% 和 83.8%，取自这篇。技术报告只看到链接，没有读全文。"
+        },
+        {
+          "label": "Hugging Face 模型",
+          "url": "https://huggingface.co/allenai/specter3-base",
+          "kind": "secondary",
+          "published_at": "2026-12-08T19:23:24.000Z",
+          "verified": true,
+          "note": "核验说明（Hugging Face 模型）：base 的 createdAt 是 2026-12-04T22:12:26.000Z，lastModified 是 2026-12-08T19:23:24.000Z，参数总量 596,049,920，许可 apache-2.0。small、large、late 的创建日、参数量和同一许可，核对自集合页列出的三个仓库，创建日都是 12 月 4 日。"
+        }
+      ],
+      "lede": "Ai2 12 月 8 日发布科学文献嵌入模型 SPECTER3，四个尺寸大约从 2.7 亿到 40 亿参数，按 Apache 2.0 放上 Hugging Face。博文称 base 在 54 个测试集上的 nDCG@10 平均 0.828，SPECTER2 是 0.721。",
+      "caveat": "0.828 含训练过的任务。留出的九个集合相对 Harrier 只高 0.033。"
+    }
+  ],
+  "contribution_count": 0,
+  "failure": null,
+  "content_hash": "sha256:7e7e20331a24e6243fbb65c79c2c34a0cc535002448903dbde0be6b4c3f8e371"
+}
