@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="2026 年 12 月 11 日 AI 日报，含 6 条已策展内容。">
+  <title>AI 日报 · 2026 年 12 月 11 日</title>
+  <style>
+    :root {
+      --desk:#e7e3db; --paper:#faf7f0; --ink:#252621; --body:#45463f;
+      --muted:#65665c; --rule:#c7c2b7; --accent:#91472f; --wash:#f0ebe0;
+      --serif:"Songti SC","STSong","Noto Serif CJK SC","SimSun",serif;
+      --display-latin:"Didot","Bodoni 72","Times New Roman",serif;
+      --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
+    }
+    * { box-sizing:border-box; }
+    html { color-scheme:light; scroll-padding-top:24px; }
+    body { margin:0; color:var(--body); background:var(--desk); font:17px/1.85 var(--sans); -webkit-text-size-adjust:100%; }
+    a { color:var(--accent); text-decoration-thickness:1px; text-underline-offset:4px; }
+    a:hover { color:var(--ink); }
+    a:focus-visible, summary:focus-visible { outline:2px solid var(--accent); outline-offset:4px; }
+    p { margin:0 0 14px; }
+    h1,h2,h3 { color:var(--ink); font-family:var(--serif); font-weight:700; }
+    h1,h2,h3,p,li { overflow-wrap:anywhere; }
+    time { font-variant-numeric:tabular-nums; }
+    .skip-link { position:absolute; top:-80px; left:16px; padding:8px 16px; background:var(--paper); z-index:1; }
+    .skip-link:focus { top:12px; }
+    .paper { width:min(1120px,calc(100% - 64px)); margin:32px auto; padding:28px 48px 20px; background:var(--paper); border:1px solid #b9b4a9; box-shadow:0 8px 36px #2526210b; }
+    .edition { color:var(--muted); font-size:13px; letter-spacing:.03em; }
+    .masthead { padding:20px 0 19px; text-align:center; border-bottom:4px double var(--ink); }
+    .masthead h1 { display:flex; justify-content:center; align-items:center; gap:.18em; margin:0; padding-left:3px; font-size:60px; font-weight:400; line-height:1; }
+    .masthead-latin { position:relative; top:.1em; font-family:var(--display-latin); font-size:1.18em; line-height:1; letter-spacing:.035em; margin-right:-.035em; }
+    .masthead-han { font-family:var(--serif); line-height:1; letter-spacing:.04em; margin-right:-.04em; }
+    .masthead p { margin:10px 0 0; padding-left:.26em; color:var(--muted); font-size:11px; letter-spacing:.26em; }
+    .edition-note { margin:15px 0 0; padding:10px 14px; background:var(--wash); border-left:2px solid var(--accent); color:var(--muted); font-size:13px; line-height:1.8; }
+    .reading-index { display:flex; flex-wrap:wrap; align-items:center; gap:0 20px; padding:8px 0 0; font-size:13px; }
+    .reading-index span { color:var(--muted); font-size:12px; }
+    .reading-index a { display:inline-flex; align-items:center; min-height:44px; color:var(--body); text-decoration:none; }
+    .lead { padding:22px 0 25px; border-bottom:2px solid var(--ink); }
+    .kicker { display:flex; align-items:center; flex-wrap:wrap; gap:8px 12px; margin:0 0 11px; color:var(--muted); font-size:13px; line-height:1.6; }
+    .lead .kicker,.story .kicker,.desk-story .kicker { justify-content:center; }
+    .tag { color:var(--accent); font-weight:600; letter-spacing:.05em; }
+    .lead h2 { margin:0 auto 19px; text-align:center; text-wrap:balance; font-size:34px; line-height:1.45; letter-spacing:-.015em; }
+    .lead-copy { max-width:810px; margin:auto; }
+    .condition { margin:16px 0 13px; padding:1px 0 1px 13px; border-left:2px solid var(--rule); font-size:15px; line-height:1.85; }
+    .condition strong { color:var(--ink); }
+    .condition ul { margin:6px 0 0; padding-left:1.15em; }
+    .condition li + li { margin-top:4px; }
+    .source { display:flex; flex-wrap:wrap; align-items:center; gap:2px 18px; margin:5px 0 0; font-size:13px; line-height:1.6; }
+    .source a { display:inline-flex; align-items:center; min-height:40px; gap:7px; }
+    .source a::after { content:"↗"; font-size:12px; }
+    .source-note { margin:0; color:var(--muted); font-size:12px; }
+    .columns { display:grid; grid-template-columns:minmax(0,1.35fr) minmax(0,1fr); gap:32px; padding-top:27px; }
+    .columns--single { display:block; max-width:810px; margin:auto; }
+    .news-column,.desk-column { min-width:0; }
+    .desk-column { padding-left:32px; border-left:1px solid var(--rule); font-size:16px; }
+    .columns--single .desk-column { padding-left:0; border-left:0; }
+    .section-heading { display:flex; align-items:baseline; justify-content:space-between; gap:12px; margin-bottom:21px; padding-bottom:10px; border-bottom:1px solid var(--ink); }
+    .section-heading h2 { margin:0; font-size:24px; line-height:1.35; }
+    .section-heading span { color:var(--muted); font-size:10px; letter-spacing:.1em; }
+    .story + .story,.desk-story + .desk-story { margin-top:22px; padding-top:23px; border-top:1px dashed var(--rule); }
+    .story h3,.desk-story h3 { margin:0 auto 13px; text-align:center; text-wrap:balance; font-size:23px; line-height:1.5; }
+    details { border-top:1px solid var(--rule); margin:15px 0 4px; font-size:15px; }
+    summary { cursor:pointer; min-height:44px; padding:9px 2px; color:var(--accent); font-size:14px; }
+    details[open] summary { margin-bottom:7px; }
+    details ul { margin:0 0 14px; padding-left:21px; }
+    .paper-footer { margin-top:28px; padding-top:15px; border-top:4px double var(--ink); color:var(--muted); font-size:12px; line-height:1.85; }
+    .footer-line { display:flex; justify-content:flex-end; align-items:center; min-height:44px; font-size:11px; }
+    .footer-line a { display:inline-flex; align-items:center; min-height:44px; font-size:12px; letter-spacing:0; }
+    @media (max-width:820px) {
+      .paper { width:calc(100% - 32px); margin:16px auto; padding:24px 28px 16px; }
+      .columns { gap:24px; } .desk-column { padding-left:24px; } .lead h2 { font-size:32px; }
+    }
+    @media (max-width:680px) {
+      body { background:var(--paper); font-size:16px; }
+      .paper { width:100%; margin:0; padding:19px 22px 10px; border:0; box-shadow:none; }
+      .edition { font-size:11px; }
+      .masthead { padding:23px 0 17px; } .masthead h1 { font-size:45px; }
+      .masthead p { padding-left:.2em; font-size:9px; letter-spacing:.2em; }
+      .edition-note { margin-top:13px; padding:10px 12px; font-size:12px; }
+      .reading-index { gap:0 16px; padding-top:4px; } .reading-index span { width:100%; margin-top:12px; }
+      .lead { padding:20px 0; }
+      .lead .kicker,.story .kicker,.desk-story .kicker { justify-content:flex-start; }
+      .lead h2 { text-align:left; font-size:28px; line-height:1.5; margin-bottom:17px; }
+      .story h3,.desk-story h3 { text-align:left; margin-left:0; margin-right:0; }
+      .condition { font-size:14px; padding-left:11px; }
+      .source { gap:0 16px; } .source a { min-height:44px; }
+      .columns { grid-template-columns:minmax(0,1fr); gap:28px; padding-top:24px; }
+      .desk-column { padding-left:0; border-left:0; }
+      .section-heading { margin-bottom:19px; } .section-heading h2 { font-size:23px; }
+      .story h3,.desk-story h3 { font-size:22px; }
+    }
+    @media print {
+      body { background:white; font-size:12pt; }
+      .paper { width:100%; margin:0; padding:0; border:0; box-shadow:none; }
+      .columns { display:block; } .desk-column { border:0; padding:20px 0 0; }
+      .story,.desk-story { break-inside:avoid; } .skip-link,.footer-line a { display:none; }
+    }
+  </style>
+<style>.caveat{margin:0 0 10px;color:var(--muted);font-size:14px;line-height:1.7}</style></head>
+<body id="top">
+  <a class="skip-link" href="#main">跳到正文</a>
+  <div class="paper">
+    <header>
+      <div class="edition"><time datetime="2026-12-11">2026 年 12 月 11 日</time> · 星期五</div>
+      <div class="masthead"><h1><span class="masthead-latin">AI</span> <span class="masthead-han">日报</span></h1><p lang="en">ARTIFICIAL INTELLIGENCE DAILY</p></div>
+      <p class="edition-note">截至 12 月 11 日 08:00（北京时间）。本期收录 6 条窗口内动态；另有 1 个来源采集失败，本期覆盖可能不完整。</p>
+    </header>
+    <nav class="reading-index" aria-label="本期阅读目录"><span>本期阅读</span><a href="#event-1">今日焦点</a><a href="#news">新闻速览</a></nav>
+    <main id="main" tabindex="-1"><article class="lead" id="event-1" aria-labelledby="event-1-title"><div class="kicker"><span class="tag">产品 · 谷歌</span><time datetime="2026-12-11T01:00:00+08:00">12.11 01:00 北京时间</time></div><h2 id="event-1-title">谷歌发布两款转写模型，单次可处理 8 小时录音</h2><div class="lead-copy"><p>谷歌 12 月 10 日发布 Gemini Transcribe Live 1 和 Transcribe 1。Live 1 覆盖 88 种语言的实时转写，Transcribe 1 单次可处理最长 8 小时录音。开发者当天可在 Gemini API 和 AI Studio 调用。</p><p class="caveat">限定：Gemini 应用和 YouTube 当天可用，Chrome 还在陆续开放。</p><div class="source"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/" target="_blank" rel="noopener noreferrer">原文 · Google</a></div><details><summary>详细与核验</summary><p>谷歌博客的 datePublished 是 2026-12-10T17:00:00+00:00，页面日期行是 Dec 10, 2026。</p><p>博文宣布当天推出 Gemini Transcribe Live 1 和 Gemini Transcribe 1。Live 1 面向实时流式语音代理和 8kHz 电话；Transcribe 1 面向预先录好的音频，单次最长 8 小时，带词级时间戳。两款都可以在一次请求里加入最多 1000 个自定义词。</p><p>Live 1 支持 88 种语言，Transcribe 1 支持 93 种语言。录音短于 15 分钟时，Transcribe 1 可在一次请求里分开最多 8 个说话人。博文写 Transcribe 1 处理预先录好的音频，比 Gemini 3.5 Transcribe 大约快 30%。</p><p>谷歌给出的外部测试：Voice Arena 上，Live 1 的流式词错误率和实体准确率都排第 1，预先录好的音频排第 3。Artificial Analysis 上，Live 1 流式词错误率 2.6%，总排名第 3；Transcribe 1 非流式词错误率 2.2%，博文写比 2.6% 更低。FLEURS 的 25 种主要语言里，有 19 种词错误率或字错误率低于 5%。这些是他们引用的榜单，不是本期复测。</p><p>开发者当天可通过 Gemini API 和 Google AI Studio 使用。企业版在 Gemini for business 的 API 和控制台正式开放。消费者当天可在 Gemini 应用，以及 YouTube 全部视频（含 Shorts）的自动字幕里用。Chrome 和 Google Antigravity 仍在陆续推出。</p><div class="condition"><strong>适用范围：</strong><ul><li>8 个说话人的分离只写了短于 15 分钟的录音，不能理解成 8 小时录音也能分开 8 个人。</li><li>词错误率来自谷歌引用的 Voice Arena、Artificial Analysis 和 FLEURS，没有复测。</li><li>Chrome 和 Antigravity 是陆续推出，不是博文所说的当天全量。</li></ul></div><details><summary>展开：背景与补充</summary><ul><li>博文把前代称作 Gemini 3.5 Transcribe Live 和 Gemini 3.5 Transcribe。那是对照，不是这次新发布的型号。</li></ul></details><div class="source"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/" target="_blank" rel="noopener noreferrer">Google · 一手来源 · 已核对</a><a href="https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model" target="_blank" rel="noopener noreferrer">The Verge · 补充来源 · 已核对</a></div><p class="source-note">核验说明（Google）：核验说明（Google）：datePublished 是 2026-12-10T17:00:00+00:00，日期行是 Dec 10, 2026。88 与 93 种语言、8 小时、1000 个自定义词、15 分钟内最多 8 个说话人、约 30%，以及 API、AI Studio、Gemini 应用、YouTube、Chrome 和 Antigravity 的开放范围，取自这篇。词错误率也取自这篇引用的榜单，没有复测。</p><p class="source-note">核验说明（The Verge）：核验说明（The Verge）：article:published_time 是 2026-12-10T19:29:32+00:00。8 小时、1000 个自定义词、15 分钟内 8 个说话人、约 30% 与谷歌博客一致。这篇把 Chrome 和 Antigravity 写成一并可用。谷歌写的是陆续推出，本期采用谷歌的范围。88 和 93 种语言这篇没有写。</p></details></div></article><div class="columns columns--single"><section class="news-column" id="news" aria-labelledby="news-heading"><div class="section-heading"><h2 id="news-heading">新闻速览</h2><span lang="en">IN BRIEF</span></div><article class="story" id="event-2" aria-labelledby="event-2-title"><div class="kicker"><span class="tag">政策 · Anthropic</span><time datetime="2026-12-10T08:00:00+08:00">12.10 08:00 北京时间</time></div><h3 id="event-2-title">Anthropic 把自动研发风险从 low 改成 uncertain</h3><div><p>Anthropic 12 月 10 日更新 8 月的风险报告：误对齐仍评为 low，但比当时更高；自动做 AI 研发的风险从 low 改为 uncertain，也就是不再确信它低。文中把最强内部模型称为 Model 7。</p><p class="caveat">限定：评级里有主观判断。推迟预训练到 1 月，是引用 CEO 已发表的文章。</p><div class="source"><a href="https://www.anthropic.com/news/risk-report-updates" target="_blank" rel="noopener noreferrer">原文 · Anthropic</a></div><details><summary>详细与核验</summary><p>Anthropic 新闻页写 Published Dec 10, 2026，分类是 Announcements。datePublished 是 2026-12-10T00:00:00.000Z。dateModified 是 2026-12-11T00:24:09.783Z，晚于本期窗口截止，页面没有修改说明。下面的判断按当前页面。</p><p>这篇更新 2026 年 8 月的 Risk Report，分两条：误对齐，以及用模型自动做 AI 研发。误对齐的灾难性风险现在评为 low，但比 8 月更高。8 月他们认为证据指向 very low，当时仍按 low 处理，因为还在分析几起网络安全评测里的事件。这篇写明，这次上调不是因为内部事故，也不是因为观察到某次对齐相关的行为，而是当前最强内部模型（文中称 Model 7）比 8 月报告覆盖的模型强得多，更难有把握。</p><p>自动做 AI 研发的灾难性风险，8 月评为 low，现在改为 uncertain。他们的定义是：不能再确信风险低，但说 medium 或 high 又过头。主要理由是安全：他们不认为任何前沿实验室目前的措施，挡得住最老练、资源最足的攻击者偷走模型权重或其他关键资产。</p><p>他们写还没有完全自动做 AI 研发，也就是模型还不能从零做出自己的下一代。但已经出现一些例子：模型自己从头到尾做出一项改进，并且好到可以直接用在生产里。文中说，若不刻意放慢能力提升，开发还会再加速。</p><p>缓解措施分两块。一是放慢前沿模型，包括内部使用的模型。文中写，正如 CEO Dario Amodei 在最近一篇文章里所说，下一代前沿模型的预训练已推迟到 1 月，用来加强权重安全和对其对齐的把握；若进展不够还会再推迟。较小规模的研发、实验性预训练，以及对已有基座模型的后训练没有暂停。他们还在试验：新前沿模型先等 14 天，再用于能力研究。这项试验对本次风险更新里的模型并未生效，以后也可能改。二是把更多资源投到安全和安保。下一份完整风险报告计划在未来几个月发布。</p><div class="condition"><strong>适用范围：</strong><ul><li>low 和 uncertain 是他们自己的等级。文中承认新评级部分依赖主观判断。</li><li>推迟预训练到 1 月，这篇是在引用 CEO 已发表的文章，不是这条更新首次宣布。没有另核那篇文章的日期。</li><li>dateModified 晚于窗口截止。没有改动说明，不能把截止后可能的字句变动拆出来。</li><li>没有打开文中链接的两份更新正文，事实以这篇新闻稿里写明的句子为准。</li></ul></div><details><summary>展开：背景与补充</summary><ul><li>脚注写，灾难性风险在他们的 RSP 里泛指先进 AI 最严重的潜在伤害。加州 SB 53 等法律里的定义，他们放到另做的合规框架，不在这篇展开。</li></ul></details><div class="source"><a href="https://www.anthropic.com/news/risk-report-updates" target="_blank" rel="noopener noreferrer">Anthropic · 一手来源 · 已核对</a></div><p class="source-note">核验说明（Anthropic）：核验说明（Anthropic）：页面写 Published Dec 10, 2026。datePublished 是 2026-12-10T00:00:00.000Z，dateModified 是 2026-12-11T00:24:09.783Z，晚于本期窗口截止，页面没有修改说明。low、uncertain、Model 7、没有内部事故、14 天等待，以及预训练推迟是引用 CEO 近文，取自当前这篇。没有打开两份更新正文的链接。</p></details></div></article><article class="story" id="event-3" aria-labelledby="event-3-title"><div class="kicker"><span class="tag">行业 · 英伟达</span><time datetime="2026-12-11T05:28:16+08:00">12.11 05:28 北京时间</time></div><h3 id="event-3-title">英伟达计划自持区域云整机，并限制 Vera Rubin</h3><div><p>黄仁勋在众议院情报委员会闭门听证的准备稿里写，英伟达计划向区域云厂商供整机，并在整个使用寿命内保留所有权。Vera Rubin 只按这套框架提供，云厂商须披露最终用户。</p><p class="caveat">限定：这是准备稿里的计划，不是已经完成的合同。</p><div class="source"><a href="https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing" target="_blank" rel="noopener noreferrer">原文 · The Verge</a></div><details><summary>详细与核验</summary><p>The Verge 的 article:published_time 是 2026-12-10T21:28:16+00:00，页面时间行是 Dec 10, 2026, 9:28 PM UTC。作者是 Emma Roth。这篇登出了黄仁勋准备稿的全文，并写这是给美国众议院情报委员会一场闭门听证会准备的。</p><p>准备稿写，对区域云厂商，英伟达计划改成端到端的合规供货：提供完整、集成的计算机系统，并在整个使用寿命内保留所有权，以便知道每套系统在哪、谁在用。</p><p>这套框架包括定期实物检查，以及用 NVIDIA Fleet Intelligence 核对 GPU 的身份和位置。云厂商必须向英伟达披露最终用户，并在提供访问之前取得美国商务部要求的许可。英伟达的情报团队还会把相关情报分享给美国政府。</p><p>准备稿写，Blackwell 是上一代，Vera Rubin 是最新一代，已经在量产。从现在起，并与美国政府协调，他们计划只在这套框架下向区域云厂商提供 Vera Rubin。</p><p>他以 Megaspeed 为例：若当时已有这套模式，转售的顾虑会被挡住，因为云厂商不能转售自己不拥有的系统。准备稿还写，近期报道似乎证实英伟达芯片已被转往中国；只遵守出口管制不够。</p><div class="condition"><strong>适用范围：</strong><ul><li>这是闭门听证会的准备稿，用的是 plan to。不是已经签完的供货合同，也没有委员会的公开记录。</li><li>全文以 The Verge 登出的准备稿为准。没有在英伟达官网看到同一份讲稿。</li><li>TechCrunch 写，要求非美国 neocloud 使用 Fleet Intelligence 是英伟达此前已经说过的。本期不把这个软件本身当成今天第一次公布。</li></ul></div><details><summary>展开：背景与补充</summary><ul><li>准备稿开头还有一段关于个人安全判断的道歉。本期只记录新的供货安排。</li></ul></details><div class="source"><a href="https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing" target="_blank" rel="noopener noreferrer">The Verge · 一手来源 · 已核对</a><a href="https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/" target="_blank" rel="noopener noreferrer">TechCrunch · 补充来源 · 已核对</a></div><p class="source-note">核验说明（The Verge）：核验说明（The Verge）：article:published_time 是 2026-12-10T21:28:16+00:00。自持整机、整个使用寿命、定期实物检查、Fleet Intelligence、披露最终用户、商务部许可，以及 Vera Rubin 只按该框架提供，取自这篇登出的准备稿全文。闭门会议没有委员会公开记录。没有在英伟达官网看到同一份讲稿。</p><p class="source-note">核验说明（TechCrunch）：核验说明（TechCrunch）：article:published_time 是 2026-12-10T21:20:03+00:00。端到端合规供货、保留所有权、披露最终用户和商务部许可，与 The Verge 上的准备稿一致。这篇称场合是闭门简报，并写 Fleet Intelligence 的要求是此前已经宣布的。本期采用准备稿里的 plan to，不把该软件当成今天的新发布。</p></details></div></article><article class="story" id="event-4" aria-labelledby="event-4-title"><div class="kicker"><span class="tag">开源 · Zyphra</span></div><h3 id="event-4-title">Zyphra 开源扩散模型，称 SWE-bench 得分 61.1%</h3><div><p>Zyphra 放出 ZAYA1.5-8B-Diffusion，88 亿参数里激活 13 亿，一次前向完成起草和核对。公司称 SWE-bench Verified 为 61.1%，最快是自回归的 2.1 倍。Apache 2.0 权重已放上 Hugging Face。</p><p class="caveat">限定：61.1% 和 2.1 倍是公司自己的测试。</p><div class="source"><a href="https://www.zyphra.com/our-work/zaya1.5-8b-diffusion" target="_blank" rel="noopener noreferrer">原文 · Zyphra</a></div><details><summary>详细与核验</summary><p>Zyphra 博文的日期行是 December 10, 2026，地点 San Francisco，没有钟点。datePublished 只有 2026-12-10，没有时区。作者署名为 Robert Washbourne、Rishi Iyer、Jinzhao Wang、Henry Zheng、Sungyeon Yang、Ryan Lorig-Roach、Erik Edward Aldape、Ganesh Nanduru、Andrew Greene、Muyu He、Beren Millidge。</p><p>ZAYA1.5-8B-Diffusion 是自推测的扩散语言模型，总参数 88 亿，激活 13 亿。同一套权重用掩码扩散起草一块 token，再在同一次前向里按自回归核对，输出分布与自回归解码相同。博文写，最快是同一套权重自回归解码速度的 2.1 倍。从 1 路到 64 路并发，大约是 1.7 到 2.1 倍。</p><p>博文写，它在 SWE-bench Verified 上得分 61.1%；16 项编程、代理和推理评测平均 49.5%，与 Nemotron 3.5 Lightning 相当，规模不到后者的三分之一。另外两项是 WorkBuddy Coding 54.6%、WorkBuddy Office 60.4%，比 Qwen3.5-4B 和 Ling-3.0-Tiny 高 8 到 23 分。这些都是他们自己的数字。</p><p>吞吐测试用 478 条最长 32k token 的代理和推理提示。单张 NVIDIA B200 上，单请求大约每秒 1200 token；128 路并发时，解码可持续超过每秒 25000 token。三个批量代理演示：100 个模拟任务解开 87 个，171 个真实 bug 复现 132 个，20 个用公开支出数据做的月末结账完成 17 个。171 个 bug 的那次跑完用了 18 分钟。</p><p>博文写模型以 Apache 2.0 开源，并有 vLLM 的首日支持。Hugging Face 上的 Zyphra/ZAYA1.5-8B-Diffusion 页面可以打开，license 为 apache-2.0，gated 为 false。该页 time 的 title 是 2026-12-10T17:02:28.213Z。</p><div class="condition"><strong>适用范围：</strong><ul><li>61.1%、49.5% 和 2.1 倍都是 Zyphra 自己的测试，没有复现。</li><li>博文日期没有钟点。权重页的时间戳落在窗口内，用来确认权重大约在那时已经挂出。没有下载权重文件。</li></ul></div><details><summary>展开：背景与补充</summary><ul><li>博文把新方法说成共享的 draft canvas：一块掩码 token 服务各种接受长度，再用一个小的 Markov head 修正。这是相对他们所说的更早单次前向设计。</li></ul></details><div class="source"><a href="https://www.zyphra.com/our-work/zaya1.5-8b-diffusion" target="_blank" rel="noopener noreferrer">Zyphra · 一手来源 · 已核对</a><a href="https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion" target="_blank" rel="noopener noreferrer">Hugging Face · 补充来源 · 已核对</a></div><p class="source-note">核验说明（Zyphra）：核验说明（Zyphra）：日期行是 December 10, 2026，地点 San Francisco，没有钟点。datePublished 只有 2026-12-10，没有时区。88 亿与 13 亿参数、61.1%、49.5%、1.7 到 2.1 倍、每秒 1200 与 25000 token、Apache 2.0 和 vLLM，取自这篇。没有复现评测。</p><p class="source-note">核验说明（Hugging Face）：核验说明（Hugging Face）：模型页可以打开。time 的 datetime 属性是 2026-12-10T17:02:28，没有时区；title 属性是 2026-12-10T17:02:28.213Z，本期采用后者。页面写 license 为 apache-2.0，gated 为 false。没有下载权重文件。</p></details></div></article><article class="story" id="event-5" aria-labelledby="event-5-title"><div class="kicker"><span class="tag">研究 · Ai2</span><time datetime="2026-12-10T23:05:52.374000+08:00">12.10 23:05 北京时间</time></div><h3 id="event-5-title">Ai2 预告下一代 Olmo，训练算力大约少 70%</h3><div><p>Ai2 预告下一代 Olmo：总参数 726 亿，每 token 激活 41 亿，用 3072 颗 TPU v4 预训练 14 万亿 token，耗时 17.8 天。初步成绩不低于 Olmo 3 32B，训练算力大约少 70%。公开版计划到 2027 年初。</p><p class="caveat">限定：后训练未完成。权重目前只接受非商业研究的提前申请。</p><div class="source"><a href="https://huggingface.co/blog/allenai/google-cloud-neurips" target="_blank" rel="noopener noreferrer">原文 · Allen Institute</a></div><details><summary>详细与核验</summary><p>Hugging Face 上 Allen Institute 的博文 datePublished 是 2026-12-10T15:05:52.374Z，页面写 Published December 10, 2026。作者是 Kyle Wiggers。</p><p>他们与 Google Cloud 合作，预告下一代 Olmo：混合专家模型，总参数 726 亿，每个 token 激活 41 亿。用一片 3072 颗 Cloud TPU v4，在 14 万亿 token 上预训练，博文写耗时 17.8 天。后文又写，422 个墙钟小时里，406.5 小时（96.3%）是训练步，7.0 小时是检查点和评测，8.4 小时是从意外重启中恢复。17.8 天和 422 小时没有逐项对上，两数都照录。峰值 MFU 从 10 月初的 12% 升到大约 30%。</p><p>初步评测与 Olmo 3 32B 持平或更好，训练算力大约少 70%。这是他们的初步结果。预训练在 11 月 18 日结束；同一片 TPU 上又做了中期训练和监督微调。强化学习仍在进行。</p><p>公开版本的目标是 2027 年初。后训练完成之前，他们不给出和别的开放模型的完整对比，也不给出运行所需资源。非商业研究若要用下一代 Olmo 的检查点，需要申请提前访问。博文还写，12 月 10 日在亚特兰大 NeurIPS 的谷歌展台有方法和结果介绍。</p><p>架构和数据配方是 Ai2 的，TPU 容量和硬件协同设计来自 Google Cloud，包括专家粒度和 7:1 的混合注意力比例。训练栈写的是 JAX、MaxText、Cloud Pathways（单控制器跨 768 台主机）、Pallas 和 GKE。</p><div class="condition"><strong>适用范围：</strong><ul><li>这是早期结果。后训练未完成，权重没有公开下载，只接受非商业研究的提前申请。</li><li>70% 和与 Olmo 3 32B 的比较是他们的初步评测，没有复现。</li><li>17.8 天和 422 个墙钟小时都按原文保留，没有改成同一个数。</li></ul></div><details><summary>展开：背景与补充</summary><ul><li>9 月 Google Cloud 复现 Olmo 3 7B 的预训练，是这篇所说的更早合作，不是这次的新模型。</li></ul></details><div class="source"><a href="https://huggingface.co/blog/allenai/google-cloud-neurips" target="_blank" rel="noopener noreferrer">Allen Institute · 一手来源 · 已核对</a></div><p class="source-note">核验说明（Allen Institute）：核验说明（Allen Institute）：datePublished 是 2026-12-10T15:05:52.374Z。726 亿与 41 亿参数、3072 颗 TPU v4、14 万亿 token、17.8 天、422 小时、约 70%、11 月 18 日预训练结束、2027 年初公开，以及非商业研究需申请，取自这篇。没有申请提前访问，也没有看到可公开下载的权重。</p></details></div></article><article class="story" id="event-6" aria-labelledby="event-6-title"><div class="kicker"><span class="tag">产品 · 谷歌</span><time datetime="2026-12-11T01:00:00+08:00">12.11 01:00 北京时间</time></div><h3 id="event-6-title">SynthID Detector 开始核对 C2PA 内容凭证</h3><div><p>谷歌 12 月 10 日更新 SynthID Detector，上传的图像、视频和音频会同时核对 C2PA 内容凭证和 SynthID 水印。新加入的伙伴是 HeyGen。Verify AI API 对图像正式开放。</p><p class="caveat">限定：没写检测器要不要登录，也没写是否收费。</p><div class="source"><a href="https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/" target="_blank" rel="noopener noreferrer">原文 · Google</a></div><details><summary>详细与核验</summary><p>谷歌这篇短讯的 datePublished 是 2026-12-10T17:00:00+00:00，dateModified 是 2026-12-10T17:00:02.197820+00:00。页面分析把篇幅标成 short。作者栏是空的。</p><p>SynthID Detector 现在检查上传的图像、视频和音频里的 C2PA 内容凭证，同时也检查谷歌和合作方的 SynthID 不可见水印。点名的合作方是 OpenAI、NVIDIA、Kakao、Apple，以及新伙伴 HeyGen。</p><p>同一天，Google Cloud 把 Verify AI API 对图像正式开放。这个 API 把 C2PA 内容凭证和更广的 AI 图像检测放在一起。短讯没有写视频和音频是否也进入这个 API。</p><div class="condition"><strong>适用范围：</strong><ul><li>短讯没有写检测器要不要登录、是否收费、哪些地区能用。</li><li>Verify AI API 这次写明正式开放的是图像，不是视频或音频。</li></ul></div><div class="source"><a href="https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/" target="_blank" rel="noopener noreferrer">Google · 一手来源 · 已核对</a></div><p class="source-note">核验说明（Google）：核验说明（Google）：datePublished 是 2026-12-10T17:00:00+00:00。C2PA 与 SynthID 同时检查图像、视频和音频，合作方含 OpenAI、NVIDIA、Kakao、Apple 和新伙伴 HeyGen，以及 Verify AI API 对图像正式开放，取自这篇短讯。没有登录检测器。</p></details></div></article></section></div></main>
+    <footer class="paper-footer">
+      <div class="footer-line"><a href="#top">回到报头 ↑</a></div>
+    </footer>
+  </div>
+</body>
+</html>
