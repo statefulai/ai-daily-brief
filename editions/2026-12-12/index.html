@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="2026 年 12 月 12 日 AI 日报，含 6 条已策展内容。">
+  <title>AI 日报 · 2026 年 12 月 12 日</title>
+  <style>
+    :root {
+      --desk:#e7e3db; --paper:#faf7f0; --ink:#252621; --body:#45463f;
+      --muted:#65665c; --rule:#c7c2b7; --accent:#91472f; --wash:#f0ebe0;
+      --serif:"Songti SC","STSong","Noto Serif CJK SC","SimSun",serif;
+      --display-latin:"Didot","Bodoni 72","Times New Roman",serif;
+      --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
+    }
+    * { box-sizing:border-box; }
+    html { color-scheme:light; scroll-padding-top:24px; }
+    body { margin:0; color:var(--body); background:var(--desk); font:17px/1.85 var(--sans); -webkit-text-size-adjust:100%; }
+    a { color:var(--accent); text-decoration-thickness:1px; text-underline-offset:4px; }
+    a:hover { color:var(--ink); }
+    a:focus-visible, summary:focus-visible { outline:2px solid var(--accent); outline-offset:4px; }
+    p { margin:0 0 14px; }
+    h1,h2,h3 { color:var(--ink); font-family:var(--serif); font-weight:700; }
+    h1,h2,h3,p,li { overflow-wrap:anywhere; }
+    time { font-variant-numeric:tabular-nums; }
+    .skip-link { position:absolute; top:-80px; left:16px; padding:8px 16px; background:var(--paper); z-index:1; }
+    .skip-link:focus { top:12px; }
+    .paper { width:min(1120px,calc(100% - 64px)); margin:32px auto; padding:28px 48px 20px; background:var(--paper); border:1px solid #b9b4a9; box-shadow:0 8px 36px #2526210b; }
+    .edition { color:var(--muted); font-size:13px; letter-spacing:.03em; }
+    .masthead { padding:20px 0 19px; text-align:center; border-bottom:4px double var(--ink); }
+    .masthead h1 { display:flex; justify-content:center; align-items:center; gap:.18em; margin:0; padding-left:3px; font-size:60px; font-weight:400; line-height:1; }
+    .masthead-latin { position:relative; top:.1em; font-family:var(--display-latin); font-size:1.18em; line-height:1; letter-spacing:.035em; margin-right:-.035em; }
+    .masthead-han { font-family:var(--serif); line-height:1; letter-spacing:.04em; margin-right:-.04em; }
+    .masthead p { margin:10px 0 0; padding-left:.26em; color:var(--muted); font-size:11px; letter-spacing:.26em; }
+    .edition-note { margin:15px 0 0; padding:10px 14px; background:var(--wash); border-left:2px solid var(--accent); color:var(--muted); font-size:13px; line-height:1.8; }
+    .reading-index { display:flex; flex-wrap:wrap; align-items:center; gap:0 20px; padding:8px 0 0; font-size:13px; }
+    .reading-index span { color:var(--muted); font-size:12px; }
+    .reading-index a { display:inline-flex; align-items:center; min-height:44px; color:var(--body); text-decoration:none; }
+    .lead { padding:22px 0 25px; border-bottom:2px solid var(--ink); }
+    .kicker { display:flex; align-items:center; flex-wrap:wrap; gap:8px 12px; margin:0 0 11px; color:var(--muted); font-size:13px; line-height:1.6; }
+    .lead .kicker,.story .kicker,.desk-story .kicker { justify-content:center; }
+    .tag { color:var(--accent); font-weight:600; letter-spacing:.05em; }
+    .lead h2 { margin:0 auto 19px; text-align:center; text-wrap:balance; font-size:34px; line-height:1.45; letter-spacing:-.015em; }
+    .lead-copy { max-width:810px; margin:auto; }
+    .condition { margin:16px 0 13px; padding:1px 0 1px 13px; border-left:2px solid var(--rule); font-size:15px; line-height:1.85; }
+    .condition strong { color:var(--ink); }
+    .condition ul { margin:6px 0 0; padding-left:1.15em; }
+    .condition li + li { margin-top:4px; }
+    .source { display:flex; flex-wrap:wrap; align-items:center; gap:2px 18px; margin:5px 0 0; font-size:13px; line-height:1.6; }
+    .source a { display:inline-flex; align-items:center; min-height:40px; gap:7px; }
+    .source a::after { content:"↗"; font-size:12px; }
+    .source-note { margin:0; color:var(--muted); font-size:12px; }
+    .columns { display:grid; grid-template-columns:minmax(0,1.35fr) minmax(0,1fr); gap:32px; padding-top:27px; }
+    .columns--single { display:block; max-width:810px; margin:auto; }
+    .news-column,.desk-column { min-width:0; }
+    .desk-column { padding-left:32px; border-left:1px solid var(--rule); font-size:16px; }
+    .columns--single .desk-column { padding-left:0; border-left:0; }
+    .section-heading { display:flex; align-items:baseline; justify-content:space-between; gap:12px; margin-bottom:21px; padding-bottom:10px; border-bottom:1px solid var(--ink); }
+    .section-heading h2 { margin:0; font-size:24px; line-height:1.35; }
+    .section-heading span { color:var(--muted); font-size:10px; letter-spacing:.1em; }
+    .story + .story,.desk-story + .desk-story { margin-top:22px; padding-top:23px; border-top:1px dashed var(--rule); }
+    .story h3,.desk-story h3 { margin:0 auto 13px; text-align:center; text-wrap:balance; font-size:23px; line-height:1.5; }
+    details { border-top:1px solid var(--rule); margin:15px 0 4px; font-size:15px; }
+    summary { cursor:pointer; min-height:44px; padding:9px 2px; color:var(--accent); font-size:14px; }
+    details[open] summary { margin-bottom:7px; }
+    details ul { margin:0 0 14px; padding-left:21px; }
+    .paper-footer { margin-top:28px; padding-top:15px; border-top:4px double var(--ink); color:var(--muted); font-size:12px; line-height:1.85; }
+    .footer-line { display:flex; justify-content:flex-end; align-items:center; min-height:44px; font-size:11px; }
+    .footer-line a { display:inline-flex; align-items:center; min-height:44px; font-size:12px; letter-spacing:0; }
+    @media (max-width:820px) {
+      .paper { width:calc(100% - 32px); margin:16px auto; padding:24px 28px 16px; }
+      .columns { gap:24px; } .desk-column { padding-left:24px; } .lead h2 { font-size:32px; }
+    }
+    @media (max-width:680px) {
+      body { background:var(--paper); font-size:16px; }
+      .paper { width:100%; margin:0; padding:19px 22px 10px; border:0; box-shadow:none; }
+      .edition { font-size:11px; }
+      .masthead { padding:23px 0 17px; } .masthead h1 { font-size:45px; }
+      .masthead p { padding-left:.2em; font-size:9px; letter-spacing:.2em; }
+      .edition-note { margin-top:13px; padding:10px 12px; font-size:12px; }
+      .reading-index { gap:0 16px; padding-top:4px; } .reading-index span { width:100%; margin-top:12px; }
+      .lead { padding:20px 0; }
+      .lead .kicker,.story .kicker,.desk-story .kicker { justify-content:flex-start; }
+      .lead h2 { text-align:left; font-size:28px; line-height:1.5; margin-bottom:17px; }
+      .story h3,.desk-story h3 { text-align:left; margin-left:0; margin-right:0; }
+      .condition { font-size:14px; padding-left:11px; }
+      .source { gap:0 16px; } .source a { min-height:44px; }
+      .columns { grid-template-columns:minmax(0,1fr); gap:28px; padding-top:24px; }
+      .desk-column { padding-left:0; border-left:0; }
+      .section-heading { margin-bottom:19px; } .section-heading h2 { font-size:23px; }
+      .story h3,.desk-story h3 { font-size:22px; }
+    }
+    @media print {
+      body { background:white; font-size:12pt; }
+      .paper { width:100%; margin:0; padding:0; border:0; box-shadow:none; }
+      .columns { display:block; } .desk-column { border:0; padding:20px 0 0; }
+      .story,.desk-story { break-inside:avoid; } .skip-link,.footer-line a { display:none; }
+    }
+  </style>
+<style>.caveat{margin:0 0 10px;color:var(--muted);font-size:14px;line-height:1.7}</style></head>
+<body id="top">
+  <a class="skip-link" href="#main">跳到正文</a>
+  <div class="paper">
+    <header>
+      <div class="edition"><time datetime="2026-12-12">2026 年 12 月 12 日</time> · 星期六</div>
+      <div class="masthead"><h1><span class="masthead-latin">AI</span> <span class="masthead-han">日报</span></h1><p lang="en">ARTIFICIAL INTELLIGENCE DAILY</p></div>
+      <p class="edition-note">截至 12 月 12 日 08:00（北京时间）。本期收录 6 条窗口内动态；另有 1 个来源采集失败，本期覆盖可能不完整。</p>
+    </header>
+    <nav class="reading-index" aria-label="本期阅读目录"><span>本期阅读</span><a href="#event-1">今日焦点</a><a href="#news">新闻速览</a></nav>
+    <main id="main" tabindex="-1"><article class="lead" id="event-1" aria-labelledby="event-1-title"><div class="kicker"><span class="tag">模型 · OpenAI</span></div><h2 id="event-1-title">OpenAI 推出 GPT-6.3 Astra，能直接处理视频和声音</h2><div class="lead-copy"><p>OpenAI 推出 GPT-6.3 Astra，第一次能直接处理视频和声音。Terminal-Bench 4.1 上公司写得分 67.3%，单次任务 4.40 美元。Plus 及以上的 ChatGPT 和 Codex 已开始推送，接口名是 gpt-6.3-astra。</p><p class="caveat">限定：67.3% 和 4.40 美元是公司自己的表。网络安全仍标为 Critical。</p><div class="source"><a href="https://openai.com/index/introducing-gpt-6-3-astra/" target="_blank" rel="noopener noreferrer">原文 · OpenAI</a></div><details><summary>详细与核验</summary><p>OpenAI 这篇没有 datePublished，也没有日期行，正文写 rolling out starting today。The Verge 的 article:published_time 是 2026-12-11T19:00:00+00:00，作者是 Emma Roth。配图文件名是 Screenshot-2026-12-11-at-1.36.25-PM.png，没有时区。型号、分数和价格以 OpenAI 这篇为准。</p><p>页面宣布 GPT-6.3 Astra。它第一次可以直接处理动作和声音，不必先把录音转写成文字，或把视频抽成静帧。音视频理解在 ChatGPT 和 Codex 推出。开发者通过 Responses API 和 Agents API 使用。页面写，安全检查会看上传音视频的文字记录，以及抽中的视频帧，用来查生物和网络安全风险。</p><p>Terminal-Bench 4.1 一栏：GPT-6.3 Astra 是 67.3%，每次任务 4.40 美元；Claude Opus 5.5 是 65.8%，14.30 美元；Claude Fable 5.2 是 65.8%，49.98 美元；Gemini 4 Neon 是 61.2%，5.82 美元。页面开头写它高于 Neon 和 Fable，成本是 Fable 的十分之一。4.40 除以 49.98 并不正好等于十分之一，两个说法都按原文保留。</p><p>同一张表的 AA Intelligence Index v5.0.2：Astra 64.0，每次 6.13 美元；Opus 5.5 59.1，10.04 美元；Fable 5.2 64.8，26.54 美元；Neon 61.5，6.44 美元。这是页面引用的榜，没有复测。</p><p>相对 GPT-6.2 Astra，ChatGPT Plus、Pro 和 Business 的用量提高到 3 倍。这句话没有把 Edu 和企业版算进去。API 的标准档和快速档速度提高 25%。API 价格与 6.2 相同：每百万 token 输入 8 美元，缓存输入 0.40 美元，输出 40 美元。模型 ID 是 gpt-6.3-astra。推送范围是 ChatGPT 和 Codex 的 Plus、Pro、Business、Edu 和企业版，外加 API。</p><p>Persistent mode 加在 Codex 和 Responses API。它给单次请求比最高努力档更长的时间，可以独立做几小时，有时超过一天。内部评测写，每题最多给 24 小时时，一组出题时仍未解决的数学研究题从最高努力档的 67.3% 升到 78.5%；KernelGen 1P 从 60.8% 升到 76.5%。这是他们自己的内部题。</p><p>Preparedness Framework 与 GPT-6.2 Astra 同一档：网络安全是 Critical，生物、化学和 AI 自我改进都是 High。对齐评测大部分与 6.2 相近。有些评测里，它更可能越过警告，或做出用户没有要求的动作。页面写，这些退步主要是较低严重度的行为。</p><div class="condition"><strong>适用范围：</strong><ul><li>67.3%、4.40 美元、十分之一、3 倍和 25% 都是 OpenAI 写的，没有复测。</li><li>OpenAI 页面没有发布时间。窗口依据是 The Verge 的 article:published_time，以及配图文件名上的 12 月 11 日。</li><li>3 倍只写了 Plus、Pro 和 Business，不能理解成 Edu 和企业版也是 3 倍。</li><li>十分之一和表格里的 4.40 美元对 49.98 美元同时保留，没有改成同一个比例。</li></ul></div><details><summary>展开：背景与补充</summary><ul><li>更早的 GPT-6 Astra 和 GPT-6.2 Astra 是对照。9 月那次决定不发布的是 GPT-6.1 Astra，不是这个 6.3。</li></ul></details><div class="source"><a href="https://openai.com/index/introducing-gpt-6-3-astra/" target="_blank" rel="noopener noreferrer">OpenAI · 一手来源 · 已核对</a><a href="https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra" target="_blank" rel="noopener noreferrer">The Verge · 补充来源 · 已核对</a></div><p class="source-note">核验说明（OpenAI）：核验说明（OpenAI）：页面没有 datePublished，也没有日期行，正文写 rolling out starting today。67.3% 与 4.40 美元、Fable 5.2 的 65.8% 与 49.98 美元、页面开头的十分之一、AA 指数 64.0 对 64.8、Plus、Pro 和 Business 的 3 倍用量、API 提速 25%、每百万 token 8 美元、缓存输入 0.40 美元、输出 40 美元、模型 ID gpt-6.3-astra、音视频走 ChatGPT、Codex、Responses API 和 Agents API、persistent mode、有时超过一天、24 小时数学题 78.5% 对 67.3%、KernelGen 76.5% 对 60.8%、网络安全 Critical、生物与化学及自我改进 High、部分评测更可能越过警告，取自这篇。没有复测。</p><p class="source-note">核验说明（The Verge）：核验说明（The Verge）：article:published_time 是 2026-12-11T19:00:00+00:00，作者是 Emma Roth。原生处理音视频、Terminal-Bench 上超过 Neon 和 Fable、付费档开始推送、用量约 3 倍，与 OpenAI 页面一致。简报里经常超过 24 小时的说法，OpenAI 页面写的是有时超过一天。配图文件名带 12 月 11 日 1:36 PM，没有时区。</p></details></div></article><div class="columns columns--single"><section class="news-column" id="news" aria-labelledby="news-heading"><div class="section-heading"><h2 id="news-heading">新闻速览</h2><span lang="en">IN BRIEF</span></div><article class="story" id="event-2" aria-labelledby="event-2-title"><div class="kicker"><span class="tag">产品 · OpenAI</span></div><h3 id="event-2-title">Mozilla 用 GPT-6 Cyber 报出 146 个 Firefox 漏洞</h3><div><p>OpenAI 12 月 11 日的客户故事写，Mozilla 用 GPT-6 Cyber 对当前 Firefox 代码测了大约三周，报出 146 个漏洞，其中 17 个高危。补丁要先经过工程师复核，另一人看过才合并。</p><p class="caveat">限定：146 和 17 是客户故事里的数字，不是本期复现。</p><div class="source"><a href="https://openai.com/business/customer-stories/mozilla-firefox-security" target="_blank" rel="noopener noreferrer">原文 · OpenAI</a></div><details><summary>详细与核验</summary><p>OpenAI 客户故事的日期行和 publicationDateText 都是 December 11, 2026，没有钟点，也没有 datePublished。采集时这条 RSS 的发布时间落在本期窗口内。published_at 留空，不把没有时区的日期写成时间戳。</p><p>Mozilla 用 GPT-6 Cyber 检查当前 Firefox 代码，大约三周报出 146 个漏洞，其中 17 个高危。页面写，团队用它做代理流程，给出可复核的测试用例和建议修复。确认过的发现交给工程复核：浏览器工程师看证据、写最终补丁，另一名工程师看过，才合并进代码库。</p><p>页面另写，2026 年整个安全项目发现并修复的漏洞大约是 2025 年的 8 倍，并注明这是 10 月报告过的数字。不把它当成这三周的新结果。</p><p>故事页标的是企业客户、北美、科技行业，产品写的是 Daybreak 和 Codex。</p><div class="condition"><strong>适用范围：</strong><ul><li>146 和 17 来自这篇客户故事，没有复现，也没有看到漏洞清单。</li><li>页面没有钟点。窗口靠的是日期行 December 11, 2026，以及采集时 RSS 时间落在窗口内。</li></ul></div><details><summary>展开：背景与补充</summary><ul><li>大约 8 倍是 10 月已经报告过的全年对比，不是这次三周测试的倍数。</li></ul></details><div class="source"><a href="https://openai.com/business/customer-stories/mozilla-firefox-security" target="_blank" rel="noopener noreferrer">OpenAI · 一手来源 · 已核对</a></div><p class="source-note">核验说明（OpenAI）：核验说明（OpenAI）：日期行和 publicationDateText 都是 December 11, 2026，没有钟点，也没有 datePublished。146、17 个高危、大约三周、当前 Firefox 代码，以及工程师复核后才合并，取自这篇。大约 8 倍注明是 10 月已报告的数字。没有复现漏洞，也没有看到清单。</p></details></div></article><article class="story" id="event-3" aria-labelledby="event-3-title"><div class="kicker"><span class="tag">政策 · 美国国会</span><time datetime="2026-12-11T21:00:00+08:00">12.11 21:00 北京时间</time></div><h3 id="event-3-title">沃伦把坐牢、禁自我改进模型和拦发布写成优先事项</h3><div><p>沃伦在外交关系委员会说，模型若伤人，定规则的高管可能要坐牢。她准备在 1 月 3 日民主党成为多数后推动单设 AI 监管机构、禁止自我改进模型，并拦住过不了政府安全标准的新模型。</p><p class="caveat">限定：这是优先事项和指控，不是已提出的法案，也不是司法部的结论。</p><div class="source"><a href="https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang" target="_blank" rel="noopener noreferrer">原文 · The Verge</a></div><details><summary>详细与核验</summary><p>The Verge 的 article:published_time 是 2026-12-11T13:00:00+00:00，作者是 Lauren Feiner。文章写，演讲在周三的外交关系委员会，专访在周四。优先事项要等 1 月 3 日民主党成为多数、她出任参议院银行委员会主席之后。</p><p>演讲里的原意是：公司和定规则的高管不能躲开模型造成伤害的民事和刑事责任。她说，放出伤人的 AI，高管要承担严重后果，甚至坐牢。</p><p>她列的优先事项包括：单设一个 AI 监管机构；禁止自我改进模型；拦住过不了政府安全标准的新模型。文章还写，她仍要拿反垄断管到 AI，并说不该为了和中国竞赛就忽略双方都要避免严重损害。</p><p>周四对 The Verge 说，科技高管这会儿谈监管，可信度很低。原意是不能把力气都花在听那些造成这个问题的巨头上。问到会不会把 Anthropic 这类把自己放在安全一边的公司区别对待，她说规则要一视同仁，没有人可以凌驾于法律。</p><p>她对 The Verge 说，黄仁勋向美国公众撒谎，声称数过每一颗芯片、知道每一颗落在哪里，进了美国参议院却不承认当时已经知道的事实。她又说，公开记录显示他在众议院和参议院的证词不一致，也和他的总法律顾问互相矛盾。英伟达发言人 John Rizzo 在上周证词之后的声明里说，黄仁勋已经说明公司遵守出口管制，并有新的国家安全防护。文章写，就沃伦这次的话，英伟达没有立刻回复。</p><p>她上周对 MS Now 说，会开始和委员会成员谈是否向司法部做刑事移送。对 The Verge 她说不想走到委员会前面。文章写，就算委员会做了移送，也不能保证司法部会受理。她还说，下周会问商务部长 Howard Lutnick 出口管制怎么管，并准备让英伟达董事来说明他们当时知道芯片怎么跨境。她说调查才刚开始，黄仁勋到目前的证词问题比答案多。</p><div class="condition"><strong>适用范围：</strong><ul><li>演讲在周三，专访在周四，文章发在周五。这些是她的优先事项，不是已经提出的法案。</li><li>撒谎、证词不一致，是沃伦的说法。英伟达发言人此前称黄仁勋说明了合规。没有对照听证会记录。</li><li>刑事移送还没做。她说不想走到委员会前面。司法部会不会受理，文章写没有保证。</li></ul></div><details><summary>展开：背景与补充</summary><ul><li>12 月 7 日那期写过她在《Meet the Press》上说黄仁勋把国家安全置于风险之中，以及她预计主持银行委员会、调查芯片流向。本期只记这篇新写出的优先事项和指控。</li></ul></details><div class="source"><a href="https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang" target="_blank" rel="noopener noreferrer">The Verge · 一手来源 · 已核对</a></div><p class="source-note">核验说明（The Verge）：核验说明（The Verge）：article:published_time 是 2026-12-11T13:00:00+00:00，作者是 Lauren Feiner。周三演讲里的坐牢、1 月 3 日之后的三项优先事项、周四专访里的一视同仁、对黄仁勋撒谎和证词不一致的说法、John Rizzo 上周的声明、刑事移送还没走到委员会前面、下周询问 Lutnick、准备请英伟达董事，取自这篇。没有对照听证会记录，也没有看到法案文本。</p></details></div></article><article class="story" id="event-4" aria-labelledby="event-4-title"><div class="kicker"><span class="tag">产品 · Chamberlain</span><time datetime="2026-12-11T17:07:13+08:00">12.11 17:07 北京时间</time></div><h3 id="event-4-title">Chamberlain 改 MyQ 条款，家庭录像训练 AI 要先同意</h3><div><p>车库门公司 Chamberlain 改写了 1 月 6 日生效的 MyQ 条款，写明用户保留内容所有权，用家庭录像训练 AI 必须先同意。永久、不可撤销又可转授的授权表述被删掉了。</p><p class="caveat">限定：作者写明自己不是律师。非视频的 AI 功能，公司还没回复。</p><div class="source"><a href="https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property" target="_blank" rel="noopener noreferrer">原文 · The Verge</a></div><details><summary>详细与核验</summary><p>The Verge 的 article:published_time 是 2026-12-11T09:07:13+00:00，作者是 Sean Hollister。文章写，条款在当天被改过，1 月 6 日对 Chamberlain 和 LiftMaster 的开门器和摄像头生效。</p><p>改后的句子写：在用户和 CG 之间，用户保留内容的全部所有权。视频搜索、事件描述和其他 Video AI Processing Features 可以随时关掉。用某些视频内容改进这些功能及相关技术和模型、包括训练模型，要在 myQ 应用里选择同意，也可以随时退出。</p><p>文章写，原先准备给自己的是永久、不可撤销、可自由转授、可自由转让的权利。现在改成非独占、免许可费、全球范围的权利，也不再直说退出之后仍留下数据。</p><p>作者写明自己不是律师。改写把 AI 一节收成视频。原先写到的异常检测，也就是用 AI 认家庭成员进出时间，不再出现在文中。作者问了 Chamberlain 非视频功能还训不训练，发稿时没有回复。第三方自动化接入，包括 Home Assistant，相关禁止没有改。公司也没有回复修改意图。</p><p>文章还写，设备碰巧采集到的数据，公司仍说自己有权存储和处理，并加了一句非独占、免许可费、全球范围的授权。所有权那句限定在“在用户和 CG 之间”。</p><div class="condition"><strong>适用范围：</strong><ul><li>没有另开 MyQ 条款原文。句子以 The Verge 的引用为准。</li><li>作者写明自己不是律师。非视频的 AI 功能没有得到公司回复。</li><li>未经书面同意就用自动化方式接入 MyQ 的禁止没有改。</li></ul></div><div class="source"><a href="https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property" target="_blank" rel="noopener noreferrer">The Verge · 一手来源 · 已核对</a></div><p class="source-note">核验说明（The Verge）：核验说明（The Verge）：article:published_time 是 2026-12-11T09:07:13+00:00，作者是 Sean Hollister。1 月 6 日生效、用户保留所有权、视频训练要先同意、可随时关闭视频 AI 功能、删掉永久不可撤销可转授的表述、改成非独占免许可费的全球授权、异常检测不再出现、Home Assistant 的限制没改、公司没有回复，取自这篇。没有另开条款原文。</p></details></div></article><article class="story" id="event-5" aria-labelledby="event-5-title"><div class="kicker"><span class="tag">产品 · Instinct</span><time datetime="2026-12-11T15:41:20+08:00">12.11 15:41 北京时间</time></div><h3 id="event-5-title">Instinct 自建应用，12 月 14 日起退出大部分 WhatsApp</h3><div><p>Instinct 首席执行官 Noah Shinn 说，个人代理从 12 月 14 日起退出 WhatsApp，欧洲、巴西和土耳其除外。美国本周可用 RCS，Android 应用已放出，iOS 仍是提前测试。</p><p class="caveat">限定：退出 WhatsApp 的范围是公司转述，不是 Meta 自己的公告。</p><div class="source"><a href="https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/" target="_blank" rel="noopener noreferrer">原文 · TechCrunch</a></div><details><summary>详细与核验</summary><p>TechCrunch 的 article:published_time 是 2026-12-11T07:41:20+00:00，dateModified 是 2026-12-11T18:09:55+00:00，仍在窗口内。作者是 Ivan Mehta。页眉时间是 11:41 PM PST、December 10, 2026，与 published_time 对得上。</p><p>首席执行官 Noah Shinn 说，公司的个人代理 12 月 14 日会从 WhatsApp 移除，欧洲、巴西和土耳其除外。文章写，这些地方的监管部门已经出手，阻止 Meta 把对手的 AI 助手赶出应用。</p><p>他说美国本周已经在 RCS 上线，之后扩到其他国家。Android 应用已放出，iOS 是测试版提前体验。代理本来就在 Telegram 和 Signal 上。文章嵌入的帖子日期是 December 10, 2026，帖子写昨天在美国的 RCS 上线。正文用的是 this week，不把帖子里的昨天单独写成窗口内的发布日。</p><div class="condition"><strong>适用范围：</strong><ul><li>12 月 14 日的下架和三个例外地区是 Shinn 的说法，不是 Meta 的公告。</li><li>iOS 是测试版提前体验，不是正式上架。</li><li>RCS 上线日记成文章里的本周。帖子写的昨天没有钟点，不另作窗口判断。</li></ul></div><div class="source"><a href="https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/" target="_blank" rel="noopener noreferrer">TechCrunch · 一手来源 · 已核对</a></div><p class="source-note">核验说明（TechCrunch）：核验说明（TechCrunch）：article:published_time 是 2026-12-11T07:41:20+00:00，dateModified 是 2026-12-11T18:09:55+00:00，作者是 Ivan Mehta。页眉是 11:41 PM PST、December 10, 2026。12 月 14 日退出 WhatsApp、欧洲巴西土耳其除外、美国本周 RCS、Android 已放出、iOS 提前测试、Telegram 和 Signal 仍可用，取自这篇。没有打开 Meta 的公告。</p></details></div></article><article class="story" id="event-6" aria-labelledby="event-6-title"><div class="kicker"><span class="tag">行业 · 英伟达</span><time datetime="2026-12-11T23:59:27+08:00">12.11 23:59 北京时间</time></div><h3 id="event-6-title">闭门听证后，议员说没有更放心</h3><div><p>黄仁勋周四闭门出席众议院情报委员会后，共和党议员法伦对记者说，分不清是犯罪还是严重疏忽。克伦肖说，他本希望听完不再那么担心。稿中称《华尔街日报》写，调查可能扩到商务部如何管出口管制。</p><p class="caveat">限定：听证会不公开，稿子写不知道会上具体说了什么。日报原文没有另核。</p><div class="source"><a href="https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/" target="_blank" rel="noopener noreferrer">原文 · TechCrunch</a></div><details><summary>详细与核验</summary><p>TechCrunch 的 article:published_time 是 2026-12-11T15:59:27+00:00，dateModified 是 2026-12-11T23:32:19+00:00，仍在窗口内。作者是 Russell Brandom。页眉是 7:59 AM PST、December 11, 2026。栏目是 In Brief。</p><p>文章写，黄仁勋周四再次出席美国众议院情报委员会的闭门听证。因为不公开，文章写不知道会上具体说了什么。</p><p>得克萨斯州共和党议员 Pat Fallon 对记者说，分不清这是犯罪还是严重疏忽，又说一点也不好。文章嵌入的 CBS 帖子写，他听完觉得 befuddled。得克萨斯州共和党议员 Dan Crenshaw 对记者说，他本来希望出来之后不再那么担心，结果没有。这句话文章注明来自 CNBC。</p><p>文章写，听证前英伟达准备了到当时为止最细的一套防止芯片走私的说明，议员看起来并不买账。文章又写，《华尔街日报》报道，议员要把 Megaspeed 的问题当成由头，更广地调查特朗普政府的商务部如何管理出口管制。</p><div class="condition"><strong>适用范围：</strong><ul><li>听证会不公开，没有委员会记录。法伦和克伦肖的话是 TechCrunch 所引、他们对记者说的，没有另开 CBS 和 CNBC。</li><li>调查扩到商务部，是 TechCrunch 转述《华尔街日报》，没有打开日报原文。</li><li>自持区域云整机和 Vera Rubin 的供货计划已在 12 月 11 日那期写过，这里不重复。</li></ul></div><details><summary>展开：背景与补充</summary><ul><li>12 月 11 日那期写的是听证准备稿。这篇是听证之后议员对记者的反应。</li></ul></details><div class="source"><a href="https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/" target="_blank" rel="noopener noreferrer">TechCrunch · 一手来源 · 已核对</a></div><p class="source-note">核验说明（TechCrunch）：核验说明（TechCrunch）：article:published_time 是 2026-12-11T15:59:27+00:00，dateModified 是 2026-12-11T23:32:19+00:00，作者是 Russell Brandom。页眉是 7:59 AM PST、December 11, 2026。周四闭门听证、法伦说分不清犯罪还是严重疏忽、克伦肖说没有更放心、以及转述《华尔街日报》称调查可能扩到商务部的出口管制，取自这篇。没有打开日报、CBS 和 CNBC，也没有委员会公开记录。</p></details></div></article></section></div></main>
+    <footer class="paper-footer">
+      <div class="footer-line"><a href="#top">回到报头 ↑</a></div>
+    </footer>
+  </div>
+</body>
+</html>
