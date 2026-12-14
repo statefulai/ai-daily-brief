@@ -684,29 +684,43 @@ def _parse_ruanyf_markdown(
 
 
 async def fetch_reddit(config: dict) -> list[NewsItem]:
-    """Read hot posts from each subreddit's public Atom feed.
+    """Read a public community feed.
 
-    /r/{sub}/hot.json returns HTTP 403 to this client. /r/{sub}/.rss returns
-    titles, permalinks, and publish dates. Those entries have no score, so
-    min_score is not applied, and the feed does not mark stickied posts.
+    /r/{sub}/hot.json and the subreddit HTML return HTTP 403 to this client.
+    /r/{sub}/.rss returns HTTP 404 with an empty Atom document titled
+    "Not Found". A configured `url` is fetched instead. Entries have no
+    score, so min_score is not applied, and the feed does not mark stickied
+    posts.
     """
-    subreddits = config.get("subreddits", ["LocalLLaMA"])
     top_n = config.get("top_n", 15)
     items = []
     errors: list[str] = []
+    feed_url = config.get("url")
+    if isinstance(feed_url, str) and feed_url.strip():
+        source_name = config.get("name") or "Reddit"
+        targets = [(feed_url.strip(), source_name, _host(feed_url), _tag(source_name))]
+    else:
+        targets = [
+            (
+                f"https://www.reddit.com/r/{sub}/.rss",
+                f"Reddit r/{sub}",
+                f"r/{sub}",
+                sub.lower(),
+            )
+            for sub in config.get("subreddits", ["LocalLLaMA"])
+        ]
 
     async with _client() as client:
-        for sub in subreddits:
-            url = f"https://www.reddit.com/r/{sub}/.rss"
+        for url, source_name, label, tag in targets:
             try:
                 resp = await client.get(url)
                 if resp.status_code != 200:
-                    logger.warning(f"Reddit r/{sub} returned {resp.status_code}")
-                    errors.append(f"r/{sub}: HTTP {resp.status_code}")
+                    logger.warning(f"Reddit {label} returned {resp.status_code}")
+                    errors.append(f"{label}: HTTP {resp.status_code}")
                     continue
                 parsed = feedparser.parse(resp.content)
                 if not parsed.version and not parsed.entries:
-                    errors.append(f"r/{sub}: HTTP 200 but not a feed")
+                    errors.append(f"{label}: HTTP 200 but not a feed")
                     continue
                 count = 0
                 for entry in parsed.entries:
@@ -720,17 +734,17 @@ async def fetch_reddit(config: dict) -> list[NewsItem]:
                     items.append(NewsItem(
                         title=title,
                         url=link,
-                        source=f"Reddit r/{sub}",
+                        source=source_name,
                         summary=re.sub(r"<[^>]+>", "", entry.get("summary", ""))[:200],
                         published=datetime.fromtimestamp(timegm(timestamp), tz=timezone.utc),
-                        tags=["reddit", sub.lower()],
+                        tags=["reddit", tag],
                     ))
                     count += 1
                     if count >= top_n:
                         break
             except Exception as e:
-                logger.warning(f"Failed to fetch Reddit r/{sub}: {e}")
-                errors.append(f"r/{sub}: {e}")
+                logger.warning(f"Failed to fetch Reddit {label}: {e}")
+                errors.append(f"{label}: {e}")
 
     if not items and errors:
         raise SourceFetchError("Reddit failed: " + "; ".join(errors))
