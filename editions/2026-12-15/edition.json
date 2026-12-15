@@ -1,0 +1,378 @@
+{
+  "schema_version": "1",
+  "edition_id": "2026-12-15",
+  "timezone": "Asia/Shanghai",
+  "cutoff_at": "2026-12-15T08:00:00+08:00",
+  "generated_at": "2026-12-15T10:00:36.401568+08:00",
+  "attempt": 2,
+  "status": "published_candidate",
+  "sources": [
+    {
+      "id": "hackernews",
+      "status": "success",
+      "item_count": 30,
+      "error": null
+    },
+    {
+      "id": "github_trending",
+      "status": "success",
+      "item_count": 2,
+      "error": null
+    },
+    {
+      "id": "huggingface",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "hf_papers",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "openai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "anthropic",
+      "status": "success",
+      "item_count": 24,
+      "error": null
+    },
+    {
+      "id": "anthropic_news",
+      "status": "success",
+      "item_count": 29,
+      "error": null
+    },
+    {
+      "id": "google_ai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "huggingface_blog",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "github",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "theverge",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "techcrunch",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "jiqizhixin",
+      "status": "skipped",
+      "item_count": 0,
+      "error": null
+    },
+    {
+      "id": "arxiv_ai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "mistral",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "xai",
+      "status": "success",
+      "item_count": 3,
+      "error": null
+    },
+    {
+      "id": "deepseek",
+      "status": "success",
+      "item_count": 3,
+      "error": null
+    },
+    {
+      "id": "ms_ai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "parliament",
+      "status": "skipped",
+      "item_count": 0,
+      "error": null
+    },
+    {
+      "id": "ruanyf_weekly",
+      "status": "success",
+      "item_count": 20,
+      "error": null
+    },
+    {
+      "id": "reddit",
+      "status": "success",
+      "item_count": 15,
+      "error": null
+    }
+  ],
+  "events": [
+    {
+      "id": "openai-skydive",
+      "placement": "lead",
+      "window": "in_window",
+      "title": "OpenAI 在 Mac 上推出 Skydive，默认档回应快 17 倍",
+      "kicker": "产品 · OpenAI",
+      "facts": [
+        "OpenAI 页面可见日期是 December 14, 2026，没有钟点，也没有 datePublished。正文写 rolling out today。The Verge 的 article:published_time 是 2026-12-14T19:00:00+00:00，作者是 Emma Roth。倍数、用时和用量以 OpenAI 页面为准。",
+        "Skydive 做在 ChatGPT 的 macOS 桌面应用里。说话或打字，它能看屏幕、点击、输入，并在各个应用之间切换。页面写当天向欧洲经济区、英国和瑞士以外的全部 Pro 用户推出，Business Premium 则是全球。Windows，以及上述三个地区的 Pro，页面写稍后才有。",
+        "开头写，速度超过现有电脑操作的 10 倍。后文单独测量看见新画面再点击的回应时间：默认档是 17 倍，最快档是 26 倍。对照的是同一个模型在旧电脑操作里的 Fast 档，模型写的是 GPT-6.1 Terra。OSWorld 2.1 上，准确率和旧功能里的这个模型差不多，每题大约 2 分钟，以前是 11 分钟，超过 5 倍。页面写人类中位时间是每题 1.6 小时。这些都是 OpenAI 自己的测试。",
+        "用量从现有的 ChatGPT 和 Codex 额度里扣。页面假设把全部额度都花在 Skydive 上：Pro 100 每周 5 小时，Pro 200 每周 10 小时，Pro 500 默认档每周 25 小时，Pro 500 最快档每周 2.7 小时，Business Premium 每周 5 小时。最快档只有 Pro 500 有。",
+        "画面改成整张桌面的实时视频，说话时语音直接变成音频 token 进模型。页面写，使用期间不保存屏幕图像、视频和麦克风音频。安全检查标出问题时，可能留下提示或说过的话的文字记录、屏幕的文字摘要，以及操作记录。发消息或永久删除文件前会停下来等人看。按两次 Esc，或点屏幕上的停止，可以立刻退出。"
+      ],
+      "conditions": [
+        "17 倍、26 倍、2 分钟和 11 分钟都是 OpenAI 写的，没有复测。开头的超过 10 倍和后文的 17 倍同时保留，不合成一个倍数。",
+        "欧洲经济区、英国和瑞士的 Pro 这次没有。Business Premium 写的是全球都能用。",
+        "TechCrunch 把 17 倍写成相对现有的语音功能，并把较贵一档写成每周 25 小时。OpenAI 页面上，每周 25 小时是 Pro 500 的默认档，最快档是每周 2.7 小时。正文以 OpenAI 页面为准。",
+        "OpenAI 页面没有发布时间。窗口靠可见日期 December 14, 2026，以及 The Verge 的 article:published_time。"
+      ],
+      "background": [
+        "12 月 12 日那期写的是 GPT-6.3 Astra。这篇是 Mac 上的电脑操作界面，对照模型写的是 GPT-6.1 Terra。"
+      ],
+      "sources": [
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com/index/meet-skydive/",
+          "kind": "primary",
+          "published_at": null,
+          "verified": true,
+          "note": "核验说明（OpenAI）：可见日期是 December 14, 2026，没有钟点，也没有 datePublished，正文写 rolling out today。超过 10 倍、默认档 17 倍、最快档 26 倍、对照 GPT-6.1 Terra 的 Fast 档、OSWorld 2.1 大约 2 分钟对 11 分钟、人类中位 1.6 小时、Pro 与 Business Premium 的范围、五档每周用量、实时视频和不保存音视频，取自这篇。没有复测。"
+        },
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+          "kind": "secondary",
+          "published_at": "2026-12-14T19:00:00+00:00",
+          "verified": true,
+          "note": "核验说明（The Verge）：article:published_time 是 2026-12-14T19:00:00+00:00，作者是 Emma Roth。Mac 桌面应用、GPT-6.1 Terra、17 倍和 OSWorld 上大约 2 分钟对 11 分钟，与 OpenAI 页面一致。稿里把 17 倍写成相对先前能力，没有分开默认档和最快档。"
+        }
+      ],
+      "lede": "OpenAI 在 ChatGPT 的 Mac 桌面应用里推出 Skydive，说话或打字就能操作电脑。公司测得，默认档看见画面再点击，比同一模型的旧电脑操作快 17 倍。欧洲经济区、英国和瑞士的 Pro 用户这次还没有。",
+      "caveat": "17 倍是公司自己的测试。只在 Mac 上。欧洲经济区、英国和瑞士的 Pro 还没有。"
+    },
+    {
+      "id": "deepseek-v41-flash-1214",
+      "placement": "story",
+      "window": "in_window",
+      "title": "DeepSeek 更新 V4.1-Flash-1214，表上写成 61.1",
+      "kicker": "模型 · DeepSeek",
+      "facts": [
+        "文档侧栏写 DeepSeek-V4.1-Flash-1214 Release 2026/12/14，没有钟点，也没有 datePublished。Hugging Face 模型卡可见的更新时间是 2026-12-14T16:32:38.136Z，同页 lastModified 是 2026-12-14T15:00:11.000Z。两个时间都落在窗口内。",
+        "页面写，这一版已经在网页、App 和 API 上可用，接口调用方式不变。它用并行工具调用缩短整段任务时间，输出长度大体相当。文中称，总表现已能对上参数量大好几倍的开源模型，和领先的闭源模型仍有差距。参数量本身没有写成数字。",
+        "页面的表把 Terminal-Bench 4.1 写成 61.1，上一版 V4.1-Flash-1017 是 39.2。同一行还列了 MiniMax M4 56.6、K3.1 Pro 68.2、GPT-6.2 Sol 61.5、Claude Opus 5.5 66.4。表注写，1214 的编码代理分数用 Claude Code 那套流程测得。OSWorld V2.1 写成 83.3，1017 是 74.9，星号说明测的是官方离线子集，82 道题，不上网。这些数字都在图里，没有复测。",
+        "电脑操作一节写，配上合适的代理框架、权限和清楚的指令，它可以读屏幕，并在后台操作电脑。另有两个内部榜，Internal-RSI-Infra-Bench 和面向昇腾 950DT 的 Internal-Ascend-Kernel-Bench，分数只在图里，这里不转写。",
+        "权重放在 Hugging Face 和 ModelScope。模型卡的许可证写的是 MIT。"
+      ],
+      "conditions": [
+        "61.1 和 39.2 来自页面上的表图，不是独立复测。表注只说明 1214 的编码代理分数用了 Claude Code 流程，没有说明其他模型是不是同一套。",
+        "文档页没有钟点。窗口靠侧栏日期 2026/12/14，以及模型卡上带时区的更新时间。",
+        "读屏操作电脑要自备框架和权限，页面没有写成打开就能用。"
+      ],
+      "background": [
+        "上一版 V4.1-Flash-1017 的侧栏日期是 2026/10/17，只作为这张表的对照。"
+      ],
+      "sources": [
+        {
+          "label": "DeepSeek",
+          "url": "https://api-docs.deepseek.com/news/news261214/",
+          "kind": "primary",
+          "published_at": null,
+          "verified": true,
+          "note": "核验说明（DeepSeek）：侧栏日期是 2026/12/14，没有钟点，也没有 datePublished。网页、App 和 API 可用、调用方式不变、并行工具调用、Terminal-Bench 4.1 的 61.1 对 39.2、Claude Code 流程、OSWorld V2.1 的 83.3 对 74.9 及 82 道离线题、电脑操作要框架和权限、两个内部榜、Hugging Face 与 ModelScope，取自这篇和页内的表图。没有复测。"
+        },
+        {
+          "label": "Hugging Face",
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "kind": "secondary",
+          "published_at": "2026-12-14T16:32:38.136Z",
+          "verified": true,
+          "note": "核验说明（Hugging Face）：页面显示的更新时间是 2026-12-14T16:32:38.136Z，同页 lastModified 是 2026-12-14T15:00:11.000Z。许可证写 mit。分数不在这张模型卡上。"
+        }
+      ],
+      "lede": "DeepSeek 更新 V4.1-Flash-1214，网页、App 和接口都能用，调用方式不变。公司表上 Terminal-Bench 4.1 写成 61.1，上一版 1017 是 39.2。权重已放到 Hugging Face。",
+      "caveat": "61.1 在表图里，编码分数用的是 Claude Code 流程。"
+    },
+    {
+      "id": "gemini-agent",
+      "placement": "story",
+      "window": "in_window",
+      "title": "谷歌的 Gemini 代理向美加澳韩免费推出",
+      "kicker": "产品 · 谷歌",
+      "facts": [
+        "产品页没有 datePublished，也没有日期行。The Verge 的 article:published_time 是 2026-12-14T17:00:00+00:00，作者是 Jay Peters。稿称当天开始推出。功能和地区以产品页为准。",
+        "新的 Gemini 代理从左侧菜单的 Agent 进入，问答、计划和后台任务放在同一段连续对话里。它直接连接 Gmail、日历和云端硬盘，不用再装第三方。早报汇总日程，以及 Gmail 和日历里要处理的更新。后台做事时，发信、改日程、预订或付款之前会先停下来问。",
+        "页面写，18 岁以上、持有个人谷歌账号的用户，可以在美国、加拿大、澳大利亚和韩国免费使用，覆盖手机、网页和桌面。另一处写 Android、iOS、网页、macOS 和 Windows 都能试。在美国、加拿大和澳大利亚可以给本地商家打电话。用 Google Pay 结账只写了美国。页末写，功能和地区会有差别，可能需要订阅，也有用量上限。",
+        "页首另写，在手机上用 70 多种语言和方言可以免费对话、开着摄像头或屏幕，并把任务交到后台。这句没有和上面四个国家的推出范围写成同一件事，这里也不合并。"
+      ],
+      "conditions": [
+        "免费推出的范围是产品页写的四个国家、个人账号、18 岁以上。70 多种语言那句单独放着，不理解成这四个国家之外也能用代理。",
+        "给商家打电话不含韩国。Google Pay 结账只写了美国。",
+        "The Verge 写后台和上网任务跑在隔离的虚拟机里。产品页没有这句话，不把它算进功能。",
+        "产品页没有发布时间。窗口靠 The Verge 的 article:published_time。"
+      ],
+      "background": [],
+      "sources": [
+        {
+          "label": "Google",
+          "url": "https://gemini.google/overview/agent/",
+          "kind": "primary",
+          "published_at": null,
+          "verified": true,
+          "note": "核验说明（Google）：产品页没有 datePublished，也没有日期行。Agent 入口、同一段对话、Gmail 日历和云端硬盘、发信改日程预订付款前确认、18 岁以上个人账号在美加澳韩免费、美加澳可打电话、美国可用 Google Pay 结账、页首 70 多种语言，取自这篇。"
+        },
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+          "kind": "secondary",
+          "published_at": "2026-12-14T17:00:00+00:00",
+          "verified": true,
+          "note": "核验说明（The Verge）：article:published_time 是 2026-12-14T17:00:00+00:00，作者是 Jay Peters。当天向美国、加拿大、澳大利亚和韩国推出，与产品页的范围一致。隔离虚拟机只出现在这篇，产品页没有。"
+        }
+      ],
+      "lede": "谷歌上线新的 Gemini 代理，从左侧 Agent 进入同一段对话，并能直接使用 Gmail、日历和云端硬盘。18 岁以上的个人账号可在美国、加拿大、澳大利亚和韩国免费用。发信、改日程或付款前会先问一声。",
+      "caveat": "给商家打电话不含韩国。用 Google Pay 结账只写了美国。"
+    },
+    {
+      "id": "apple-27-3-siri",
+      "placement": "story",
+      "window": "in_window",
+      "title": "苹果放出 27.3，两项语音功能继续留在测试版",
+      "kicker": "产品 · 苹果",
+      "facts": [
+        "苹果新闻稿可见日期是 December 14, 2026。datePublished 是 2026-12-14Z，只有日期。dateModified 是 2026-12-14T19:47:02Z。不把只有日期的 datePublished 写成发布时间。The Verge 另一篇的 article:published_time 是 2026-12-14T18:16:12+00:00，作者是 Victoria Song。",
+        "新闻稿写，27.3 已经可以安装，iPhone、iPad、Mac、Apple Watch、Vision Pro、Apple TV、HomePod 和 HomeView 免费更新。不是所有功能都在所有地区和语言里。Siri AI 仍是测试版，需要支持 Apple Intelligence 的设备。",
+        "Siri AI 可以处理自家应用里更复杂的请求，点名的有日历、信息、邮件、Safari、照片、备忘录、地图、天气和健康。举例包括把一批照片收成相簿，或把邮件移到文件夹。iPhone、iPad、Mac、Apple Watch 和 Vision Pro 新增繁体中文、挪威语、土耳其语和越南语，原有英语、法语、日语、韩语、葡萄牙语和西班牙语。Apple TV 4K 另写法语、日语、韩语、葡萄牙语和西班牙语。HomePod mini 2 通过连着的 iPhone 使用 Siri AI。iPad 相机新增 Siri 模式。",
+        "欧盟方面，Siri AI 目前只在 macOS 和 visionOS 上提供，iOS、iPadOS、watchOS、tvOS 和 HomePod mini 2 都没有。",
+        "新闻稿脚注写，Siri Recap 和 Live Rewind 继续留在开发者和公开测试版。The Verge 引苹果发言人 Nikki Rothberg 的话：公开版推迟，是为了继续打磨并处理用户和社区的反馈。稿中称，这两项本要在今年给 Apple Watch Series 12 和 Ultra 4，让表变成可持续听的设备。Recap 是对话摘要，Live Rewind 显示最近 15 秒的文字。都要选择开启。音频处理完就删除。隐私依赖 S11 芯片里的安全隔区。",
+        "同一篇新闻稿还写，iPhone 和 iPad 的健康应用改版，新增 Insights 和 Longevity。Longevity 里有一个叫 Health Age 的指标。配图上的“-3.9 岁”是示例画面，不是一项测量结果。"
+      ],
+      "conditions": [
+        "Siri Recap 和 Live Rewind 不在这次公开的 27.3 里。推迟的原话来自 The Verge 引用的发言人，新闻稿只写它们继续留在测试版。",
+        "欧盟的 iPhone、iPad、Apple Watch 和 Apple TV 目前没有 Siri AI。",
+        "四种新语言写在 iPhone、iPad、Mac、Apple Watch 和 Vision Pro 上。Apple TV 4K 的语言列表是另一句，没有把这四种算进去。",
+        "新闻稿没有钟点。窗口靠可见日期 December 14, 2026，以及 The Verge 的 article:published_time。dateModified 也落在窗口内，但不把它当作发布时间。"
+      ],
+      "background": [],
+      "sources": [
+        {
+          "label": "Apple",
+          "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
+          "kind": "primary",
+          "published_at": null,
+          "verified": true,
+          "note": "核验说明（Apple）：可见日期是 December 14, 2026。datePublished 是 2026-12-14Z，只有日期。dateModified 是 2026-12-14T19:47:02Z。27.3 可安装、Siri 能处理的应用、四种新语言、Apple TV 4K 的另一份语言列表、HomePod mini 2、iPad 相机、欧盟范围、健康应用改版、Recap 和 Live Rewind 继续留在测试版，取自这篇。"
+        },
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+          "kind": "secondary",
+          "published_at": "2026-12-14T18:16:12+00:00",
+          "verified": true,
+          "note": "核验说明（The Verge）：article:published_time 是 2026-12-14T18:16:12+00:00，作者是 Victoria Song。发言人 Nikki Rothberg 称公开版推迟，以便打磨并处理反馈。Series 12、Ultra 4、对话摘要、最近 15 秒、选择开启、处理完删除音频、S11 安全隔区，取自这篇。没有另看到发言人的原稿。"
+        }
+      ],
+      "lede": "苹果放出 27.3，Siri AI 能处理日历、邮件和相册里更复杂的操作，并新增繁体中文、挪威语、土耳其语和越南语四种语言。听对话做摘要的 Siri Recap，以及回看最近 15 秒的 Live Rewind，继续只在测试版提供。",
+      "caveat": "这两项不在公开的 27.3 里。欧盟的 iPhone 还没有 Siri AI。"
+    },
+    {
+      "id": "perplexity-35b",
+      "placement": "story",
+      "window": "in_window",
+      "title": "Perplexity 称最近一轮估值 350 亿美元",
+      "kicker": "行业 · Perplexity",
+      "facts": [
+        "Aravind Srinivas 的 LinkedIn 帖 datePublished 是 2026-12-14T16:08:49.539Z。标题是看公司进入 2027 年时站在哪里的年终更新。TechCrunch 的 article:published_time 是 2026-12-14T20:41:52+00:00，作者是 Russell Brandom。dateModified 是 2026-12-15T00:11:21+00:00，已经晚于窗口截止。数字以帖子为准，不取修改后的转述。",
+        "帖子写，收入同比增长 4.5 倍，烧钱下降 47%，毛利率上升 19 个百分点，超过一半的收入现在按用量计。最近一轮融资的估值是 350 亿美元，英伟达给了大额支持。帖子没有写这一轮的金额，也没有写“大额”是股权、授权还是别的。",
+        "他又写，企业收入占 48%，其中包括财富 100 强里的 52 家。年初至今处理的 token 超过 1 千万亿，其中 74% 是 Computer 或 Teammates 里的代理任务。研究将用于改进 Nemotron 的开放权重。公司还在为企业做带多智能体和持久状态的工作代理后训练。"
+      ],
+      "conditions": [
+        "4.5 倍、47%、350 亿美元、48% 和 52 家都是创始人帖子里的数字，没有财报，也没有写融资金额。",
+        "TechCrunch 的修改时间晚于本期截止。帖子里的原句不跟着那次修改走。"
+      ],
+      "background": [],
+      "sources": [
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/posts/aravind-srinivas-16051987_quick-year-end-update-on-where-perplexity-activity-7538273805308391425-6EXb",
+          "kind": "primary",
+          "published_at": "2026-12-14T16:08:49.539Z",
+          "verified": true,
+          "note": "核验说明（LinkedIn）：datePublished 是 2026-12-14T16:08:49.539Z，作者是 Aravind Srinivas。收入 4.5 倍、烧钱下降 47%、毛利率上升 19 个百分点、超过一半按用量计、350 亿美元、英伟达大额支持、企业收入 48%、财富 100 强 52 家、超过 1 千万亿 token、74% 为代理任务、Nemotron 开放权重，取自这篇帖子。没有写融资金额。"
+        },
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+          "kind": "secondary",
+          "published_at": "2026-12-14T20:41:52+00:00",
+          "verified": true,
+          "note": "核验说明（TechCrunch）：article:published_time 是 2026-12-14T20:41:52+00:00，dateModified 是 2026-12-15T00:11:21+00:00，作者是 Russell Brandom。350 亿美元和英伟达参与、以及没有写金额，与帖子一致。修改时间晚于窗口，数字不取自修改后的转述。"
+        }
+      ],
+      "lede": "Perplexity 首席执行官 Aravind Srinivas 在年终帖里写，最近一轮融资估值 350 亿美元，英伟达给了大额支持，但没有写融资金额。他又写收入同比增长 4.5 倍，烧钱减少 47%，企业收入占 48%。",
+      "caveat": "这些数字是创始人自己写的，没有公布融到多少钱。"
+    },
+    {
+      "id": "meta-project-vellum",
+      "placement": "story",
+      "window": "in_window",
+      "title": "报道称 Meta 曾计划扫描最多 2000 万本书",
+      "kicker": "行业 · Meta",
+      "facts": [
+        "The Verge 的 article:published_time 是 2026-12-14T15:27:04+00:00，作者是 Emma Roth。文章转述 Politico：版权诉讼中的内部文件写有 Project Vellum，其中一个方案是在几个月内购买并扫描最多 2000 万本书。另一份文件里，一名员工提出两周内花到 8000 万美元买 100 万本，并说扫描仪的全球供应开始被他们的动作影响。",
+        "文章写，看不出现在的计划是否包括拆毁书。文件显示公司考虑过。Politico 看到的一份幻灯片写：从盗版站拿书来训练不行；买书、拆掉书脊、扫描书页，则没问题。幻灯片点名 Bartz v. Anthropic。",
+        "Meta 发言人 Emil Vasquez 对 The Verge 说，法院已经认定这种做法是合理使用，Anthropic 一案就是例子。他又说，开源模型带来的创新依赖版权材料的合理使用。这句话没有确认 2000 万本或 8000 万美元。"
+      ],
+      "conditions": [
+        "2000 万本、8000 万美元和幻灯片原文是 The Verge 转述 Politico 看到的文件。没有打开 Politico，也没有看到文件本身。",
+        "Meta 的回复没有承认这些数字，只说法院把这种做法视为合理使用。",
+        "书是否被拆毁，文章写并不清楚。"
+      ],
+      "background": [
+        "文章提到的 8 月亚马逊扫描珍本书、以及 7 月马斯克谈扫描方式，都不是这次文件里的新计划。"
+      ],
+      "sources": [
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+          "kind": "primary",
+          "published_at": "2026-12-14T15:27:04+00:00",
+          "verified": true,
+          "note": "核验说明（The Verge）：article:published_time 是 2026-12-14T15:27:04+00:00，作者是 Emma Roth。Project Vellum、最多 2000 万本、8000 万美元买 100 万本、扫描仪供应、是否拆书并不清楚、Bartz v. Anthropic 的幻灯片句子，以及 Emil Vasquez 关于合理使用的回复，取自这篇。没有打开 Politico，也没有看到文件。"
+        }
+      ],
+      "lede": "The Verge 引 Politico 报道，诉讼文件里的 Project Vellum 曾计划几个月内购买并扫描最多 2000 万本书。Meta 对 The Verge 说，法院已把买书扫描视为合理使用，但没有确认这个数字。",
+      "caveat": "2000 万本是转述的文件，Meta 的回复没有承认。"
+    }
+  ],
+  "contribution_count": 0,
+  "failure": null,
+  "content_hash": "sha256:ec0fbf38bd5a0b73fd873c0ed1eb836e49be8d9963eb0c510044b29368e46965"
+}
