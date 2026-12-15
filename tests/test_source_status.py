@@ -222,7 +222,8 @@ class SourceRegistryTest(unittest.IsolatedAsyncioTestCase):
         for url in (
             "https://www.anthropic.com/engineering",
             "https://www.anthropic.com/news",
-            "https://news.microsoft.com/source/topics/ai/feed/",
+            "https://news.microsoft.com/source/topics/ai/feed",
+            "https://sh.itjust.works/feeds/c/localllama.xml?sort=Active",
             "https://x.ai/news/grok-voice-3",
             "https://x.ai/news/x-subscription",
             "https://x.ai/news/grok-4-7",
@@ -232,6 +233,8 @@ class SourceRegistryTest(unittest.IsolatedAsyncioTestCase):
             "https://www.anthropic.com/rss.xml",
             "https://www.anthropic.com/news/rss.xml",
             "https://ai.meta.com/blog/rss/",
+            "https://news.microsoft.com/source/topics/ai/feed/",
+            "https://www.reddit.com/r/LocalLLaMA/.rss",
             "https://blogs.microsoft.com/ai/feed/",
             "https://www.reuters.com/technology/artificial-intelligence/rss",
             "https://x.ai/news",
@@ -611,6 +614,28 @@ class FetcherTest(unittest.IsolatedAsyncioTestCase):
                 ),
             ],
         )
+
+    async def test_reddit_reads_configured_feed_url(self):
+        requested = []
+
+        def handler(request):
+            requested.append(str(request.url))
+            return httpx.Response(200, text=REDDIT_ATOM)
+
+        with mock_http(handler):
+            items = await fetch_reddit({
+                "name": "LocalLLaMA",
+                "url": "https://sh.itjust.works/feeds/c/localllama.xml?sort=Active",
+                "subreddits": ["LocalLLaMA"],
+                "top_n": 15,
+            })
+
+        self.assertEqual(
+            requested,
+            ["https://sh.itjust.works/feeds/c/localllama.xml?sort=Active"],
+        )
+        self.assertEqual(items[0].source, "LocalLLaMA")
+        self.assertEqual(items[0].tags, ["reddit", "localllama"])
 
 
 if __name__ == "__main__":

@@ -119,7 +119,8 @@ sources:
   ms_ai:
     kind: feed
     name: "Microsoft AI"
-    url: "https://news.microsoft.com/source/topics/ai/feed/"
+    # The trailing-slash URL 301s to itself. The same feed without the slash returns the RSS document.
+    url: "https://news.microsoft.com/source/topics/ai/feed"
 
   parliament:
     kind: feed
@@ -135,10 +136,13 @@ sources:
 
   reddit:
     kind: reddit
-    name: "Reddit"
-    subreddits: ["LocalLLaMA"]
+    name: "LocalLLaMA"
+    # r/LocalLLaMA is still active. www.reddit.com/r/LocalLLaMA/.rss is HTTP 404
+    # (empty Atom titled "Not Found"), and the HTML and .json listings are HTTP 403
+    # ("blocked by network security") without a login. This is that community's
+    # own public RSS on Lemmy, linked from https://sh.itjust.works/c/localllama.
+    url: "https://sh.itjust.works/feeds/c/localllama.xml?sort=Active"
     top_n: 15
-    min_score: 50
 
 filter:
   keywords:
