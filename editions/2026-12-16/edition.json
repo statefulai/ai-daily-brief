@@ -1,0 +1,380 @@
+{
+  "schema_version": "1",
+  "edition_id": "2026-12-16",
+  "timezone": "Asia/Shanghai",
+  "cutoff_at": "2026-12-16T08:00:00+08:00",
+  "generated_at": "2026-12-16T10:49:51.832358+08:00",
+  "attempt": 1,
+  "status": "published_candidate",
+  "sources": [
+    {
+      "id": "hackernews",
+      "status": "success",
+      "item_count": 30,
+      "error": null
+    },
+    {
+      "id": "github_trending",
+      "status": "failed",
+      "item_count": 0,
+      "error": "GitHub Trending failed: python: HTTP 403; typescript: HTTP 403; rust: HTTP 403; go: HTTP 403"
+    },
+    {
+      "id": "huggingface",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "hf_papers",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "openai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "anthropic",
+      "status": "success",
+      "item_count": 24,
+      "error": null
+    },
+    {
+      "id": "anthropic_news",
+      "status": "success",
+      "item_count": 29,
+      "error": null
+    },
+    {
+      "id": "google_ai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "huggingface_blog",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "github",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "theverge",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "techcrunch",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "jiqizhixin",
+      "status": "skipped",
+      "item_count": 0,
+      "error": null
+    },
+    {
+      "id": "arxiv_ai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "mistral",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "xai",
+      "status": "success",
+      "item_count": 3,
+      "error": null
+    },
+    {
+      "id": "deepseek",
+      "status": "success",
+      "item_count": 3,
+      "error": null
+    },
+    {
+      "id": "ms_ai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "parliament",
+      "status": "skipped",
+      "item_count": 0,
+      "error": null
+    },
+    {
+      "id": "ruanyf_weekly",
+      "status": "success",
+      "item_count": 20,
+      "error": null
+    },
+    {
+      "id": "reddit",
+      "status": "success",
+      "item_count": 15,
+      "error": null
+    }
+  ],
+  "events": [
+    {
+      "id": "gemini-decision-2",
+      "placement": "lead",
+      "window": "in_window",
+      "title": "谷歌发布 Gemini Decision 2，决策指数写成 79",
+      "kicker": "模型 · 谷歌",
+      "facts": [
+        "博客可见日期是 Dec 15, 2026。datePublished 是 2026-12-15T21:00:00+00:00，dateModified 是 2026-12-15T22:01:53.005678+00:00。导语写，它在 Artificial Analysis Decision Index 上处于前沿，上升 13 分，原生支持文字、图像、音频、视频和 PDF，比 Gemini Decision 1 更快，输入价仍是每百万 token 0.10 美元。",
+        "正文写今天发布。决策模型和逐字生成不同：输入加上固定问题，一步返回每个选项的概率。同一次请求可以对同一份输入问很多是非题、选择题或量表题。Google AI Studio 里的 Gemini Decisions API 今天可用，Gemini for business 是公开预览。输出 token 价格写成 0。同一份输入按一次请求计费，不按问题条数重复计。",
+        "正文写，它以 79 分在 Artificial Analysis Decision Index 上与榜首并列，端到端接口延迟降到 120 到 170 毫秒。涨幅最大的方向写成多步推理、256K 长上下文、量表评分、多语言和原生多模态。这些是公司自己的评测，没有复测。导语里的上升 13 分没有写对照的是哪一版。",
+        "自上个月 Gemini Decisions API 推出以来，谷歌和外部开发者经这个接口打分超过 300 亿次。页内示例写，100 份 PDF 协议不到 1 秒扫完，标出 97 份已签、3 份未签；一段视频里 2330 次判断用了 9.7 秒。示例是页面上的演示，不是独立复测。"
+      ],
+      "conditions": [
+        "79 分、13 分、120 到 170 毫秒、0.10 美元和 300 亿次都写在页面上，没有复测。13 分没有写明对照版本。",
+        "企业版写的是公开预览。AI Studio 另有不收费的试用档，页面写用于做原型。",
+        "输出 token 价格写成 0，输入仍要收费。"
+      ],
+      "background": [],
+      "sources": [
+        {
+          "label": "Google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+          "kind": "primary",
+          "published_at": "2026-12-15T21:00:00+00:00",
+          "verified": true,
+          "note": "核验说明（Google）：可见日期是 Dec 15, 2026。datePublished 是 2026-12-15T21:00:00+00:00，dateModified 是 2026-12-15T22:01:53.005678+00:00。上升 13 分、文字图像音频视频和 PDF、比 Decision 1 更快、每百万输入 token 0.10 美元、输出为 0、79 分并列榜首、120 到 170 毫秒、256K、超过 300 亿次、AI Studio 今天可用、企业版公开预览，取自这篇。没有复测。"
+        }
+      ],
+      "lede": "谷歌发布 Gemini Decision 2，可对文字、图像、音频和视频直接给出选项概率。公司称它在 Artificial Analysis 决策指数上得到 79 分，与榜首并列。Google AI Studio 现在可用，企业版是公开预览。",
+      "caveat": "79 分是公司引用的榜单，没有复测。企业版仍是预览。"
+    },
+    {
+      "id": "nvidia-nemotron-35-decision",
+      "placement": "story",
+      "window": "in_window",
+      "title": "英伟达放出 80 亿参数的 Nemotron 3.5 Decision",
+      "kicker": "模型 · 英伟达",
+      "facts": [
+        "技术博客可见日期是 Dec 15, 2026，作者是 Udi Karpas、Mehran Maghoumi 和 Maryam Motamedi。datePublished 是 2026-12-15T16:00:00+00:00，dateModified 是 2026-12-15T22:56:08+00:00。",
+        "页面写，Nemotron 3.5 Decision 是开放、可定制的 80 亿参数模型，今天可用。它从给定选项里返回每个选项的概率，不先写一段话再让程序去猜。用途包括代理行动前的安全检查。概率低时，应用可以交给更大的模型或人。",
+        "页面写，它处在两个独立榜的速度和准确率前沿：Hugging Face 的 Decision Index 上，它是 50 亿到 100 亿参数里最快的；另一个是 EXO Labs 在 NVIDIA DGX Spark 上的 local.ai。没有复测。",
+        "权重放在 Hugging Face。页面给出 NVFP4（写成推荐）和 BF16 两份。也可以在 OpenRouter 或 BLACKBOX.AI 上试，或部署到 Amazon SageMaker JumpStart、Google Cloud 和 Microsoft Foundry。BF16 模型卡的许可证标记是 OpenMDW 1.1。模型卡 createdAt 是 2026-11-06T09:46:49.000Z，lastModified 是 2026-12-15T13:10:30.000Z。仓库 11 月就建了，今天的博客才写可用。"
+      ],
+      "conditions": [
+        "“最快”是英伟达对 Hugging Face 榜的说法，没有复测。",
+        "模型卡创建于 11 月 6 日。不把创建日写成今天才上传，只记录博客写的今天可用，以及窗口内的更新时间。",
+        "TechCrunch 同题稿的修改时间晚于本期截止。参数量、开放和许可证以英伟达博客和模型卡为准。"
+      ],
+      "background": [],
+      "sources": [
+        {
+          "label": "NVIDIA",
+          "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+          "kind": "primary",
+          "published_at": "2026-12-15T16:00:00+00:00",
+          "verified": true,
+          "note": "核验说明（NVIDIA）：可见日期是 Dec 15, 2026。datePublished 是 2026-12-15T16:00:00+00:00，dateModified 是 2026-12-15T22:56:08+00:00。80 亿参数、开放可定制、今天可用、返回选项概率、安全检查、Hugging Face 决策指数上 50 亿到 100 亿参数最快、NVFP4 与 BF16、OpenRouter 和三家云，取自这篇。没有复测。"
+        },
+        {
+          "label": "Hugging Face",
+          "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16",
+          "kind": "secondary",
+          "published_at": "2026-12-15T13:10:30.000Z",
+          "verified": true,
+          "note": "核验说明（Hugging Face）：模型卡 createdAt 是 2026-11-06T09:46:49.000Z，lastModified 是 2026-12-15T13:10:30.000Z。许可证标记是 openmdw-1.1。分数不在这张卡上。创建早于本窗口。"
+        }
+      ],
+      "lede": "英伟达放出 Nemotron 3.5 Decision，一个 80 亿参数的决策模型，用来在代理的每一步里做选择并给出概率。公司称，它在 Hugging Face 的决策指数上，是 50 亿到 100 亿参数里最快的。权重已放到 Hugging Face。",
+      "caveat": "“最快”是公司对榜单的说法。许可证是 OpenMDW 1.1。"
+    },
+    {
+      "id": "anthropic-recruitment-russia",
+      "placement": "story",
+      "window": "in_window",
+      "title": "Anthropic 披露虚假招工，称至少 12 个 Claude 账号",
+      "kicker": "安全 · Anthropic",
+      "facts": [
+        "页面写 Published Dec 15, 2026。datePublished 是 2026-12-15T00:00:00.000Z，时间落在当天零点，页面上的 time 标签只有 2026-12-15。dateModified 是 2026-12-15T19:10:55.553Z。不把零点当成精确发布时间。这个零点正好是本期窗口的起点。",
+        "文中称，2026 年 Anthropic、OpenAI 和 Meta 各自在自己的服务上发现并中断了同一类活动：用虚假招工，把外国人招募去支持俄罗斯对乌克兰的战争。这篇报告主要写 Claude 被怎么使用，并收进 Meta 提供的一节。页面写 OpenAI 也发了自己的报告。打开的对应页面标题相符，但只标了 2026-12，没有钟点，不另列来源，也不采用那里的数字。",
+        "2026 年 9 月，自动系统标出一个违规账号并封禁。该账号活跃约三个半月。威胁情报团队发现，它属于至少 12 个账号中的一个，用来把外国人招进俄罗斯武装部队。行动由至少 52 人执行。他们供职于一家在莫斯科注册的软件公司，调查认为这家公司是招聘活动的掩护。",
+        "目标包括津巴布韦、刚果民主共和国和厄瓜多尔等地经济上较脆弱的求职者。对方提供司机、水管工、技术员等非战斗岗位，许诺一次性大约 1.5 万美元，月薪大约 2500 美元。页面写，根据他们看过的记录，这笔一次性付款本来就不打算付全，人到俄罗斯后会被编为前线士兵。"
+      ],
+      "conditions": [
+        "12 个账号、52 人、1.5 万美元和 2500 美元都来自 Anthropic 这篇报告里的约数，没有看到原始记录。",
+        "9 月封号是调查起点。本期的新事实是这份公开报告。",
+        "OpenAI 和 Meta 各自页面上的数字没有算进来。"
+      ],
+      "background": [],
+      "sources": [
+        {
+          "label": "Anthropic",
+          "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+          "kind": "primary",
+          "published_at": null,
+          "verified": true,
+          "note": "核验说明（Anthropic）：可见日期是 Dec 15, 2026。datePublished 是 2026-12-15T00:00:00.000Z，time 标签是 2026-12-15，没有更细的钟点。dateModified 是 2026-12-15T19:10:55.553Z。至少 12 个账号、至少 52 人、莫斯科注册的软件公司、津巴布韦、刚果民主共和国、厄瓜多尔、大约 1.5 万美元和每月大约 2500 美元、付款不打算付全、到后编为前线士兵，取自这篇。没有看到原始记录。"
+        }
+      ],
+      "lede": "Anthropic 公布，它与 OpenAI、Meta 分别中断了一起虚假招工。文中称对方以非战斗岗位招人，记录里却准备把人编为前线士兵。Claude 上至少有 12 个账号，幕后至少 52 人。",
+      "caveat": "1.5 万美元和每月约 2500 美元是文中的约数。"
+    },
+    {
+      "id": "cma-whatsapp-agents",
+      "placement": "story",
+      "window": "in_window",
+      "title": "英国要求 Meta 在调查期间开放 WhatsApp 上的代理",
+      "kicker": "政策 · 英国",
+      "facts": [
+        "TechCrunch 的 datePublished 是 2026-12-15T12:41:58+00:00，dateModified 是 2026-12-15T18:13:00+00:00，作者是 Ivan Mehta。两处都在窗口内。文章没有链到竞争与市场管理局的决定原文。",
+        "文章写，英国竞争与市场管理局要求 Meta 允许其他公司的 AI 代理使用 WhatsApp，同时继续一项已经在进行的反垄断调查。局长 Sarah Cardell 说，AI 代理变得很快，英国已经有一批产品，包括 Meta 的 Muse。他们担心 Meta 让消费者无法通过 WhatsApp 使用竞争对手的代理，在这些服务刚进入市场时减少选择、削弱竞争。",
+        "Meta 发言人说，禁止用 WhatsApp Business API 向客户提供通用助手的政策适用于所有 AI 助手，Muse 自己并不用这个接口服务客户。又说，没有理由让管理局介入这个接口，人们可以从应用商店、操作系统、设备和网站使用这些助手。这段话没有承认要撤销限制。",
+        "文章另写，Meta 允许用户用密钥连接最多 5 个个人 AI 代理，但这样接上的代理只能进入和用户本人的单独聊天，不能进群，也不能看其他聊天，而且只在少数国家。Muse 不受这套限制。这是既有做法，不是这次要求新写的条款。"
+      ],
+      "conditions": [
+        "要求的存在、Cardell 的话和 Meta 的回应都来自这篇报道。没有打开管理局的文件，也没有看到 Meta 的原稿。",
+        "阶段是调查期间的要求，不是结案裁决。",
+        "Instinct 上周说 12 月 14 日起不能继续在 WhatsApp 上服务用户，是这条新闻的由头，不是本期单独的新发布。"
+      ],
+      "background": [],
+      "sources": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+          "kind": "primary",
+          "published_at": "2026-12-15T12:41:58+00:00",
+          "verified": true,
+          "note": "核验说明（TechCrunch）：datePublished 是 2026-12-15T12:41:58+00:00，dateModified 是 2026-12-15T18:13:00+00:00，作者是 Ivan Mehta。调查期间允许其他 AI 代理使用 WhatsApp、Sarah Cardell 关于 Muse 和选择减少的话、Meta 关于业务接口和 Muse 不用该接口的回应、最多 5 个个人代理且不能进群，取自这篇。没有打开管理局的决定原文。"
+        }
+      ],
+      "lede": "英国竞争与市场管理局要求 Meta 在现有反垄断调查期间，允许其他公司的 AI 代理继续使用 WhatsApp。局长 Sarah Cardell 说，担心 Meta 把对手挡在 WhatsApp 之外。Meta 称，这个业务接口不是关键渠道。",
+      "caveat": "这是调查期间的要求，不是结案。没有看到决定原文。"
+    },
+    {
+      "id": "nyt-google-ai-license",
+      "placement": "story",
+      "window": "in_window",
+      "title": "《纽约时报》把内容授权给谷歌的人工智能产品",
+      "kicker": "行业 · 纽约时报",
+      "facts": [
+        "新闻稿可见日期是 December 15, 2026，没有钟点，也没有 datePublished。The Verge 的 article:published_time 是 2026-12-15T21:09:49+00:00，作者是 Emma Roth。",
+        "新闻稿写，纽约时报公司今天宣布扩大与谷歌既有的商业合作，向谷歌的人工智能产品和服务提供授权的时报内容。又写，这项新的人工智能内容协议符合他们做这类合作的做法：与公司战略一致，并承认新闻的价值。没有写金额，没有写哪些产品，也没有写何时上线。"
+      ],
+      "conditions": [
+        "金额、产品和上线时间都没有写在新闻稿里，不从别处补。",
+        "新闻稿没有钟点。窗口靠可见日期 December 15, 2026，以及 The Verge 的 article:published_time。"
+      ],
+      "background": [],
+      "sources": [
+        {
+          "label": "The New York Times Company",
+          "url": "https://www.nytco.com/press/the-new-york-times-and-google-expand-relationship-to-include-a-i-content-agreement/",
+          "kind": "primary",
+          "published_at": null,
+          "verified": true,
+          "note": "核验说明（The New York Times Company）：可见日期是 December 15, 2026，没有钟点，也没有 datePublished。扩大既有商业合作、向谷歌的人工智能产品和服务提供授权内容、与战略一致并承认新闻价值，取自这篇。没有写金额、产品和上线时间。"
+        },
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+          "kind": "secondary",
+          "published_at": "2026-12-15T21:09:49+00:00",
+          "verified": true,
+          "note": "核验说明（The Verge）：article:published_time 是 2026-12-15T21:09:49+00:00，作者是 Emma Roth。稿件报道时报与谷歌达成人工智能内容授权，并链到时报公司的新闻稿。金额不取自这篇。"
+        }
+      ],
+      "lede": "《纽约时报》公司宣布扩大与谷歌已有的商业合作，将把时报内容授权给谷歌的人工智能产品和服务。公告写这项合作承认新闻的价值，但没有写授权金额，也没有写先用在哪一个产品上。",
+      "caveat": "公告没有写金额，也没有写何时上线。"
+    },
+    {
+      "id": "lyria-4",
+      "placement": "story",
+      "window": "in_window",
+      "title": "谷歌发布 Lyria 4，先给 Ultra 订阅用户",
+      "kicker": "模型 · 谷歌",
+      "facts": [
+        "博客可见日期是 Dec 15, 2026，署名是 The Lyria Team。datePublished 是 2026-12-15T18:00:00+00:00，dateModified 是 2026-12-15T20:09:47.151560+00:00。",
+        "今天发布 Lyria 4。页面写，它先理解一首歌如何组成，再生成；可以围绕用户自己的录音来写，改一段或换一件乐器，而不必整首重来。",
+        "今天起向符合条件的 Google AI Ultra 订阅用户推出。入口是 Google Flow Music、Gemini API、Google AI Studio 和 Gemini 应用。页面写，更广的可用范围还在后面。企业侧经由 API，在 Gemini for business 做非公开预览。",
+        "每首生成或编辑过的音轨带有听不见的 SynthID 水印。页面写，可以在 Gemini 应用里或 SynthID 检测页核验。"
+      ],
+      "conditions": [
+        "现在的主要入口是符合条件的 Ultra 订阅。更广的开放还没开始。",
+        "没有独立试听，页面也没有给出质量分数。"
+      ],
+      "background": [],
+      "sources": [
+        {
+          "label": "Google DeepMind",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+          "kind": "primary",
+          "published_at": "2026-12-15T18:00:00+00:00",
+          "verified": true,
+          "note": "核验说明（Google DeepMind）：可见日期是 Dec 15, 2026。datePublished 是 2026-12-15T18:00:00+00:00，dateModified 是 2026-12-15T20:09:47.151560+00:00。先编排再生成、围绕自己的录音改段或换乐器、Ultra 订阅、Flow Music、Gemini API、AI Studio、Gemini 应用、企业侧非公开预览、SynthID 水印，取自这篇。没有试听。"
+        }
+      ],
+      "lede": "谷歌发布音乐模型 Lyria 4，可以先排歌曲结构，再按用户自己的录音改某一段或某个乐器。符合条件的 Google AI Ultra 用户现在就能在 Flow Music、AI Studio 和 Gemini 应用里用。企业接口仍是非公开预览。",
+      "caveat": "目前主要给 Ultra 订阅，更广的开放还没开始。"
+    },
+    {
+      "id": "gemini-mac-computer-use",
+      "placement": "story",
+      "window": "in_window",
+      "title": "Mac 上的 Gemini 电脑操作向免费用户开放",
+      "kicker": "产品 · 谷歌",
+      "facts": [
+        "Gemini 应用发布说明里，这一节标的是 2026.12.15，标题是在 Mac 上免费试用电脑操作。这一节没有钟点。The Verge 的 article:published_time 是 2026-12-15T21:45:14+00:00，作者是 Stevie Bonifield，文中链到这份发布说明。",
+        "说明写，Mac 版 Gemini 的电脑操作从付费方案扩到免费用户。任务在单独的虚拟画面里跑，用户自己的屏幕和光标不被占用。用户选择 Gemini 能碰哪些应用，在对话里看实时进度，可以一次点击停下。敏感操作要先确认。",
+        "免费范围写成英语，18 岁以上的个人谷歌账号，地区是美国、印度、日本和韩国。下载页写成 gemini.google/desktop。",
+        "同一天的说明还写，Mac 版可以直接连接 Apple 的邮件、备忘录、提醒事项、日历和信息。这是另一项更新，不并进电脑操作的地区范围。"
+      ],
+      "conditions": [
+        "四个地区、英语、18 岁以上和个人账号，以发布说明为准。The Verge 写这项功能上个月先给付费档。发布说明只写从付费方案扩到免费用户，没有写上个月。",
+        "发布说明这一节没有钟点。窗口靠日期 2026.12.15，以及 The Verge 的 article:published_time。"
+      ],
+      "background": [
+        "上一期写的是 Gemini 代理向美国、加拿大、澳大利亚和韩国的个人账号推出，接的是 Gmail、日历和云端硬盘。这一条是 Mac 上的电脑操作改为免费，地区是美国、印度、日本和韩国。"
+      ],
+      "sources": [
+        {
+          "label": "Google",
+          "url": "https://gemini.google/release-notes/",
+          "kind": "primary",
+          "published_at": null,
+          "verified": true,
+          "note": "核验说明（Google）：发布说明这一节标的是 2026.12.15，没有钟点。从付费方案扩到免费、单独的虚拟画面、自选应用、对话里看进度、一次点击停下、敏感操作先确认、英语、18 岁以上个人账号、美国印度日本和韩国，取自这一节。同一页还写了连接 Apple 邮件、备忘录、提醒事项、日历和信息。"
+        },
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+          "kind": "secondary",
+          "published_at": "2026-12-15T21:45:14+00:00",
+          "verified": true,
+          "note": "核验说明（The Verge）：article:published_time 是 2026-12-15T21:45:14+00:00，作者是 Stevie Bonifield。Mac 上免费使用电脑操作、英语、18 岁以上、美国印度日本和韩国，与发布说明一致。上个月先给付费档只出现在这篇。"
+        }
+      ],
+      "lede": "谷歌把 Gemini 在 Mac 上的电脑操作放开给免费用户。任务在单独的虚拟画面里跑，可以指定能用的应用，在对话里看进度，并随时停下。目前是英语，面向美国、印度、日本和韩国 18 岁以上的个人账号。",
+      "caveat": "只限这四个地区的个人账号，而且目前是英语。"
+    }
+  ],
+  "contribution_count": 0,
+  "failure": null,
+  "content_hash": "sha256:bc4807ba42cbffe7594b6ac3a25281e42ce53a7e851d0879a4cd010a446be471"
+}
