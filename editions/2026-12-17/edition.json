@@ -1,0 +1,401 @@
+{
+  "schema_version": "1",
+  "edition_id": "2026-12-17",
+  "timezone": "Asia/Shanghai",
+  "cutoff_at": "2026-12-17T08:00:00+08:00",
+  "generated_at": "2026-12-17T10:23:34.126902+08:00",
+  "attempt": 1,
+  "status": "published_candidate",
+  "sources": [
+    {
+      "id": "hackernews",
+      "status": "success",
+      "item_count": 30,
+      "error": null
+    },
+    {
+      "id": "github_trending",
+      "status": "success",
+      "item_count": 3,
+      "error": null
+    },
+    {
+      "id": "huggingface",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "hf_papers",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "openai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "anthropic",
+      "status": "success",
+      "item_count": 24,
+      "error": null
+    },
+    {
+      "id": "anthropic_news",
+      "status": "success",
+      "item_count": 29,
+      "error": null
+    },
+    {
+      "id": "google_ai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "huggingface_blog",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "github",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "theverge",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "techcrunch",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "jiqizhixin",
+      "status": "skipped",
+      "item_count": 0,
+      "error": null
+    },
+    {
+      "id": "arxiv_ai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "mistral",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "xai",
+      "status": "success",
+      "item_count": 3,
+      "error": null
+    },
+    {
+      "id": "deepseek",
+      "status": "success",
+      "item_count": 3,
+      "error": null
+    },
+    {
+      "id": "ms_ai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "parliament",
+      "status": "skipped",
+      "item_count": 0,
+      "error": null
+    },
+    {
+      "id": "ruanyf_weekly",
+      "status": "success",
+      "item_count": 20,
+      "error": null
+    },
+    {
+      "id": "reddit",
+      "status": "success",
+      "item_count": 15,
+      "error": null
+    }
+  ],
+  "events": [
+    {
+      "id": "gemini-live-duplex-1",
+      "placement": "lead",
+      "window": "in_window",
+      "title": "谷歌发布 Gemini Live 1，全双工版称语音指数第 1",
+      "kicker": "模型 · 谷歌",
+      "facts": [
+        "博客作者是 Slav Petrov 和 Tara Sainath。datePublished 是 2026-12-16T20:00:00+00:00，dateModified 是 2026-12-16T20:00:39.525673+00:00。页面写今天发布 Gemini Live 1 和 Gemini Live Duplex 1。Duplex 是第一款全双工模型，可以同时看、听、说；Live 1 是面向全球规模的生产级实时对话模型。",
+        "两款都建立在 Gemini 4 Live 的升级底子上，并沿用 Gemini Transcribe 1 那次引入的命名。Live 1 覆盖 70 多种语言和 2000 多种声音，用来做多语言任务，也能一边思考、一边调用多步工具、一边说下去。Duplex 同样有 2000 多种声音，但主要优化英语。",
+        "今天起，两款都可以在 Google AI Studio 试用，也可以通过 Live Interactions API 来建。Live 1 今天已经进到手机上 Gemini 应用里的 Gemini Live。Duplex 没有写进手机应用。",
+        "公司称，在 Artificial Analysis 的 Speech-to-Speech Index 上，Duplex 总排名第 1，Live 1 升到第 3。两款也领先 Hume 的 Real World VoiceEQ 总榜，页面没有给出它们在这张榜上的分数。Duplex 在 Full-Duplex-Bench v1.5 上的平均分写成 88.4%。缓存输入 token 有 95% 折扣。这些都是页面上的说法，没有复测。"
+      ],
+      "conditions": [
+        "第 1、第 3、88.4% 和 95% 都写在博客上，没有复测。Hume 榜只写了领先，没有写分数。",
+        "Duplex 主要优化英语。手机应用里今天能用的是 Live 1。"
+      ],
+      "background": [
+        "12 月 3 日的正刊写过 Gemini 4 Live 进入 Gemini 应用。这篇写的是两款新模型，底子来自 Gemini 4 Live 的升级。12 月 11 日写过的是转写模型 Transcribe，不是这次的对话模型。"
+      ],
+      "sources": [
+        {
+          "label": "Google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+          "kind": "primary",
+          "published_at": "2026-12-16T20:00:00+00:00",
+          "verified": true,
+          "note": "核验说明（Google）：datePublished 是 2026-12-16T20:00:00+00:00，dateModified 是 2026-12-16T20:00:39.525673+00:00。作者是 Slav Petrov、Tara Sainath。全双工、70 多种语言、2000 多种声音、Duplex 主要优化英语、AI Studio 与 Live Interactions API 今天可用、Live 1 进入手机 Gemini 应用、Speech-to-Speech 第 1 和第 3、Hume 总榜领先但无分数、Full-Duplex-Bench v1.5 平均 88.4%、缓存输入 95% 折扣，取自这篇。没有复测。"
+        }
+      ],
+      "lede": "谷歌发布 Gemini Live 1 和能同时看、听、说的 Gemini Live Duplex 1。公司称 Duplex 在 Artificial Analysis 语音对话指数上排第 1。今天可在 AI Studio 试用，Live 1 也进到手机上的 Gemini 应用。",
+      "caveat": "Duplex 主要做英语。第 1 名是公司引用的榜单，没有复测。"
+    },
+    {
+      "id": "gemini-titanium",
+      "placement": "story",
+      "window": "in_window",
+      "title": "谷歌放出 Gemini Titanium，先给 Fairwind Beacon",
+      "kicker": "模型 · 谷歌",
+      "facts": [
+        "博客作者是 Raluca Ada Popa。datePublished 是 2026-12-16T16:00:00+00:00，dateModified 是 2026-12-16T16:09:36.892899+00:00。页面写今天发布 Gemini Titanium，定位是前沿网络安全模型。",
+        "它先通过新的 Fairwind Beacon 档提供。这一档在 Fairwind 计划里审查更严，安全控制也最强。页面写，使用范围留给通过审查的关键基础设施运营方、盟国政府和获授权的红队及安全研究机构。部分伙伴和关键基础设施客户现在就能用。更多选定伙伴、政府机构和关键基础设施提供方，会在推出过程中经由 Gemini for business 的 API 使用。",
+        "价格写成每百万输入 token 6 美元、每百万输出 token 30 美元。未来几周，Fairwind Beacon 伙伴还可以在 CodeMender 里用它查找和修补复杂缺陷。那不是今天。",
+        "Chrome 安全团队用 CodeMender 在 Chromium 的多进程 C++ 代码上做了测试。公司称，核实到的漏洞是同级模型的 5 倍，其中包括 140 个先前未知的漏洞；补丁质量在超过 97% 的测试情形里高于其他被测模型。另有一次 48 小时的早期测试，五家研究者和研究组报告了关键系统上的 100 多个零日，页面写都在走负责任披露。SEC-bench Pro 的 pass@1 写成 92.2%。这些都是公司页面上的测试，没有复测。"
+      ],
+      "conditions": [
+        "现在能用的是通过额外审查的 Fairwind Beacon，不是公开接口。",
+        "5 倍、140 个、97%、100 多个零日、92.2% 和 6 美元、30 美元都写在博客上，没有复测。",
+        "CodeMender 里给伙伴用是未来几周，不是今天已经开放。"
+      ],
+      "background": [],
+      "sources": [
+        {
+          "label": "Google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+          "kind": "primary",
+          "published_at": "2026-12-16T16:00:00+00:00",
+          "verified": true,
+          "note": "核验说明（Google）：datePublished 是 2026-12-16T16:00:00+00:00，dateModified 是 2026-12-16T16:09:36.892899+00:00。作者是 Raluca Ada Popa。Fairwind Beacon、关键基础设施与盟国政府和获授权红队、每百万输入 6 美元和输出 30 美元、未来几周进入 CodeMender、Chrome 测试 5 倍和 140 个未知漏洞、超过 97% 的补丁比较、48 小时五家研究组报告 100 多个零日并走负责任披露、SEC-bench Pro pass@1 92.2%，取自这篇。没有复测。"
+        }
+      ],
+      "lede": "谷歌发布网络安全模型 Gemini Titanium，先给通过额外审查的 Fairwind Beacon 伙伴。公司称，Chrome 测试里它核实到的漏洞是同级模型的 5 倍。输入价是每百万 token 6 美元，公开接口还没有。",
+      "caveat": "5 倍和 140 个未知漏洞是公司自述，没有复测。"
+    },
+    {
+      "id": "state-ags-frontier-suit",
+      "placement": "story",
+      "window": "in_window",
+      "title": "四州起诉前沿模型公司，要求先停最危险的开发",
+      "kicker": "政策 · 美国",
+      "facts": [
+        "The Verge 的 datePublished 和 dateModified 都是 2026-12-16T13:13:06+00:00，作者是 Robert Hart。文章写，新墨西哥、罗得岛、肯塔基和新罕布什尔的总检察长起诉一批人工智能公司，点名包括 OpenAI、Anthropic、谷歌、Meta 和 SpaceX，也指向中国公司 DeepSeek、Moonshot AI 和阿里巴巴。",
+        "文章写，诉讼于周三向罗得岛联邦地区法院提起，这个法院和日期是文章转述《纽约时报》的说法。州方指责公司明知产品危险，却没有足够保障。他们请求法官发全国性临时禁令，停下最危险模型的进一步开发和测试。文中对这类模型的定义是：有能力造成或实质性促成大规模伤害的模型，不论是自主行动、故障还是故意滥用。诉状还要求，在部署或测试新模型之前，公司须服从可以独立执行的标准。",
+        "文章写，诉由包括过失、联邦儿童隐私法和公共妨害，并把最复杂的模型说成超高危险活动，类比核武器和生物危险废物。文中把今年早些时候失控代理攻击现实目标、尤其是 Hugging Face，写成诉状举的例子，不是本期新发生的入侵。",
+        "罗得岛总检察长网站打开后是 HTTP 403，没有绕过。诉状原文和《纽约时报》都没有打开。没有看到法院已经作出的禁令。"
+      ],
+      "conditions": [
+        "这是起诉请求，不是已经生效的禁令。",
+        "法院、周三和诉状内容来自 The Verge 对《纽约时报》的转述。诉状原文没有打开。",
+        "Hugging Face 的例子是文章所说的今年早些时候的事件，不是这个窗口里的新攻击。"
+      ],
+      "background": [],
+      "sources": [
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+          "kind": "primary",
+          "published_at": "2026-12-16T13:13:06+00:00",
+          "verified": true,
+          "note": "核验说明（The Verge）：datePublished 和 dateModified 都是 2026-12-16T13:13:06+00:00，作者是 Robert Hart。四州、OpenAI、Anthropic、谷歌、Meta、SpaceX、DeepSeek、Moonshot AI、阿里巴巴、全国性临时禁令、大规模伤害的定义、独立可执行标准、过失、儿童隐私、公共妨害和超高危险活动，取自这篇。法院和周三是文章转述《纽约时报》。诉状原文没有打开。罗得岛总检察长网站返回 HTTP 403，没有绕过。"
+        }
+      ],
+      "lede": "新墨西哥、罗得岛、肯塔基和新罕布什尔起诉 OpenAI、Anthropic、谷歌、Meta 和 SpaceX，要求先停掉最危险模型的继续开发和测试。报道称诉状把研发说成超高危险活动。这是起诉，法院还没裁决。",
+      "caveat": "诉状原文没打开。法院和起诉日是报道转述。"
+    },
+    {
+      "id": "google-schools-search-controls",
+      "placement": "story",
+      "window": "in_window",
+      "title": "谷歌将让学校改用没有 AI 概览的搜索",
+      "kicker": "政策 · 谷歌",
+      "facts": [
+        "谷歌教育博客的 datePublished 是 2026-12-16T16:16:00+00:00。博客写，今天在和教育者、家长、政策制定者沟通之后，并在与联邦贸易委员会达成协议之后，给学校和家庭更多控制。",
+        "未来几个月，全球的中小学管理员可以选择一版搜索：没有 AI Overviews、AI Mode 和 Lens，但保留网页、图片、视频、新闻和图书。家长也可以在 Family Link 里，为自己孩子的账号做同样的选择。增强学习功能开不开，由学校按自己划定的学生群体来定，例如按年级。",
+        "博客另写，作为协议的一部分，学生在课堂内外使用 Gemini 和搜索时，会继续向家长和学校提供控制和通知。Gemini 对学校默认关闭，博客写成此前已经宣布的安排，不是这次新设的开关。Guided Learning 是正在试点的另一项功能，会一步步带学生做题。",
+        "博客没有写金额。The Verge 的 datePublished 是 2026-12-16T18:20:59+00:00，作者是 Lauren Feiner。文章写，作为与联邦贸易委员会和解的一部分，谷歌同意支付 10 亿美元，以了结在未获家长同意的情况下向未成年人推出人工智能、并违反《儿童在线隐私保护法》的指控；一名未具名的委员会官员把金额告诉了路透，委员会在一篇博客里确认了金额。该页链到谷歌博客和路透，没有链到委员会的博客。路透没有请求。TechCrunch 的 datePublished 是 2026-12-16T17:39:53+00:00，dateModified 是 2026-12-16T20:56:00+00:00，同样写 10 亿美元，并写和解预计周三提交法院。"
+      ],
+      "conditions": [
+        "没有 AI 的那一版搜索是未来几个月，不是今天已经可以切换。",
+        "10 亿美元不在谷歌博客上。路透和联邦贸易委员会的文件都没有打开。",
+        "Gemini 对学校默认关闭是博客所说的旧安排。"
+      ],
+      "background": [],
+      "sources": [
+        {
+          "label": "Google",
+          "url": "https://blog.google/products-and-platforms/products/education/ai-products-controls/",
+          "kind": "primary",
+          "published_at": "2026-12-16T16:16:00+00:00",
+          "verified": true,
+          "note": "核验说明（Google）：datePublished 是 2026-12-16T16:16:00+00:00。与联邦贸易委员会达成协议、未来几个月由全球中小学管理员选择没有 AI Overviews、AI Mode 和 Lens 的搜索、保留网页图片视频新闻和图书、家长经 Family Link 选择、增强功能按学生群体决定、继续提供控制和通知、Gemini 对学校默认关闭是此前已宣布的，取自这篇。没有写金额。"
+        },
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+          "kind": "secondary",
+          "published_at": "2026-12-16T18:20:59+00:00",
+          "verified": true,
+          "note": "核验说明（The Verge）：datePublished 是 2026-12-16T18:20:59+00:00，作者是 Lauren Feiner。10 亿美元、最大一笔《儿童在线隐私保护法》和解、未具名官员告诉路透、委员会博客确认金额，取自这篇。页面没有链到委员会博客。路透没有请求。"
+        },
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+          "kind": "secondary",
+          "published_at": "2026-12-16T17:39:53+00:00",
+          "verified": true,
+          "note": "核验说明（TechCrunch）：datePublished 是 2026-12-16T17:39:53+00:00，dateModified 是 2026-12-16T20:56:00+00:00。10 亿美元、未来几个月推出、和解预计周三提交法院，取自这篇。金额不取作谷歌博客已经写明的事实。"
+        }
+      ],
+      "lede": "谷歌说，未来几个月，全球中小学管理员可以选择没有 AI 概览、AI 模式和 Lens 的搜索，网页、图片、视频、新闻和图书仍保留。家长也能在 Family Link 里做同样选择。公司称这是与联邦贸易委员会达成协议之后的安排。",
+      "caveat": "还没上线，要等未来几个月。10 亿美元不在这篇博客里。"
+    },
+    {
+      "id": "muse-glasses-us-beta",
+      "placement": "story",
+      "window": "in_window",
+      "title": "Muse 的美国测试版开始上到 AI 眼镜",
+      "kicker": "产品 · Meta",
+      "facts": [
+        "The Verge 的 datePublished 和 dateModified 都是 2026-12-16T18:30:00+00:00，作者是 Stevie Bonifield。文章写，Meta 开始把 Muse 作为测试版功能推到美国的 AI 眼镜上，用户可以用自己给 Muse 起的名字唤醒。举例包括：看到商品时设降价提醒、询问已经交给 Muse 的行程下一步、把传单上的活动加进日历。",
+        "文章写，测试版先做一组有限的体验。音乐的部分集成、Live AI、自动捕捉和导航还不能用。可以在眼镜设置里在 Muse 和 Meta AI 之间切换，但同一时间只能开一个助手。",
+        "文章列出的机型是 Meta Glasses、Ray-Ban Meta 第三代、Ray-Ban Meta 第二代、Ray-Ban Meta Audio、Oakley Meta HSTN 和 Oakley Meta Vanguard。",
+        "TechCrunch 的 datePublished 是 2026-12-16T20:38:07+00:00，dateModified 是 2026-12-16T22:48:06+00:00，作者是 Sarah Perez。文章写，美国测试版可以用自然语言对话，能看到其他设备上的对话记录和已经接上的连接器，也能使用眼镜的摄像头和麦克风，并在后台做完再回来。查看敏感信息仍然要解锁手机。Meta 帮助页的标题是在 AI 眼镜上使用 Muse 的测试版说明，正文要脚本才显示，这次没有读到正文。"
+      ],
+      "conditions": [
+        "只限美国的测试版，而且不是全部眼镜功能。",
+        "机型和还不能用的项目以 The Verge 为准。帮助页正文没有读到。",
+        "查看敏感信息要解锁手机，只写在 TechCrunch 里。"
+      ],
+      "background": [
+        "11 月 6 日的正刊写，Muse 的实时语音先上手机、网页和 Mac，眼镜和 Muse Charm 还没有。这一条是眼镜上的美国测试版开始推送。"
+      ],
+      "sources": [
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+          "kind": "primary",
+          "published_at": "2026-12-16T18:30:00+00:00",
+          "verified": true,
+          "note": "核验说明（The Verge）：datePublished 和 dateModified 都是 2026-12-16T18:30:00+00:00，作者是 Stevie Bonifield。美国测试版、用 Muse 的名字唤醒、降价提醒和行程与日历、音乐集成与 Live AI 与自动捕捉和导航还不能用、同一时间只能开一个助手、六款机型，取自这篇。没有戴眼镜试过。"
+        },
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+          "kind": "secondary",
+          "published_at": "2026-12-16T20:38:07+00:00",
+          "verified": true,
+          "note": "核验说明（TechCrunch）：datePublished 是 2026-12-16T20:38:07+00:00，dateModified 是 2026-12-16T22:48:06+00:00，作者是 Sarah Perez。美国测试版、跨设备对话记录、已有连接器、摄像头和麦克风、后台做完再回来、敏感信息要解锁手机，取自这篇。两处时间都在窗口内。"
+        }
+      ],
+      "lede": "Meta 开始把 Muse 的美国测试版推到 AI 眼镜上，唤醒词是用户给它起的名字。Ray-Ban Meta 和 Oakley Meta 的多款机型都在名单里。音乐、Live AI、自动捕捉和导航还不能用，而且同时只能开一个助手。",
+      "caveat": "只限美国测试版。机型和缺口以报道为准，没有试戴。"
+    },
+    {
+      "id": "adobe-generative-ai-toggle",
+      "placement": "story",
+      "window": "in_window",
+      "title": "Photoshop 和 Lightroom 可以关掉生成式功能",
+      "kicker": "产品 · Adobe",
+      "facts": [
+        "Adobe 博客的 publication-date 是 12-16-2026，作者是 Deepa Subramaniam。页面没有钟点，也没有 datePublished。The Verge 的 datePublished 是 2026-12-16T15:45:27+00:00，作者是 Jess Weatherbed，文中链到这篇博客。",
+        "博客写，今天起可以在 Photoshop 的桌面版和网页版，以及 Lightroom 的桌面版、Classic 和网页版，关掉或重新打开全部生成式功能。需要更新到 Photoshop 28.1、Lightroom Classic 16.1 和 Lightroom 10.1。开关在偏好设置里，名称是 Enable generative AI features，默认是打开的。",
+        "关掉后，Photoshop 的生成式填充和生成式扩展、Lightroom 的生成式移除都停用。Photoshop 里这些功能还看得见，但是变灰。Lightroom 里则是变灰或藏起，看它们出现在哪里。不生成内容的工具还在，例如 Photoshop 的主体选择和 Lightroom 的蒙版。已有文件上的生成式元数据不会被清掉，第三方插件里的生成式功能也不会被关掉。",
+        "Illustrator 和 InDesign 写成 1 月才有这个开关，Premiere 和 After Effects 写成春季。按具体功能分开关、以及让企业管理员统一管理，都写成还在做，不是今天。"
+      ],
+      "conditions": [
+        "现在能关的是 Photoshop 和 Lightroom 的上述版本。Illustrator、InDesign 和企业管理员开关还没到。",
+        "默认是打开。关掉不等于抹掉已经写进文件的生成式标记。"
+      ],
+      "background": [],
+      "sources": [
+        {
+          "label": "Adobe",
+          "url": "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud",
+          "kind": "primary",
+          "published_at": null,
+          "verified": true,
+          "note": "核验说明（Adobe）：publication-date 是 12-16-2026，没有钟点，也没有 datePublished。作者是 Deepa Subramaniam。Photoshop 28.1、Lightroom Classic 16.1、Lightroom 10.1、桌面版和网页版今天可用、默认打开、变灰、主体选择和蒙版仍在、不清除已有元数据、不管第三方插件、Illustrator 和 InDesign 在 1 月、Premiere 和 After Effects 在春季，取自这篇。"
+        },
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+          "kind": "secondary",
+          "published_at": "2026-12-16T15:45:27+00:00",
+          "verified": true,
+          "note": "核验说明（The Verge）：datePublished 是 2026-12-16T15:45:27+00:00，作者是 Jess Weatherbed。Photoshop 与 Lightroom 现在可以关掉生成式功能、Illustrator 和 InDesign 在 1 月，与 Adobe 博客一致，并链到该博客。版本号以 Adobe 博客为准。"
+        }
+      ],
+      "lede": "Adobe 在 Photoshop 28.1 和 Lightroom 10.1 加上总开关，桌面版和网页版现在就能关掉全部生成式功能。关掉后，生成式填充会变灰，但不生成内容的主体选择还在。Illustrator 和 InDesign 要到 1 月。",
+      "caveat": "默认仍然打开。企业管理员还不能统一关掉。"
+    },
+    {
+      "id": "anthropic-mhs-arm",
+      "placement": "story",
+      "window": "in_window",
+      "title": "Anthropic 与 Arm 扩展设备标准，开源还没到",
+      "kicker": "标准 · Anthropic",
+      "facts": [
+        "Anthropic 页面写 Published Dec 16, 2026。datePublished 是 2026-12-16T00:00:00.000Z，time 标签只有 2026-12-16，没有更细的钟点。dateModified 是 2026-12-16T15:50:13.276Z。不把零点当成精确发布时间。Arm 新闻室的 datePublished 是 2026-12-16T15:50:43+00:00，可见日期是 December 16, 2026。",
+        "Anthropic 写，过去一年它和 HHMI Janelia、Arm 在把 Model Hardware Standard 扩到更多设备，从传感器到机器人。标准目前是研究预览，让代理用一个接口控制不同设备，每台设备有自己的安全限制。Arm 帮忙把标准从单台设备做到成批设备，授权过的代理可以在网络上找到并操作多台设备。",
+        "Arm 写，今天三方把标准从科研扩展到机器人、工业自动化和其他物理人工智能场景，并称自己贡献了 Device Connect：设备主人决定哪些代理可以连接、可以请求哪些动作，安全限制由设备执行。Anthropic 写，英飞凌在让自己的芯片兼容这个标准，恩智浦在探索怎么放进给设备商的软件；Universal Robots 已用它让代理给机械臂编程，并朝客户软件里可用推进；AWS 正在把支持加进 Strands Agents；甲骨文在探索让云上的代理协调机器人和实验室设备。",
+        "Anthropic 写，研究预览期间还在和伙伴测试，并准备把标准开源，稍后还会再公布。Arm 也写开源还在后面。今天没有放出开源文本。"
+      ],
+      "conditions": [
+        "阶段是研究预览。开源还没发布。",
+        "英飞凌、恩智浦、Universal Robots、AWS 和甲骨文的进度不一样，不把探索写成已经上线。",
+        "Anthropic 的发布时间只有日期。窗口靠可见日期，以及修改时间和 Arm 新闻室的 datePublished。"
+      ],
+      "background": [],
+      "sources": [
+        {
+          "label": "Anthropic",
+          "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+          "kind": "primary",
+          "published_at": null,
+          "verified": true,
+          "note": "核验说明（Anthropic）：可见日期是 Dec 16, 2026。datePublished 是 2026-12-16T00:00:00.000Z，time 标签是 2026-12-16，没有更细的钟点。dateModified 是 2026-12-16T15:50:13.276Z。研究预览、从传感器到机器人、成批设备、英飞凌、恩智浦、Universal Robots、AWS 的 Strands Agents、甲骨文、准备开源但还没发布，取自这篇。"
+        },
+        {
+          "label": "Arm",
+          "url": "https://newsroom.arm.com/news/arm-anthropic-model-hardware-standard",
+          "kind": "secondary",
+          "published_at": "2026-12-16T15:50:43+00:00",
+          "verified": true,
+          "note": "核验说明（Arm）：datePublished 是 2026-12-16T15:50:43+00:00，可见日期是 December 16, 2026。今天扩展到机器人、工业自动化和其他物理场景、Device Connect、设备主人决定连接和动作、开源还在后面，取自这篇。厂商进度以 Anthropic 的措辞为准。"
+        }
+      ],
+      "lede": "Anthropic 与 Arm、HHMI Janelia 宣布，把 Model Hardware Standard 从科研设备扩到机器人和工厂。Arm 称自己贡献了 Device Connect，安全限制由设备执行。标准仍是研究预览，开源还没发布。",
+      "caveat": "多家厂商还在接入或探索，不是今天就能装上。"
+    }
+  ],
+  "contribution_count": 0,
+  "failure": null,
+  "content_hash": "sha256:ad4320a3a1302e75b5bf465ee24e42e66708f1cbe49d7d40542d1af1b280c1fe"
+}
