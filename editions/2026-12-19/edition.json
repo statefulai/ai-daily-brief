@@ -1,0 +1,394 @@
+{
+  "schema_version": "1",
+  "edition_id": "2026-12-19",
+  "timezone": "Asia/Shanghai",
+  "cutoff_at": "2026-12-19T08:00:00+08:00",
+  "generated_at": "2026-12-19T18:05:00+08:00",
+  "attempt": 1,
+  "status": "published_candidate",
+  "sources": [
+    {
+      "id": "hackernews",
+      "status": "success",
+      "item_count": 30,
+      "error": null
+    },
+    {
+      "id": "github_trending",
+      "status": "success",
+      "item_count": 3,
+      "error": null
+    },
+    {
+      "id": "huggingface",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "hf_papers",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "openai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "anthropic",
+      "status": "success",
+      "item_count": 24,
+      "error": null
+    },
+    {
+      "id": "anthropic_news",
+      "status": "success",
+      "item_count": 28,
+      "error": null
+    },
+    {
+      "id": "google_ai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "huggingface_blog",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "github",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "theverge",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "techcrunch",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "jiqizhixin",
+      "status": "skipped",
+      "item_count": 0,
+      "error": null
+    },
+    {
+      "id": "arxiv_ai",
+      "status": "no_candidates",
+      "item_count": 0,
+      "error": null
+    },
+    {
+      "id": "mistral",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "xai",
+      "status": "success",
+      "item_count": 3,
+      "error": null
+    },
+    {
+      "id": "deepseek",
+      "status": "success",
+      "item_count": 3,
+      "error": null
+    },
+    {
+      "id": "ms_ai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "parliament",
+      "status": "skipped",
+      "item_count": 0,
+      "error": null
+    },
+    {
+      "id": "ruanyf_weekly",
+      "status": "success",
+      "item_count": 20,
+      "error": null
+    },
+    {
+      "id": "reddit",
+      "status": "success",
+      "item_count": 15,
+      "error": null
+    }
+  ],
+  "events": [
+    {
+      "id": "gemini-helium",
+      "placement": "lead",
+      "window": "in_window",
+      "title": "谷歌发布 Gemini Helium，面向高并发任务",
+      "kicker": "模型 · 谷歌",
+      "facts": [
+        "谷歌博客可见日期是 Dec 18, 2026，作者是 Koray Kavukcuoglu。datePublished 是 2026-12-18T16:00:00+00:00，dateModified 是 2026-12-19T02:01:14.860955+00:00。修改时间落在本期窗口之后，入选依据是发布时间。页面写今天推出 Gemini Helium，定位是更快、更省的高并发模型。",
+        "页面称，在默认思考档，Helium 的智能分数能跟上 Gemini Hydrogen，输出 token 少四成以上。内部实时编程测试里，中等思考档估计成本低 20% 到 30%，xhigh 档完成一轮编程最快可到两倍。这些是公司自己的测试，没有复测。",
+        "页面称 Helium 在 Artificial Analysis Intelligence Index v5.1 的 xhigh 档得到 55 分，Hydrogen 是 50 分。Zapier AutomationBench v1.5 上写成 52.0%。价格是每百万输入 token 1.50 美元、输出 7.50 美元，上下文窗口 100 万 token。",
+        "页面写今天开始在 Gemini API、Google AI Studio、Google Antigravity、Gemini for business 和 Gemini 应用推出。Google AI Pro 与 Ultra 订户可在搜索的 AI Mode 里使用。免费用户在 Gemini 应用里通过自动选模型用到 Helium。"
+      ],
+      "conditions": [
+        "四成、55 分、52.0% 和价格都写在谷歌页面上，没有复测。",
+        "搜索里的 AI Mode 只写给 Google AI Pro 和 Ultra。",
+        "dateModified 晚于本期截止时间，窗口依据是 datePublished。"
+      ],
+      "background": [],
+      "sources": [
+        {
+          "label": "Google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+          "kind": "primary",
+          "published_at": "2026-12-18T16:00:00+00:00",
+          "verified": true,
+          "note": "核验说明（Google）：可见日期是 Dec 18, 2026，作者是 Koray Kavukcuoglu。datePublished 是 2026-12-18T16:00:00+00:00，dateModified 是 2026-12-19T02:01:14.860955+00:00。默认档输出 token 少四成以上、智能指数 55 对 50、AutomationBench 52.0%、每百万输入 1.50 美元与输出 7.50 美元、100 万 token、API 与 AI Studio 与 Gemini 应用与搜索 AI Mode，取自这篇。没有复测。"
+        }
+      ],
+      "lede": "谷歌发布 Gemini Helium，面向高并发任务。公司称默认思考档能跟上 Hydrogen，输出 token 少四成以上。价格是每百万输入 1.50 美元、输出 7.50 美元。今天可在 API 和 Gemini 应用里用。",
+      "caveat": "40%、55 分和价格都是谷歌自己的数字。"
+    },
+    {
+      "id": "gpt-live-1-2",
+      "placement": "story",
+      "window": "in_window",
+      "title": "OpenAI 发布 GPT-Live-1.2，语音里可同时看视频",
+      "kicker": "产品 · OpenAI",
+      "facts": [
+        "OpenAI 页面可见日期是 December 18, 2026。页面 datetime 写成 2026-12-18，没有钟点。新闻订阅源的 pubDate 是 Fri, 18 Dec 2026 08:00:00 GMT。作者栏写成 OpenAI。",
+        "页面写今天推出 GPT-Live-1.2，在原有全双工语音上加上实时视频。ChatGPT 可以同时听、说、看摄像头或手机屏幕。摄像头只在用户打开实时视频时工作。也可以共享手机屏幕，边看边问。",
+        "GPT-Live-1.2 现在是 ChatGPT 里 Plus、Pro、Business 和 Enterprise 的默认语音模型，实时视频和屏幕共享先上 iOS 与 Android。它也用于 Codex 语音和与 dot 的通话。Free 和 Go 默认用 GPT-Live-1.2 Quip。页面还写新增 15 种 ChatGPT 语音，合计 41 种、覆盖 11 种语言。",
+        "开发者可在 OpenAI API 使用 GPT-Live-1.2，包括全双工视频。页面称视频五项基准里有四项不低于对照模型，语音五项里有四项高于对照。这些是公司自己的评测。页面也写，实时视频可能漏看快动作、读错小字，或把没做完的步骤说成做完了。"
+      ],
+      "conditions": [
+        "基准分数是 OpenAI 自己的评测，没有复测。",
+        "实时视频和屏幕共享先写了 iOS 与 Android。",
+        "页面只有日期。窗口依据是可见日期和订阅源时间。"
+      ],
+      "background": [
+        "10 月 16 日的正刊写过 ChatGPT 语音换上 GPT-Live-1.1。这一条是带实时视频的 1.2。"
+      ],
+      "sources": [
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+          "kind": "primary",
+          "published_at": "2026-12-18T08:00:00+00:00",
+          "verified": true,
+          "note": "核验说明（OpenAI）：可见日期是 December 18, 2026。页面 datetime 是 2026-12-18，没有钟点。订阅源 pubDate 是 Fri, 18 Dec 2026 08:00:00 GMT。全双工视频、Plus 与 Pro 与 Business 与 Enterprise 默认、Free 与 Go 用 Quip、iOS 与 Android 实时视频和屏幕共享、41 种语音与 11 种语言、API 可用，取自这篇。基准数字没有复测。"
+        },
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+          "kind": "secondary",
+          "published_at": "2026-12-18T16:00:00+00:00",
+          "verified": true,
+          "note": "核验说明（TechCrunch）：datePublished 是 2026-12-18T16:00:00+00:00，dateModified 是 2026-12-18T17:40:42+00:00。ChatGPT 加入实时视频对话，与 OpenAI 页面一致。套餐和平台范围以 OpenAI 页面为准。"
+        }
+      ],
+      "lede": "OpenAI 发布 GPT-Live-1.2，语音对话时可以同时听、说、看。Plus、Pro、Business 和 Enterprise 现在默认用它，实时视频和屏幕共享先上 iOS 与 Android。开发者也可在 API 里调用。",
+      "caveat": "视频可能漏看快动作，也可能读错小字。"
+    },
+    {
+      "id": "anthropic-ai-research-safeguards",
+      "placement": "story",
+      "window": "in_window",
+      "title": "Anthropic 将限制 Claude 协助大模型预训练研究",
+      "kicker": "政策 · Anthropic",
+      "facts": [
+        "Anthropic 页面可见日期是 Dec 18, 2026，作者是联合创始人兼 Responsible Scaling Officer Sam McCandlish。datePublished 是 2026-12-18T00:00:00.000Z，dateModified 是 2026-12-19T01:40:05.251Z。页面只有日期，没有钟点。修改时间落在本期窗口之后，入选依据是发布日期。",
+        "页面写，从下一款 Opus 模型起，将拦截用 Claude 做大模型预训练研究，范围包括预训练数据、分词器、模型结构、优化器和规模扩展，各种模型尺寸都算。拦截会对用户可见。应用里被拦住的工作会自动改用更早的 Claude 模型，API 开发者可以自行选择是否回退。",
+        "页面还写，从 11 月发布 Claude Fable 5.2 起，已经改了公开模型的训练，放慢它们在大模型研发上的进步。目标是让这些公开模型在这一块不要明显超过 Claude Opus 5.5。编码、以及金融模型或推荐系统这类非大模型工作，不在这次针对范围内。",
+        "页面写内部研究模型没有这些限制。理由是内部发现可以看管、测试，必要时放慢；公开模型帮别人找到同样的方法后，公司管不住传播。页面称已把下一次大规模预训练至少推迟六周，并在试用新前沿模型做能力研究前等待 14 天。"
+      ],
+      "conditions": [
+        "拦截从下一款 Opus 才开始，不是今天已经全面生效。",
+        "页面只有日期。datePublished 写成当天零点 UTC，窗口按这个时间落在起点上。",
+        "推迟六周和 14 天等待是公司自己的说法。"
+      ],
+      "background": [],
+      "sources": [
+        {
+          "label": "Anthropic",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "kind": "primary",
+          "published_at": "2026-12-18T00:00:00.000Z",
+          "verified": true,
+          "note": "核验说明（Anthropic）：可见日期是 Dec 18, 2026，作者是 Sam McCandlish。datePublished 是 2026-12-18T00:00:00.000Z，dateModified 是 2026-12-19T01:40:05.251Z。下一款 Opus 起拦截预训练研究、可见回退、Fable 5.2 以来的训练改动、不超过 Opus 5.5、内部模型不受限、预训练推迟至少六周、14 天等待，取自这篇。"
+        }
+      ],
+      "lede": "Anthropic 扩大对用 Claude 做人工智能研究的限制。从下一款 Opus 起，将拦截大模型预训练相关工作，并继续用训练改动放慢模型在这方面的进步。内部研究模型不受这些限制。",
+      "caveat": "拦截从下一款 Opus 才开始。页面只有日期。"
+    },
+    {
+      "id": "skydive-windows",
+      "placement": "story",
+      "window": "in_window",
+      "title": "ChatGPT 的 Skydive 电脑操作上了 Windows",
+      "kicker": "产品 · OpenAI",
+      "facts": [
+        "OpenAI 的 Skydive 页面原文日期仍是 December 14, 2026。页顶更新写着 Update on December 18, 2026：Skydive is now available in the ChatGPT desktop app for Windows。页面没有 datePublished。",
+        "12 月 15 日的正刊写过 Mac 版。当时页面写 Windows 稍后才有。这次更新只补了一句 Windows 桌面应用可用，没有改写原来的 Mac 推出范围，也没有在 OpenAI 页面上写套餐变化。",
+        "The Verge 的 datePublished 和 dateModified 都是 2026-12-18T23:04:08+00:00，作者是 Jay Peters。文章写 Windows 桌面应用现已可用，并称 Plus 和 Business Standard 到 1 月 2 日前每周可免费试用 Skydive 一小时。OpenAI 页面没有出现 Plus、Business Standard 或 1 月 2 日。套餐试用先不写入正文。"
+      ],
+      "conditions": [
+        "OpenAI 页面只确认 Windows 桌面应用可用。",
+        "Plus 限时试用只见于 The Verge，OpenAI 页面没有写。",
+        "OpenAI 更新只有日期。窗口同时看 The Verge 的发布时间。"
+      ],
+      "background": [
+        "12 月 15 日的正刊写过 Mac 上的 Skydive。这一条是 Windows 桌面应用可用。"
+      ],
+      "sources": [
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com/index/meet-skydive/",
+          "kind": "primary",
+          "published_at": null,
+          "verified": true,
+          "note": "核验说明（OpenAI）：原文可见日期仍是 December 14, 2026。页顶更新写 Update on December 18, 2026，Skydive 现已可在 ChatGPT 的 Windows 桌面应用使用。页面没有 datePublished。Plus 试用和 1 月 2 日没有出现在这篇。"
+        },
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+          "kind": "secondary",
+          "published_at": "2026-12-18T23:04:08+00:00",
+          "verified": true,
+          "note": "核验说明（The Verge）：datePublished 和 dateModified 都是 2026-12-18T23:04:08+00:00，作者是 Jay Peters。Windows 桌面应用可用，与 OpenAI 更新一致。Plus 与 Business Standard 到 1 月 2 日前每周免费一小时，只见于这篇。"
+        }
+      ],
+      "lede": "OpenAI 的 Skydive 现已进入 ChatGPT 的 Windows 桌面应用。此前它先在 Mac 上推出。OpenAI 页面这次只写了 Windows 可用，没有写套餐或地区变化。",
+      "caveat": "OpenAI 页只确认 Windows。套餐说法未写入正文。"
+    },
+    {
+      "id": "muse-glimmer-1-5",
+      "placement": "story",
+      "window": "in_window",
+      "title": "Meta 放出本地开源模型 Muse Glimmer 1.5",
+      "kicker": "开源 · Meta",
+      "facts": [
+        "Meta 开发者页标题是 Muse Glimmer 1.5，页面没有 datePublished。Hugging Face 模型卡写 Model Release Date: December 2026，作者是 Meta Superintelligence Labs。仓库 createdAt 是 2026-12-10T21:32:05.000Z，lastModified 是 2026-12-18T21:19:44.000Z。本期窗口依据是这次更新时间和当天的公开讨论，不是 12 月 10 日的建库时间。",
+        "模型卡写这是约 296 亿参数的稠密模型，带独立视觉编码器，上下文 100 万 token 以上，输入支持文字、图像和视频。许可证是 Apache 2.0。页面称面向本地代理和编程，可在支持的 GPU 或兼容 Mac 上运行。",
+        "开发者页给出一组对照分数，例如 DeepSWE v1.1 上 Muse Glimmer 1.5 在 xhigh 档写成 74.1。这些是 Meta 自己的表，没有复测。模型卡写提供 BF16 权重，以及 NVFP4 和 INT4 两种量化。",
+        "Hugging Face 趋势列表在本期窗口内出现该仓库。LocalLLaMA 社区帖也在窗口内讨论 30B dense 版本。"
+      ],
+      "conditions": [
+        "模型卡只写到 2026 年 12 月，没有单独的发布钟点。",
+        "对照分数是 Meta 页面上的数字，没有复测。",
+        "仓库 12 月 10 日已建立。本期依据是 12 月 18 日的更新和公开讨论。"
+      ],
+      "background": [],
+      "sources": [
+        {
+          "label": "Meta",
+          "url": "https://dev.meta.ai/models/muse-glimmer",
+          "kind": "primary",
+          "published_at": null,
+          "verified": true,
+          "note": "核验说明（Meta）：页面标题是 Muse Glimmer 1.5，没有 datePublished。300 亿参数、本地开源、Apache 2.0、单卡或兼容 Mac、对照表分数，取自这篇。没有复测。"
+        },
+        {
+          "label": "Hugging Face",
+          "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+          "kind": "secondary",
+          "published_at": "2026-12-18T21:19:44.000Z",
+          "verified": true,
+          "note": "核验说明（Hugging Face）：模型卡写 December 2026 和 Apache 2.0。仓库 createdAt 是 2026-12-10T21:32:05.000Z，lastModified 是 2026-12-18T21:19:44.000Z。页面 datetime 写成 2026-12-18T21:05:38，没有时区。约 296 亿参数、100 万 token 以上、文字图像视频输入，取自模型卡。"
+        }
+      ],
+      "lede": "Meta 放出 Muse Glimmer 1.5，这是约 300 亿参数的本地开源模型，许可证为 Apache 2.0。权重已上 Hugging Face，面向单卡或兼容 Mac 上的编程和代理任务。",
+      "caveat": "评测分数是 Meta 自己的。模型卡只写到 2026 年 12 月。"
+    },
+    {
+      "id": "qwen4-harness-adapters",
+      "placement": "story",
+      "window": "in_window",
+      "title": "Hugging Face 放出覆盖三档推理的 Qwen4 适配器",
+      "kicker": "开源 · Hugging Face",
+      "facts": [
+        "Hugging Face 博客可见日期是 December 18, 2026，作者是 Younes Belkada。datePublished 是 2026-12-18T00:00:00.796Z。这个时间落在本期窗口起点之后。",
+        "页面写这次放出 Qwen4-35B-A3B-pi-adapted，一套 LoRA 适配器同时覆盖 Pi 编程代理里的 low、high 和 xhigh 三档推理。底模保持冻结。训练用了 TRL 的 AsyncGRPOTrainer，任务来自 UltraTerminal 数据集。",
+        "页面称，在 SWE-bench Pro Hard 上，适配器在 high 档的解题率和底模一样，都是 69.3%（avg@3），但每个解出的尝试少用 21% 输出 token，对照的是底模在 low 档。这些是页面上的数字，没有复测。",
+        "适配器和合并后的 GGUF 可在 Hugging Face 下载，GGUF 可用 llama.cpp 在本地跑。"
+      ],
+      "conditions": [
+        "69.3% 和 21% 写在 Hugging Face 博客上，没有复测。",
+        "21% 的对照是适配器 high 档对底模 low 档，不是同一档互比。",
+        "这是一套适配器，不是新的 Qwen 底模。"
+      ],
+      "background": [],
+      "sources": [
+        {
+          "label": "Hugging Face",
+          "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+          "kind": "primary",
+          "published_at": "2026-12-18T00:00:00.796Z",
+          "verified": true,
+          "note": "核验说明（Hugging Face）：可见日期是 December 18, 2026，作者是 Younes Belkada。datePublished 是 2026-12-18T00:00:00.796Z。Qwen4-35B-A3B-pi-adapted、三档推理、SWE-bench Pro Hard 上 69.3% 与少 21% 输出 token、适配器与 GGUF 下载，取自这篇。没有复测。"
+        },
+        {
+          "label": "harness-hub/Qwen4-35B-A3B-pi-adapted",
+          "url": "https://huggingface.co/harness-hub/Qwen4-35B-A3B-pi-adapted",
+          "kind": "secondary",
+          "published_at": null,
+          "verified": true,
+          "note": "核验说明（Hugging Face）：博客把下载地址指向这个模型页。分数细节以博客正文为准。"
+        }
+      ],
+      "lede": "Hugging Face 放出 Qwen4-35B-A3B 的一套适配器，同一套权重覆盖低、高、超高三档推理。页面称高档解题率和底模同为 69.3%，每个解出的尝试少用 21% 输出 token。",
+      "caveat": "21% 和 69.3% 是页面上的数字，没有复测。"
+    },
+    {
+      "id": "openai-human-oversight-research",
+      "placement": "story",
+      "window": "in_window",
+      "title": "OpenAI 称研究员常说不清代理刚做了什么决定",
+      "kicker": "研究 · OpenAI",
+      "facts": [
+        "OpenAI 页面可见日期是 December 18, 2026。新闻订阅源的 pubDate 是 Fri, 18 Dec 2026 11:30:00 GMT。",
+        "页面写，他们用分类器查看了 4 月 1 日到 11 月 30 日的 15 万个内部上下文窗口。不计批量工作流时，Codex 做出的研究设计决定从 4 月到 11 月增加到 16 倍，同期流量增加到 8 倍。研究同事的对话里，20% 至少含有一次代理做出的设计决定。",
+        "94 名 OpenAI 研究员回答了 540 道关于自己近期 Codex 会话的选择题。页面写，在本人评为最重要的决定上，研究员答对代理做了什么的比例是 51%，随机 baseline 是 33%。研究员表示不确定代理做了什么的比例是 43%。",
+        "页面还写，代理在最终回答里披露了将近一半的决定。研究员后来反对代理决定的比例大约是 6%。这些都是 OpenAI 自己的内部测量。"
+      ],
+      "conditions": [
+        "16 倍、51%、43% 和 6% 都是 OpenAI 内部数字，没有外部复核。",
+        "问卷问的是事后回忆，页面自己也写这不一定等于当时就知道。",
+        "样本是 OpenAI 研究员，不能直接推到其他公司。"
+      ],
+      "background": [],
+      "sources": [
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com/index/human-oversight-of-ai-research",
+          "kind": "primary",
+          "published_at": "2026-12-18T11:30:00+00:00",
+          "verified": true,
+          "note": "核验说明（OpenAI）：可见日期是 December 18, 2026。订阅源 pubDate 是 Fri, 18 Dec 2026 11:30:00 GMT。15 万个上下文窗口、设计决定 16 倍与流量 8 倍、20% 对话、94 人与 540 题、最重要决定上 51% 答对、43% 不确定、将近一半披露、约 6% 事后反对，取自这篇。没有外部复核。"
+        }
+      ],
+      "lede": "OpenAI 发文测量研究员能否跟上代理做出的研究决定。公司称，在本人评为最重要的决定上，研究员事后答对代理做了什么的比例是 51%。这是 OpenAI 自己做的内部调查。",
+      "caveat": "51% 来自 OpenAI 对内部研究员的问卷。"
+    }
+  ],
+  "contribution_count": 0,
+  "failure": null,
+  "content_hash": "sha256:2d2498773ce1326805affeca8151d2741f8b576d4730615a22bde532143320c3"
+}
