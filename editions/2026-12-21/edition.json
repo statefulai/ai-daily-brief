@@ -1,0 +1,240 @@
+{
+  "schema_version": "1",
+  "edition_id": "2026-12-21",
+  "timezone": "Asia/Shanghai",
+  "cutoff_at": "2026-12-21T08:00:00+08:00",
+  "generated_at": "2026-12-21T10:04:16+08:00",
+  "attempt": 1,
+  "status": "published_candidate",
+  "sources": [
+    {
+      "id": "hackernews",
+      "status": "success",
+      "item_count": 30,
+      "error": null
+    },
+    {
+      "id": "github_trending",
+      "status": "success",
+      "item_count": 4,
+      "error": null
+    },
+    {
+      "id": "huggingface",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "hf_papers",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "openai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "anthropic",
+      "status": "success",
+      "item_count": 24,
+      "error": null
+    },
+    {
+      "id": "anthropic_news",
+      "status": "success",
+      "item_count": 28,
+      "error": null
+    },
+    {
+      "id": "google_ai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "huggingface_blog",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "github",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "theverge",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "techcrunch",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "jiqizhixin",
+      "status": "skipped",
+      "item_count": 0,
+      "error": null
+    },
+    {
+      "id": "arxiv_ai",
+      "status": "no_candidates",
+      "item_count": 0,
+      "error": null
+    },
+    {
+      "id": "mistral",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "xai",
+      "status": "success",
+      "item_count": 3,
+      "error": null
+    },
+    {
+      "id": "deepseek",
+      "status": "success",
+      "item_count": 3,
+      "error": null
+    },
+    {
+      "id": "ms_ai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "parliament",
+      "status": "skipped",
+      "item_count": 0,
+      "error": null
+    },
+    {
+      "id": "ruanyf_weekly",
+      "status": "success",
+      "item_count": 20,
+      "error": null
+    },
+    {
+      "id": "reddit",
+      "status": "success",
+      "item_count": 15,
+      "error": null
+    }
+  ],
+  "events": [
+    {
+      "id": "openai-bsd-rank",
+      "placement": "lead",
+      "window": "in_window",
+      "title": "OpenAI 称证明有理数域上的 BSD 秩猜想",
+      "kicker": "研究 · OpenAI",
+      "facts": [
+        "OpenAI 公开仓库 openai/math 的合并提交 25d68c0 时间是 2026-12-20T01:19:35Z。提交说明是 Merge pull request #10，加入 December 19 mathematics manuscripts and Lean formalizations。拉取请求创建于 2026-12-20T01:18:51Z，合并于 2026-12-20T01:19:36Z。",
+        "主稿 PDF 标题是 On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over Q，作者栏写成 OpenAI，共 896 页。摘要写：对每个有理数域上的椭圆曲线，有理点群的秩等于 L 函数在 1 处的零点阶。引言把这写成 Wiles 对千禧年大奖难题的表述，并写明一般情形下不决定领先系数。",
+        "仓库 README 写这是 December 19, 2026 edition。history.md 写四篇手稿分别给出有理数域上椭圆曲线的秩猜想、这些曲线及其对称幂的黎曼猜想，以及数域上阿贝尔簇的 Tate–Shafarevich 群有限。Lean 说明写，秩猜想、Tate–Shafarevich 群有限和椭圆曲线黎曼猜想纳入形式化；对称幂上的推广不在这次形式化范围内。",
+        "The Verge 的 datePublished 和 dateModified 都是 2026-12-20T11:59:15+00:00，作者是 Robert Hart。文章写 OpenAI 科学家 Dan Roberts 在社交平台称仓库做了更新，主稿约 900 页，并附 Lean 证明。Clay 数学研究所尚未公开接受这一结果。本期页数以 PDF 为准。"
+      ],
+      "conditions": [
+        "这是 OpenAI 放出的证明稿和 Lean 形式化，不是 Clay 已经颁奖。",
+        "一般情形下的领先系数，论文自己写没有决定。",
+        "The Verge 写的约 900 页，与 PDF 的 896 页不完全相同。"
+      ],
+      "background": [
+        "9 月 22 日的正刊写过 OpenAI 称内部模型解出 Navier–Stokes。这一条是有理数域上的 BSD 秩猜想。"
+      ],
+      "sources": [
+        {
+          "label": "OpenAI",
+          "url": "https://github.com/openai/math/blob/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/paper.pdf",
+          "kind": "primary",
+          "published_at": "2026-12-20T01:19:35Z",
+          "verified": true,
+          "note": "核验说明（OpenAI）：主稿 PDF 作者栏是 OpenAI，共 896 页。摘要写秩等于 L 函数在 1 处的零点阶。引言写这是 Wiles 的千禧年表述，一般情形不决定领先系数。仓库合并提交 25d68c0 的时间是 2026-12-20T01:19:35Z。README 写 December 19, 2026 edition。"
+        },
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+          "kind": "secondary",
+          "published_at": "2026-12-20T11:59:15+00:00",
+          "verified": true,
+          "note": "核验说明（The Verge）：datePublished 和 dateModified 都是 2026-12-20T11:59:15+00:00，作者是 Robert Hart。OpenAI 称解出 Birch 与 Swinnerton-Dyer 猜想，与仓库主稿一致。约 900 页和 Clay 尚未接受，取自这篇。页数以 PDF 的 896 页为准。"
+        }
+      ],
+      "lede": "OpenAI 在公开数学仓库放出 Birch 与 Swinnerton-Dyer 猜想的证明稿。论文称，对每个有理数域上的椭圆曲线，秩等于 L 函数在 1 处的零点阶。主稿 896 页，并附 Lean 形式化。",
+      "caveat": "领先系数没有给出。这是公司放出的证明稿。"
+    },
+    {
+      "id": "senate-export-controls-s6088",
+      "placement": "story",
+      "window": "in_window",
+      "title": "参议院一致同意通过芯片出口管制法案",
+      "kicker": "政策 · 美国",
+      "facts": [
+        "Congress.gov 写 S.6088 的简称是 Export Controls Modernization Act of 2026，提案人是参议员 Tom Cotton。最新动作日期是 12/20/2026：在参议院提出、二读、审议、三读，并以一致同意未经修正通过。状态写成 Passed Senate。共同提案人 7 人，日期都是 12/20/2026。页面只有日期，没有钟点。",
+        "参议院通过文本末尾写 Passed the Senate December 20 (legislative day, December 19), 2026。第 2 条要求商务部工业与安全局对向关注国家相关实体出口、再出口或境内转移受控集成电路或受限集成电路发放许可，并禁止用通用许可满足这一要求。受限集成电路对位于关注国家的实体，许可一律拒绝。",
+        "第 3 条写半导体设备管制与盟友对齐。第 4 条写芯片安全机制，用来核验受控芯片没有被非法转移，例子包括现场盘点、美国总部实体的定期证明，以及通过可信地标服务器做基于 ping 的位置核验。文本写不得强制要求会损害功能的机制，并点名 kill switch 和地理围栏。",
+        "参议院民主党党团的周六纪要发布日期是 12.20.2026，立法事项里列出通过 S.6088。参议院新闻廊记录在 4:12 a.m. 的收尾事项中列入 S.6088。银行委员会少数党页面上，沃伦 12 月 20 日的声明写当天早上参议院通过一揽子出口管制法案，并点名 AI OVERWATCH Act、Chip Security Act 和 MATCH Act。众议院尚未表决。"
+      ],
+      "conditions": [
+        "法案只通过了参议院，还没有成为法律。",
+        "Congress.gov 只有日期。窗口同时看文本上的 12 月 20 日和新闻廊记录。",
+        "沃伦声明点名的三部法案，细节以参议院通过文本为准。"
+      ],
+      "background": [
+        "12 月 18 日的正刊写过 Lutnick 称将起草受限芯片入境中国后停用的规则。这一条是参议院通过出口管制法案。"
+      ],
+      "sources": [
+        {
+          "label": "Congress.gov",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088",
+          "kind": "primary",
+          "published_at": null,
+          "verified": true,
+          "note": "核验说明（Congress.gov）：S.6088 简称 Export Controls Modernization Act of 2026，提案人 Tom Cotton。最新动作是 12/20/2026 参议院以一致同意未经修正通过。状态是 Passed Senate。页面只有日期，没有钟点。通过文本写 Passed the Senate December 20 (legislative day, December 19), 2026。许可要求、设备对齐和芯片安全机制取自这份文本。"
+        },
+        {
+          "label": "Senate Daily Press",
+          "url": "https://www.dailypress.senate.gov/",
+          "kind": "secondary",
+          "published_at": "2026-12-20T04:12:00-05:00",
+          "verified": true,
+          "note": "核验说明（Senate Daily Press）：周六 12 月 19 日至周日 12 月 20 日的记录写，4:12 a.m. 开始收尾，列入 S.6088 Export Controls Modernization Act。钟点按国会所在地东部时间理解。"
+        },
+        {
+          "label": "Senate Banking Committee",
+          "url": "https://www.banking.senate.gov/newsroom/minority/warren-statement-on-passage-of-export-control-bills/",
+          "kind": "secondary",
+          "published_at": null,
+          "verified": true,
+          "note": "核验说明（参议院银行委员会）：页面日期是 December 20, 2026。沃伦声明写当天早上参议院通过出口管制法案，并点名 AI OVERWATCH Act、Chip Security Act 和 MATCH Act。条款细节以通过文本为准。"
+        },
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+          "kind": "secondary",
+          "published_at": "2026-12-20T21:05:06+00:00",
+          "verified": true,
+          "note": "核验说明（TechCrunch）：订阅源时间是 2026-12-20T21:05:06+00:00。可见时间是 1:05 PM PST · December 20, 2026，作者是 Anthony Ha。文章写参议院一致通过额外出口管制，并称下一步到众议院。法案编号和条款以 Congress.gov 为准。"
+        }
+      ],
+      "lede": "美国参议院以一致同意通过出口管制现代化法案 S.6088。法案要求向关注国家出口受控芯片须逐案许可，并写入芯片位置核验和盟友设备管制。众议院尚未表决，法案还没有成为法律。",
+      "caveat": "只过了参议院。众议院还没表决。"
+    }
+  ],
+  "contribution_count": 0,
+  "failure": null,
+  "content_hash": "sha256:e51c2b62b22fbd572bfcb5b47633b1aae29af20846858a3032165a0210115e44"
+}
