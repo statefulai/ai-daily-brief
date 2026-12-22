@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="2026 年 12 月 22 日 AI 日报，含 7 条已策展内容。">
+  <title>AI 日报 · 2026 年 12 月 22 日</title>
+  <style>
+    :root {
+      --desk:#e7e3db; --paper:#faf7f0; --ink:#252621; --body:#45463f;
+      --muted:#65665c; --rule:#c7c2b7; --accent:#91472f; --wash:#f0ebe0;
+      --serif:"Songti SC","STSong","Noto Serif CJK SC","SimSun",serif;
+      --display-latin:"Didot","Bodoni 72","Times New Roman",serif;
+      --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
+    }
+    * { box-sizing:border-box; }
+    html { color-scheme:light; scroll-padding-top:24px; }
+    body { margin:0; color:var(--body); background:var(--desk); font:17px/1.85 var(--sans); -webkit-text-size-adjust:100%; }
+    a { color:var(--accent); text-decoration-thickness:1px; text-underline-offset:4px; }
+    a:hover { color:var(--ink); }
+    a:focus-visible, summary:focus-visible { outline:2px solid var(--accent); outline-offset:4px; }
+    p { margin:0 0 14px; }
+    h1,h2,h3 { color:var(--ink); font-family:var(--serif); font-weight:700; }
+    h1,h2,h3,p,li { overflow-wrap:anywhere; }
+    time { font-variant-numeric:tabular-nums; }
+    .skip-link { position:absolute; top:-80px; left:16px; padding:8px 16px; background:var(--paper); z-index:1; }
+    .skip-link:focus { top:12px; }
+    .paper { width:min(1120px,calc(100% - 64px)); margin:32px auto; padding:28px 48px 20px; background:var(--paper); border:1px solid #b9b4a9; box-shadow:0 8px 36px #2526210b; }
+    .edition { color:var(--muted); font-size:13px; letter-spacing:.03em; }
+    .masthead { padding:20px 0 19px; text-align:center; border-bottom:4px double var(--ink); }
+    .masthead h1 { display:flex; justify-content:center; align-items:center; gap:.18em; margin:0; padding-left:3px; font-size:60px; font-weight:400; line-height:1; }
+    .masthead-latin { position:relative; top:.1em; font-family:var(--display-latin); font-size:1.18em; line-height:1; letter-spacing:.035em; margin-right:-.035em; }
+    .masthead-han { font-family:var(--serif); line-height:1; letter-spacing:.04em; margin-right:-.04em; }
+    .masthead p { margin:10px 0 0; padding-left:.26em; color:var(--muted); font-size:11px; letter-spacing:.26em; }
+    .edition-note { margin:15px 0 0; padding:10px 14px; background:var(--wash); border-left:2px solid var(--accent); color:var(--muted); font-size:13px; line-height:1.8; }
+    .reading-index { display:flex; flex-wrap:wrap; align-items:center; gap:0 20px; padding:8px 0 0; font-size:13px; }
+    .reading-index span { color:var(--muted); font-size:12px; }
+    .reading-index a { display:inline-flex; align-items:center; min-height:44px; color:var(--body); text-decoration:none; }
+    .lead { padding:22px 0 25px; border-bottom:2px solid var(--ink); }
+    .kicker { display:flex; align-items:center; flex-wrap:wrap; gap:8px 12px; margin:0 0 11px; color:var(--muted); font-size:13px; line-height:1.6; }
+    .lead .kicker,.story .kicker,.desk-story .kicker { justify-content:center; }
+    .tag { color:var(--accent); font-weight:600; letter-spacing:.05em; }
+    .lead h2 { margin:0 auto 19px; text-align:center; text-wrap:balance; font-size:34px; line-height:1.45; letter-spacing:-.015em; }
+    .lead-copy { max-width:810px; margin:auto; }
+    .condition { margin:16px 0 13px; padding:1px 0 1px 13px; border-left:2px solid var(--rule); font-size:15px; line-height:1.85; }
+    .condition strong { color:var(--ink); }
+    .condition ul { margin:6px 0 0; padding-left:1.15em; }
+    .condition li + li { margin-top:4px; }
+    .source { display:flex; flex-wrap:wrap; align-items:center; gap:2px 18px; margin:5px 0 0; font-size:13px; line-height:1.6; }
+    .source a { display:inline-flex; align-items:center; min-height:40px; gap:7px; }
+    .source a::after { content:"↗"; font-size:12px; }
+    .source-note { margin:0; color:var(--muted); font-size:12px; }
+    .columns { display:grid; grid-template-columns:minmax(0,1.35fr) minmax(0,1fr); gap:32px; padding-top:27px; }
+    .columns--single { display:block; max-width:810px; margin:auto; }
+    .news-column,.desk-column { min-width:0; }
+    .desk-column { padding-left:32px; border-left:1px solid var(--rule); font-size:16px; }
+    .columns--single .desk-column { padding-left:0; border-left:0; }
+    .section-heading { display:flex; align-items:baseline; justify-content:space-between; gap:12px; margin-bottom:21px; padding-bottom:10px; border-bottom:1px solid var(--ink); }
+    .section-heading h2 { margin:0; font-size:24px; line-height:1.35; }
+    .section-heading span { color:var(--muted); font-size:10px; letter-spacing:.1em; }
+    .story + .story,.desk-story + .desk-story { margin-top:22px; padding-top:23px; border-top:1px dashed var(--rule); }
+    .story h3,.desk-story h3 { margin:0 auto 13px; text-align:center; text-wrap:balance; font-size:23px; line-height:1.5; }
+    details { border-top:1px solid var(--rule); margin:15px 0 4px; font-size:15px; }
+    summary { cursor:pointer; min-height:44px; padding:9px 2px; color:var(--accent); font-size:14px; }
+    details[open] summary { margin-bottom:7px; }
+    details ul { margin:0 0 14px; padding-left:21px; }
+    .paper-footer { margin-top:28px; padding-top:15px; border-top:4px double var(--ink); color:var(--muted); font-size:12px; line-height:1.85; }
+    .footer-line { display:flex; justify-content:flex-end; align-items:center; min-height:44px; font-size:11px; }
+    .footer-line a { display:inline-flex; align-items:center; min-height:44px; font-size:12px; letter-spacing:0; }
+    @media (max-width:820px) {
+      .paper { width:calc(100% - 32px); margin:16px auto; padding:24px 28px 16px; }
+      .columns { gap:24px; } .desk-column { padding-left:24px; } .lead h2 { font-size:32px; }
+    }
+    @media (max-width:680px) {
+      body { background:var(--paper); font-size:16px; }
+      .paper { width:100%; margin:0; padding:19px 22px 10px; border:0; box-shadow:none; }
+      .edition { font-size:11px; }
+      .masthead { padding:23px 0 17px; } .masthead h1 { font-size:45px; }
+      .masthead p { padding-left:.2em; font-size:9px; letter-spacing:.2em; }
+      .edition-note { margin-top:13px; padding:10px 12px; font-size:12px; }
+      .reading-index { gap:0 16px; padding-top:4px; } .reading-index span { width:100%; margin-top:12px; }
+      .lead { padding:20px 0; }
+      .lead .kicker,.story .kicker,.desk-story .kicker { justify-content:flex-start; }
+      .lead h2 { text-align:left; font-size:28px; line-height:1.5; margin-bottom:17px; }
+      .story h3,.desk-story h3 { text-align:left; margin-left:0; margin-right:0; }
+      .condition { font-size:14px; padding-left:11px; }
+      .source { gap:0 16px; } .source a { min-height:44px; }
+      .columns { grid-template-columns:minmax(0,1fr); gap:28px; padding-top:24px; }
+      .desk-column { padding-left:0; border-left:0; }
+      .section-heading { margin-bottom:19px; } .section-heading h2 { font-size:23px; }
+      .story h3,.desk-story h3 { font-size:22px; }
+    }
+    @media print {
+      body { background:white; font-size:12pt; }
+      .paper { width:100%; margin:0; padding:0; border:0; box-shadow:none; }
+      .columns { display:block; } .desk-column { border:0; padding:20px 0 0; }
+      .story,.desk-story { break-inside:avoid; } .skip-link,.footer-line a { display:none; }
+    }
+  </style>
+<style>.caveat{margin:0 0 10px;color:var(--muted);font-size:14px;line-height:1.7}</style></head>
+<body id="top">
+  <a class="skip-link" href="#main">跳到正文</a>
+  <div class="paper">
+    <header>
+      <div class="edition"><time datetime="2026-12-22">2026 年 12 月 22 日</time> · 星期二</div>
+      <div class="masthead"><h1><span class="masthead-latin">AI</span> <span class="masthead-han">日报</span></h1><p lang="en">ARTIFICIAL INTELLIGENCE DAILY</p></div>
+      <p class="edition-note">截至 12 月 22 日 08:00（北京时间）。本期收录 7 条窗口内动态。</p>
+    </header>
+    <nav class="reading-index" aria-label="本期阅读目录"><span>本期阅读</span><a href="#event-1">今日焦点</a><a href="#news">新闻速览</a></nav>
+    <main id="main" tabindex="-1"><article class="lead" id="event-1" aria-labelledby="event-1-title"><div class="kicker"><span class="tag">模型 · Anthropic</span><time datetime="2026-12-21T08:00:00+08:00">12.21 08:00 北京时间</time></div><h2 id="event-1-title">Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6</h2><div class="lead-copy"><p>Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，价格与上一代相同。Opus 每百万输入 token 4 美元，Sonnet 2 美元。Sonnet 5.6 成为免费档默认模型，两款今天可在 Claude 应用和 API 使用。</p><p class="caveat">限定：分数是 Anthropic 自己的评测，没有复测。</p><div class="source"><a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" target="_blank" rel="noopener noreferrer">原文 · Anthropic</a></div><details><summary>详细与核验</summary><p>Anthropic 页面可见日期是 Dec 21, 2026。页面 datetime 写成 2026-12-21，没有钟点。publishedOn 也是 2026-12-21。页面写今天发布 Opus 5.6 和 Sonnet 5.6，面向编程、分析和设计。</p><p>页面称 Opus 5.6 相对 Opus 5.5 有明显提升，价格不变。Sonnet 5.6 相对 Sonnet 5.5 也更强，每 token 价格同样不变，并成为 claude.ai 免费档的默认模型。两款都在 Claude Duet 里推出，并支持新的 3D Builds。</p><p>API 价格写成 Opus 5.6 每百万输入 token 4 美元、输出 20 美元；Sonnet 5.6 每百万输入 2 美元、输出 10 美元。模型 ID 是 claude-opus-5-6 和 claude-sonnet-5-6。页面写今天起在 AWS、Google Cloud 和 Microsoft Foundry 等平台可用。</p><p>页面表格把 Opus 5.6 的 Terminal-Bench 4.1 写成 73.0%，Sonnet 5.6 写成 67.9%。Artificial Analysis Intelligence Index v5.1 分别写成 65 和 59。这些是公司自己的评测，没有复测。</p><p>页面写两款模型都加了生物、网络安全和密码学相关限制；Opus 5.6 另拦截大模型预训练研究，多数情况会改派到更早的模型。公司称因此推迟了 Opus 5.6 的公开发布，以便加强防护。</p><div class="condition"><strong>适用范围：</strong><ul><li>基准分数是 Anthropic 自己的评测，没有复测。</li><li>页面只有日期。窗口依据是可见日期 Dec 21, 2026。</li><li>免费档默认模型只写了 Sonnet 5.6。Opus 5.6 写给付费计划。</li></ul></div><details><summary>展开：背景与补充</summary><ul><li>12 月 19 日的正刊写过 Anthropic 将限制 Claude 协助大模型预训练研究。这一条是带着这些限制一起发布的 5.6 模型。</li></ul></details><div class="source"><a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" target="_blank" rel="noopener noreferrer">Anthropic · 一手来源 · 已核对</a><a href="https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/" target="_blank" rel="noopener noreferrer">TechCrunch · 补充来源 · 已核对</a><a href="https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions" target="_blank" rel="noopener noreferrer">The Verge · 补充来源 · 已核对</a></div><p class="source-note">核验说明（Anthropic）：核验说明（Anthropic）：可见日期是 Dec 21, 2026。页面 datetime 是 2026-12-21，没有钟点。publishedOn 是 2026-12-21。价格、免费档默认 Sonnet 5.6、模型 ID、Terminal-Bench 73.0% 与 67.9%、智能指数 65 与 59、防护范围，取自这篇。没有复测。页面只有日期，published_at 写成当天零点 UTC。</p><p class="source-note">核验说明（TechCrunch）：核验说明（TechCrunch）：datePublished 是 2026-12-21T19:30:00+00:00，dateModified 是 2026-12-21T22:55:49+00:00。文章写 Anthropic 把 Sonnet 和 Opus 更新到 5.6，价格不变，并加入 3D Builds。细节以 Anthropic 页面为准。</p><p class="source-note">核验说明（The Verge）：核验说明（The Verge）：datePublished 和 dateModified 都是 2026-12-21T19:00:00+00:00，作者是 Hayden Field。文章写 Anthropic 发布 Opus 5.6 和 Sonnet 5.6，并讨论研究限制。模型能力和价格以 Anthropic 页面为准。</p></details></div></article><div class="columns columns--single"><section class="news-column" id="news" aria-labelledby="news-heading"><div class="section-heading"><h2 id="news-heading">新闻速览</h2><span lang="en">IN BRIEF</span></div><article class="story" id="event-2" aria-labelledby="event-2-title"><div class="kicker"><span class="tag">模型 · OpenAI</span><time datetime="2026-12-21T22:00:00+08:00">12.21 22:00 北京时间</time></div><h3 id="event-2-title">OpenAI 推出 Voyager，首发模型是 GPT-Ada</h3><div><p>OpenAI 推出 Voyager 计划，首发模型是 GPT-Ada。页面称其设计的 RISC-V 核平均吞吐是对照核的 5.0 倍。目前只向入选公司和科研机构开放，可在 Codex 和 API 使用。</p><p class="caveat">限定：GPT-Ada 目前只给 Voyager 伙伴，不是全面开放。</p><div class="source"><a href="https://openai.com/index/voyager/" target="_blank" rel="noopener noreferrer">原文 · OpenAI</a></div><details><summary>详细与核验</summary><p>OpenAI 新闻订阅源里，Introducing OpenAI Voyager 的 pubDate 是 Mon, 21 Dec 2026 14:00:00 GMT。页面标题是 Introducing OpenAI Voyager。页面写这是给公司和科研机构提前接触下一代能力的计划。</p><p>页面写 Voyager 首发模型是 GPT-Ada。伙伴可在 Codex、OpenAI API 和合作平台使用。目前从一小群公司和科研机构开始，不是面向所有人开放。</p><p>页面称，在固定芯片面积限制下，GPT-Ada 从零设计 64 位 RISC-V 核。最大推理强度下，90% 的设计满足全部三项标准，并通过设计的平均估计吞吐是对照核的 5.0 倍。GPT-6.3 Astra 是 2.1 倍，GPT-6.2 Astra 是 1.6 倍。这些是公司自己的评测。</p><p>页面还写 GPT-Ada 在 Preparedness Framework 下，网络安全达到 Critical，生物、化学和 AI 自我改进都是 High。访问按具体用途授予伙伴。</p><div class="condition"><strong>适用范围：</strong><ul><li>5.0 倍和 90% 是 OpenAI 自己的评测，没有复测。</li><li>GPT-Ada 目前只给 Voyager 伙伴。</li><li>页面正文没有单独写出可见日期。窗口依据是订阅源时间。</li></ul></div><div class="source"><a href="https://openai.com/index/voyager/" target="_blank" rel="noopener noreferrer">OpenAI · 一手来源 · 已核对</a><a href="https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/" target="_blank" rel="noopener noreferrer">TechCrunch · 补充来源 · 已核对</a></div><p class="source-note">核验说明（OpenAI）：核验说明（OpenAI）：订阅源 pubDate 是 Mon, 21 Dec 2026 14:00:00 GMT。页面写 Voyager 首发 GPT-Ada，伙伴可在 Codex 和 API 使用。RISC-V 核 90% 达标、平均吞吐 5.0 倍、Preparedness 分级，取自这篇。没有复测。页面本身没有单独的 datePublished。</p><p class="source-note">核验说明（TechCrunch）：核验说明（TechCrunch）：datePublished 是 2026-12-21T18:05:35+00:00，dateModified 是 2026-12-21T20:54:25+00:00。文章写 OpenAI 推出 Voyager，让客户接触未全面发布的 GPT-Ada。开放范围和评测数字以 OpenAI 页面为准。</p></details></div></article><article class="story" id="event-3" aria-labelledby="event-3-title"><div class="kicker"><span class="tag">政策 · 美国</span><time datetime="2026-12-22T05:33:00+08:00">12.22 05:33 北京时间</time></div><h3 id="event-3-title">众议院 331 票对 0 票通过芯片出口管制法案</h3><div><p>美国众议院以 331 票对 0 票通过出口管制现代化法案 S.6088，另有 101 人未投票。法案此前已获参议院通过，现待总统签署。条款包括芯片出口许可、盟友设备管制和位置核验。</p><p class="caveat">限定：众议院已通过，总统尚未签署。</p><div class="source"><a href="https://clerk.house.gov/Votes/2026382" target="_blank" rel="noopener noreferrer">原文 · House Clerk</a></div><details><summary>详细与核验</summary><p>众议院书记官页面写 Roll Call 382，法案编号 S. 6088，时间是 Dec 21, 2026, 04:33 PM。表决问题是暂停规则并通过 Export Controls Modernization Act。结果是 Passed。赞成 331，反对 0，出席 0，未投票 101。</p><p>同日议场记录写，16:34:23 对 S. 6088 的暂停规则并通过动议以 331 对 0 通过，需要三分之二多数。页面钟点按国会所在地东部时间理解。</p><p>法案全称仍是 Export Controls Modernization Act of 2026。上一期写过参议院在 12 月 20 日以一致同意通过。众议院通过后，法案送到总统，还没有成为法律。</p><p>Congress.gov 在核验时仍把最新动作写成 12/20/2026 参议院通过，状态写成 Passed Senate。众议院表决以书记官记录为准。</p><div class="condition"><strong>适用范围：</strong><ul><li>法案已过国会两院，还没有成为法律。</li><li>书记官页面只有钟点，没有写出时区。按东部时间理解。</li><li>Congress.gov 尚未改写众议院动作。</li></ul></div><details><summary>展开：背景与补充</summary><ul><li>12 月 21 日的正刊写过参议院一致同意通过 S.6088，并写众议院尚未表决。这一条是众议院通过。</li></ul></details><div class="source"><a href="https://clerk.house.gov/Votes/2026382" target="_blank" rel="noopener noreferrer">House Clerk · 一手来源 · 已核对</a><a href="https://clerk.house.gov/Home/ViewFloorActions?date=12%2F21%2F2026" target="_blank" rel="noopener noreferrer">House Clerk Floor Summary · 补充来源 · 已核对</a><a href="https://www.congress.gov/bill/119th-congress/senate-bill/6088" target="_blank" rel="noopener noreferrer">Congress.gov · 补充来源 · 已核对</a><a href="https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia" target="_blank" rel="noopener noreferrer">The Verge · 补充来源 · 已核对</a></div><p class="source-note">核验说明（House Clerk）：核验说明（众议院书记官）：Roll Call 382，法案 S. 6088，时间是 Dec 21, 2026, 04:33 PM。表决结果是 Passed，赞成 331，反对 0，未投票 101。页面没有写出时区。钟点按国会所在地东部时间理解。</p><p class="source-note">核验说明（House Clerk Floor Summary）：核验说明（众议院书记官议场记录）：12 月 21 日记录写 04:34:23 PM，S. 6088 以 331 对 0 通过，Roll no. 382。钟点按东部时间理解。</p><p class="source-note">核验说明（Congress.gov）：核验说明（Congress.gov）：S.6088 简称 Export Controls Modernization Act of 2026。核验时最新动作仍写成 12/20/2026 参议院通过，状态写成 Passed Senate。众议院表决以书记官记录为准。</p><p class="source-note">核验说明（The Verge）：核验说明（The Verge）：datePublished 和 dateModified 都是 2026-12-21T23:05:26+00:00，作者是 Lauren Feiner。文章写众议院 331 对 0 通过芯片出口管制法案，下一步到总统。票数以书记官记录为准。</p></details></div></article><article class="story" id="event-4" aria-labelledby="event-4-title"><div class="kicker"><span class="tag">产品 · OpenAI</span><time datetime="2026-12-21T08:00:00+08:00">12.21 08:00 北京时间</time></div><h3 id="event-4-title">OpenAI 发布 GPT-6.2 Cyber，扩大 Daybreak 访问</h3><div><p>OpenAI 发布 GPT-6.2 Cyber，并向 Daybreak 客户扩大网络安全模型访问。公司称该模型在 ExploitBench Plus 上任意代码执行比例为 82.7%。目前只给部分 Daybreak Red 客户。</p><p class="caveat">限定：82.7% 是 OpenAI 自己的评测。</p><div class="source"><a href="https://openai.com/index/introducing-gpt-6-2-cyber" target="_blank" rel="noopener noreferrer">原文 · OpenAI</a></div><details><summary>详细与核验</summary><p>OpenAI 页面可见日期是 December 21, 2026。页面 datetime 写成 2026-12-21T14:00:00.000Z。订阅源 pubDate 是 Mon, 21 Dec 2026 00:00:00 GMT。作者栏写成 OpenAI。入选依据是可见日期和订阅源时间，二者都在窗口内。</p><p>页面写今天发布 GPT-6.2 Cyber，用于找漏洞、修补相关缺陷，并检查补丁是否站得住。Daybreak Red 的部分客户可以用它，包括通过 Amazon Bedrock。全部 Daybreak Red 客户可使用拒绝更少的 GPT-6.3 Astra。</p><p>Daybreak Blue 方面，页面写邀请更多个人和公司测试拒绝更少的 GPT-6 Astra 和 GPT-6.1 Sol。明年计划向更多防御者扩大访问。</p><p>页面称在 ExploitBench Plus 上，GPT-6.2 Cyber 在 82.7% 的 cases 里做到任意代码执行，Gemini Titanium 是 63.5%，Mythos 5.2 是 36.5%。输出 token 比 Gemini 模型少五倍以上。这些是公司自己的评测。</p><div class="condition"><strong>适用范围：</strong><ul><li>82.7% 是 OpenAI 自己的评测，没有复测。</li><li>GPT-6.2 Cyber 只写给部分 Daybreak Red 客户。</li><li>订阅源时间是当天零点 GMT，页面钟点是 14:00 UTC。二者都在窗口内。</li></ul></div><details><summary>展开：背景与补充</summary><ul><li>12 月 2 日的正刊写过 GPT-6.2 Cyber 即将进入 Bedrock。这一条是模型发布和 Daybreak 扩围。</li></ul></details><div class="source"><a href="https://openai.com/index/introducing-gpt-6-2-cyber" target="_blank" rel="noopener noreferrer">OpenAI · 一手来源 · 已核对</a><a href="https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/" target="_blank" rel="noopener noreferrer">TechCrunch · 补充来源 · 已核对</a></div><p class="source-note">核验说明（OpenAI）：核验说明（OpenAI）：可见日期是 December 21, 2026。页面 datetime 是 2026-12-21T14:00:00.000Z。订阅源 pubDate 是 Mon, 21 Dec 2026 00:00:00 GMT。Daybreak Red 部分客户可用、Bedrock、ExploitBench Plus 82.7%，取自这篇。没有复测。published_at 取订阅源时间。</p><p class="source-note">核验说明（TechCrunch）：核验说明（TechCrunch）：datePublished 是 2026-12-21T21:35:40+00:00，dateModified 是 2026-12-21T23:24:06+00:00。文章写 OpenAI 向网络安全从业者放宽模型限制。开放范围以 OpenAI 页面为准。</p></details></div></article><article class="story" id="event-5" aria-labelledby="event-5-title"><div class="kicker"><span class="tag">政策 · Anthropic</span><time datetime="2026-12-21T08:00:00+08:00">12.21 08:00 北京时间</time></div><h3 id="event-5-title">Anthropic 公布首次 14 天自我改进限速试点结果</h3><div><p>Anthropic 公布首次 14 天自我改进限速试点。公司估计新模型算力中只有 0.3% 用于原计划暂停的能力研究，上一款前沿模型同期约为 12%。等待期内仍可用于安全工作。</p><p class="caveat">限定：0.3% 和 12% 是公司自己的估计。</p><div class="source"><a href="https://www.anthropic.com/news/piloting-a-speed-limit" target="_blank" rel="noopener noreferrer">原文 · Anthropic</a></div><details><summary>详细与核验</summary><p>Anthropic 页面可见日期是 Dec 21, 2026。datePublished 是 2026-12-21T00:00:00.000Z，dateModified 是 2026-12-22T00:51:34.562Z。修改时间落在本期窗口之后，入选依据是发布时间。页面只有日期，没有钟点。</p><p>页面写 11 月 30 日宣布试点：新前沿模型可用 14 天做安全工作，但不能做能力研究。12 月 3 日完成内部称为 Model 8 的模型训练，随后开始等待期。</p><p>页面估计，等待期内 Model 8 按算力计有 0.3% 直接用于原计划暂停的能力研究，95% 置信区间是 0.1% 到 1.1%。上一款前沿模型 Model 7 在投入使用的前 14 天约为 12%，区间是 11% 到 14%。公司写成大约减少 98%。</p><p>页面写这是公司自己设计和解释规则的第一次试点，覆盖一个模型、14 天。发现的违规一般较轻、并非故意。等待期结束后，相关限制已经解除。</p><div class="condition"><strong>适用范围：</strong><ul><li>0.3% 和 12% 是 Anthropic 自己的估计，没有复测。</li><li>这是内部自愿试点，不是法律要求。</li><li>dateModified 晚于本期截止时间，窗口依据是 datePublished。</li></ul></div><details><summary>展开：背景与补充</summary><ul><li>12 月 19 日的正刊写过 Anthropic 将限制公开模型协助预训练研究，并提到内部试用 14 天等待。这一条是第一次等待期的结果。</li></ul></details><div class="source"><a href="https://www.anthropic.com/news/piloting-a-speed-limit" target="_blank" rel="noopener noreferrer">Anthropic · 一手来源 · 已核对</a></div><p class="source-note">核验说明（Anthropic）：核验说明（Anthropic）：可见日期是 Dec 21, 2026。datePublished 是 2026-12-21T00:00:00.000Z，dateModified 是 2026-12-22T00:51:34.562Z。14 天等待期、Model 8、0.3% 对 12%、大约减少 98%，取自这篇。没有复测。页面只有日期。</p></details></div></article><article class="story" id="event-6" aria-labelledby="event-6-title"><div class="kicker"><span class="tag">政策 · Anthropic</span><time datetime="2026-12-21T08:00:00+08:00">12.21 08:00 北京时间</time></div><h3 id="event-6-title">Anthropic 发布 Claude 宪法第二版</h3><div><p>Anthropic 发布 Claude 宪法第二版，并以 CC0 许可公开。新版增加多智能体协作规范，公司称多数修改是澄清文本，日常行为不会因此大变。文本今天起可自由取用。</p><p class="caveat">限定：公司称日常行为不会因此大变。</p><div class="source"><a href="https://www.anthropic.com/news/updating-claudes-constitution" target="_blank" rel="noopener noreferrer">原文 · Anthropic</a></div><details><summary>详细与核验</summary><p>Anthropic 页面可见日期是 Dec 21, 2026。datePublished 是 2026-12-21T00:00:00.000Z，dateModified 是 2026-12-21T18:40:56.003Z。页面写今天发布更新后的 Claude 宪法。</p><p>页面称第二版与 2026 年 1 月的第一版在内容和路径上大体相近，这些更新并不意味着 Claude 的日常行为会有显著变化。多数修改是澄清文本。</p><p>页面写新版明显缩短，并新增一节，说明 Claude 如何与许多其他 AI 智能体协作，包括参与模型开发。宪法以 Creative Commons CC0 1.0 许可发布。</p><p>页面还写，超过 100 名 Anthropic 以外的人提供过反馈。第二版不再按安全、伦理、遵守公司准则、有用这四项排序，改为讨论 Claude 的角色与品格。</p><div class="condition"><strong>适用范围：</strong><ul><li>公司称日常行为不会因此大变。</li><li>页面只有日期。窗口依据是 datePublished。</li><li>宪法是训练目标说明，不是已经测完的行为报告。</li></ul></div><div class="source"><a href="https://www.anthropic.com/news/updating-claudes-constitution" target="_blank" rel="noopener noreferrer">Anthropic · 一手来源 · 已核对</a></div><p class="source-note">核验说明（Anthropic）：核验说明（Anthropic）：可见日期是 Dec 21, 2026。datePublished 是 2026-12-21T00:00:00.000Z，dateModified 是 2026-12-21T18:40:56.003Z。第二版、CC0、多智能体协作、日常行为不会显著变化、超过 100 名外部反馈者，取自这篇。</p></details></div></article><article class="story" id="event-7" aria-labelledby="event-7-title"><div class="kicker"><span class="tag">安全 · 开源工具</span><time datetime="2026-12-21T08:00:00+08:00">12.21 08:00 北京时间</time></div><h3 id="event-7-title">JFrog 披露 skills.sh 上超过 8000 个恶意技能</h3><div><p>JFrog 披露 skills.sh 上超过 8000 个恶意技能，用来投放 Windows 窃密程序。页面写活动把伪造技能推上 Hot 榜，安装计数看起来不真实。攻击在发稿时仍在继续。</p><p class="caveat">限定：安装计数和技能数量取自 JFrog 页面。</p><div class="source"><a href="https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/" target="_blank" rel="noopener noreferrer">原文 · JFrog</a></div><details><summary>详细与核验</summary><p>JFrog 页面作者是 Yair Benamou 和 David Cohen，可见日期是 21 Dec, 2026。datePublished 写成 2026-12-21，没有钟点。页面标题写超过 8000 个看起来评分很高的恶意技能，用来投放 Windows 信息窃取程序。</p><p>页面写合计大约 9100 个恶意技能：其中 3778 个来自 33 个免费 surge.sh 站点，5327 个来自 448 个 GitHub 的 -kit 仓库。Hot 榜顶部被这些技能占据，安装计数看起来不真实。</p><p>页面写每个技能都让代理在安装时运行脚本。脚本在 Windows 上下载并执行程序；在 macOS 和普通 Linux 上不做这些事。该程序会窃取浏览器密码和 cookie、钱包扩展数据，以及 Steam 和 Roblox 会话。</p><p>页面写发稿时攻击仍在继续，新一波来自新建的 GitHub 仓库。JFrog 称已向 skills.sh 和 surge.sh 报告。</p><div class="condition"><strong>适用范围：</strong><ul><li>技能数量和安装计数取自 JFrog 页面，没有独立复核。</li><li>页面只有日期。窗口依据是可见日期 21 Dec, 2026。</li><li>macOS 和普通 Linux 上，页面写脚本不会执行后续步骤。</li></ul></div><div class="source"><a href="https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/" target="_blank" rel="noopener noreferrer">JFrog · 一手来源 · 已核对</a></div><p class="source-note">核验说明（JFrog）：核验说明（JFrog）：可见日期是 21 Dec, 2026。datePublished 是 2026-12-21，没有钟点。超过 8000 个、合计约 9100 个、3778 与 5327 的拆分、Windows 窃密程序、攻击仍在继续，取自这篇。没有独立复核。页面只有日期，published_at 写成当天零点 UTC。</p></details></div></article></section></div></main>
+    <footer class="paper-footer">
+      <div class="footer-line"><a href="#top">回到报头 ↑</a></div>
+    </footer>
+  </div>
+</body>
+</html>

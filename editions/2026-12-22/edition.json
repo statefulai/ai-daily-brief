@@ -1,0 +1,424 @@
+{
+  "schema_version": "1",
+  "edition_id": "2026-12-22",
+  "timezone": "Asia/Shanghai",
+  "cutoff_at": "2026-12-22T08:00:00+08:00",
+  "generated_at": "2026-12-22T11:05:42+08:00",
+  "attempt": 1,
+  "status": "published_candidate",
+  "sources": [
+    {
+      "id": "hackernews",
+      "status": "success",
+      "item_count": 30,
+      "error": null
+    },
+    {
+      "id": "github_trending",
+      "status": "success",
+      "item_count": 4,
+      "error": null
+    },
+    {
+      "id": "huggingface",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "hf_papers",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "openai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "anthropic",
+      "status": "success",
+      "item_count": 24,
+      "error": null
+    },
+    {
+      "id": "anthropic_news",
+      "status": "success",
+      "item_count": 27,
+      "error": null
+    },
+    {
+      "id": "google_ai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "huggingface_blog",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "github",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "theverge",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "techcrunch",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "jiqizhixin",
+      "status": "skipped",
+      "item_count": 0,
+      "error": null
+    },
+    {
+      "id": "arxiv_ai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "mistral",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "xai",
+      "status": "success",
+      "item_count": 3,
+      "error": null
+    },
+    {
+      "id": "deepseek",
+      "status": "success",
+      "item_count": 3,
+      "error": null
+    },
+    {
+      "id": "ms_ai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "parliament",
+      "status": "skipped",
+      "item_count": 0,
+      "error": null
+    },
+    {
+      "id": "ruanyf_weekly",
+      "status": "success",
+      "item_count": 20,
+      "error": null
+    },
+    {
+      "id": "reddit",
+      "status": "success",
+      "item_count": 15,
+      "error": null
+    }
+  ],
+  "events": [
+    {
+      "id": "claude-opus-sonnet-5-6",
+      "placement": "lead",
+      "window": "in_window",
+      "title": "Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6",
+      "kicker": "模型 · Anthropic",
+      "facts": [
+        "Anthropic 页面可见日期是 Dec 21, 2026。页面 datetime 写成 2026-12-21，没有钟点。publishedOn 也是 2026-12-21。页面写今天发布 Opus 5.6 和 Sonnet 5.6，面向编程、分析和设计。",
+        "页面称 Opus 5.6 相对 Opus 5.5 有明显提升，价格不变。Sonnet 5.6 相对 Sonnet 5.5 也更强，每 token 价格同样不变，并成为 claude.ai 免费档的默认模型。两款都在 Claude Duet 里推出，并支持新的 3D Builds。",
+        "API 价格写成 Opus 5.6 每百万输入 token 4 美元、输出 20 美元；Sonnet 5.6 每百万输入 2 美元、输出 10 美元。模型 ID 是 claude-opus-5-6 和 claude-sonnet-5-6。页面写今天起在 AWS、Google Cloud 和 Microsoft Foundry 等平台可用。",
+        "页面表格把 Opus 5.6 的 Terminal-Bench 4.1 写成 73.0%，Sonnet 5.6 写成 67.9%。Artificial Analysis Intelligence Index v5.1 分别写成 65 和 59。这些是公司自己的评测，没有复测。",
+        "页面写两款模型都加了生物、网络安全和密码学相关限制；Opus 5.6 另拦截大模型预训练研究，多数情况会改派到更早的模型。公司称因此推迟了 Opus 5.6 的公开发布，以便加强防护。"
+      ],
+      "conditions": [
+        "基准分数是 Anthropic 自己的评测，没有复测。",
+        "页面只有日期。窗口依据是可见日期 Dec 21, 2026。",
+        "免费档默认模型只写了 Sonnet 5.6。Opus 5.6 写给付费计划。"
+      ],
+      "background": [
+        "12 月 19 日的正刊写过 Anthropic 将限制 Claude 协助大模型预训练研究。这一条是带着这些限制一起发布的 5.6 模型。"
+      ],
+      "sources": [
+        {
+          "label": "Anthropic",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "kind": "primary",
+          "published_at": "2026-12-21T00:00:00.000Z",
+          "verified": true,
+          "note": "核验说明（Anthropic）：可见日期是 Dec 21, 2026。页面 datetime 是 2026-12-21，没有钟点。publishedOn 是 2026-12-21。价格、免费档默认 Sonnet 5.6、模型 ID、Terminal-Bench 73.0% 与 67.9%、智能指数 65 与 59、防护范围，取自这篇。没有复测。页面只有日期，published_at 写成当天零点 UTC。"
+        },
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+          "kind": "secondary",
+          "published_at": "2026-12-21T19:30:00+00:00",
+          "verified": true,
+          "note": "核验说明（TechCrunch）：datePublished 是 2026-12-21T19:30:00+00:00，dateModified 是 2026-12-21T22:55:49+00:00。文章写 Anthropic 把 Sonnet 和 Opus 更新到 5.6，价格不变，并加入 3D Builds。细节以 Anthropic 页面为准。"
+        },
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+          "kind": "secondary",
+          "published_at": "2026-12-21T19:00:00+00:00",
+          "verified": true,
+          "note": "核验说明（The Verge）：datePublished 和 dateModified 都是 2026-12-21T19:00:00+00:00，作者是 Hayden Field。文章写 Anthropic 发布 Opus 5.6 和 Sonnet 5.6，并讨论研究限制。模型能力和价格以 Anthropic 页面为准。"
+        }
+      ],
+      "lede": "Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，价格与上一代相同。Opus 每百万输入 token 4 美元，Sonnet 2 美元。Sonnet 5.6 成为免费档默认模型，两款今天可在 Claude 应用和 API 使用。",
+      "caveat": "分数是 Anthropic 自己的评测，没有复测。"
+    },
+    {
+      "id": "openai-voyager-gpt-ada",
+      "placement": "story",
+      "window": "in_window",
+      "title": "OpenAI 推出 Voyager，首发模型是 GPT-Ada",
+      "kicker": "模型 · OpenAI",
+      "facts": [
+        "OpenAI 新闻订阅源里，Introducing OpenAI Voyager 的 pubDate 是 Mon, 21 Dec 2026 14:00:00 GMT。页面标题是 Introducing OpenAI Voyager。页面写这是给公司和科研机构提前接触下一代能力的计划。",
+        "页面写 Voyager 首发模型是 GPT-Ada。伙伴可在 Codex、OpenAI API 和合作平台使用。目前从一小群公司和科研机构开始，不是面向所有人开放。",
+        "页面称，在固定芯片面积限制下，GPT-Ada 从零设计 64 位 RISC-V 核。最大推理强度下，90% 的设计满足全部三项标准，并通过设计的平均估计吞吐是对照核的 5.0 倍。GPT-6.3 Astra 是 2.1 倍，GPT-6.2 Astra 是 1.6 倍。这些是公司自己的评测。",
+        "页面还写 GPT-Ada 在 Preparedness Framework 下，网络安全达到 Critical，生物、化学和 AI 自我改进都是 High。访问按具体用途授予伙伴。"
+      ],
+      "conditions": [
+        "5.0 倍和 90% 是 OpenAI 自己的评测，没有复测。",
+        "GPT-Ada 目前只给 Voyager 伙伴。",
+        "页面正文没有单独写出可见日期。窗口依据是订阅源时间。"
+      ],
+      "background": [],
+      "sources": [
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com/index/voyager/",
+          "kind": "primary",
+          "published_at": "2026-12-21T14:00:00+00:00",
+          "verified": true,
+          "note": "核验说明（OpenAI）：订阅源 pubDate 是 Mon, 21 Dec 2026 14:00:00 GMT。页面写 Voyager 首发 GPT-Ada，伙伴可在 Codex 和 API 使用。RISC-V 核 90% 达标、平均吞吐 5.0 倍、Preparedness 分级，取自这篇。没有复测。页面本身没有单独的 datePublished。"
+        },
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+          "kind": "secondary",
+          "published_at": "2026-12-21T18:05:35+00:00",
+          "verified": true,
+          "note": "核验说明（TechCrunch）：datePublished 是 2026-12-21T18:05:35+00:00，dateModified 是 2026-12-21T20:54:25+00:00。文章写 OpenAI 推出 Voyager，让客户接触未全面发布的 GPT-Ada。开放范围和评测数字以 OpenAI 页面为准。"
+        }
+      ],
+      "lede": "OpenAI 推出 Voyager 计划，首发模型是 GPT-Ada。页面称其设计的 RISC-V 核平均吞吐是对照核的 5.0 倍。目前只向入选公司和科研机构开放，可在 Codex 和 API 使用。",
+      "caveat": "GPT-Ada 目前只给 Voyager 伙伴，不是全面开放。"
+    },
+    {
+      "id": "house-export-controls-s6088",
+      "placement": "story",
+      "window": "in_window",
+      "title": "众议院 331 票对 0 票通过芯片出口管制法案",
+      "kicker": "政策 · 美国",
+      "facts": [
+        "众议院书记官页面写 Roll Call 382，法案编号 S. 6088，时间是 Dec 21, 2026, 04:33 PM。表决问题是暂停规则并通过 Export Controls Modernization Act。结果是 Passed。赞成 331，反对 0，出席 0，未投票 101。",
+        "同日议场记录写，16:34:23 对 S. 6088 的暂停规则并通过动议以 331 对 0 通过，需要三分之二多数。页面钟点按国会所在地东部时间理解。",
+        "法案全称仍是 Export Controls Modernization Act of 2026。上一期写过参议院在 12 月 20 日以一致同意通过。众议院通过后，法案送到总统，还没有成为法律。",
+        "Congress.gov 在核验时仍把最新动作写成 12/20/2026 参议院通过，状态写成 Passed Senate。众议院表决以书记官记录为准。"
+      ],
+      "conditions": [
+        "法案已过国会两院，还没有成为法律。",
+        "书记官页面只有钟点，没有写出时区。按东部时间理解。",
+        "Congress.gov 尚未改写众议院动作。"
+      ],
+      "background": [
+        "12 月 21 日的正刊写过参议院一致同意通过 S.6088，并写众议院尚未表决。这一条是众议院通过。"
+      ],
+      "sources": [
+        {
+          "label": "House Clerk",
+          "url": "https://clerk.house.gov/Votes/2026382",
+          "kind": "primary",
+          "published_at": "2026-12-21T16:33:00-05:00",
+          "verified": true,
+          "note": "核验说明（众议院书记官）：Roll Call 382，法案 S. 6088，时间是 Dec 21, 2026, 04:33 PM。表决结果是 Passed，赞成 331，反对 0，未投票 101。页面没有写出时区。钟点按国会所在地东部时间理解。"
+        },
+        {
+          "label": "House Clerk Floor Summary",
+          "url": "https://clerk.house.gov/Home/ViewFloorActions?date=12%2F21%2F2026",
+          "kind": "secondary",
+          "published_at": "2026-12-21T16:34:23-05:00",
+          "verified": true,
+          "note": "核验说明（众议院书记官议场记录）：12 月 21 日记录写 04:34:23 PM，S. 6088 以 331 对 0 通过，Roll no. 382。钟点按东部时间理解。"
+        },
+        {
+          "label": "Congress.gov",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088",
+          "kind": "secondary",
+          "published_at": null,
+          "verified": true,
+          "note": "核验说明（Congress.gov）：S.6088 简称 Export Controls Modernization Act of 2026。核验时最新动作仍写成 12/20/2026 参议院通过，状态写成 Passed Senate。众议院表决以书记官记录为准。"
+        },
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+          "kind": "secondary",
+          "published_at": "2026-12-21T23:05:26+00:00",
+          "verified": true,
+          "note": "核验说明（The Verge）：datePublished 和 dateModified 都是 2026-12-21T23:05:26+00:00，作者是 Lauren Feiner。文章写众议院 331 对 0 通过芯片出口管制法案，下一步到总统。票数以书记官记录为准。"
+        }
+      ],
+      "lede": "美国众议院以 331 票对 0 票通过出口管制现代化法案 S.6088，另有 101 人未投票。法案此前已获参议院通过，现待总统签署。条款包括芯片出口许可、盟友设备管制和位置核验。",
+      "caveat": "众议院已通过，总统尚未签署。"
+    },
+    {
+      "id": "gpt-6-2-cyber-daybreak",
+      "placement": "story",
+      "window": "in_window",
+      "title": "OpenAI 发布 GPT-6.2 Cyber，扩大 Daybreak 访问",
+      "kicker": "产品 · OpenAI",
+      "facts": [
+        "OpenAI 页面可见日期是 December 21, 2026。页面 datetime 写成 2026-12-21T14:00:00.000Z。订阅源 pubDate 是 Mon, 21 Dec 2026 00:00:00 GMT。作者栏写成 OpenAI。入选依据是可见日期和订阅源时间，二者都在窗口内。",
+        "页面写今天发布 GPT-6.2 Cyber，用于找漏洞、修补相关缺陷，并检查补丁是否站得住。Daybreak Red 的部分客户可以用它，包括通过 Amazon Bedrock。全部 Daybreak Red 客户可使用拒绝更少的 GPT-6.3 Astra。",
+        "Daybreak Blue 方面，页面写邀请更多个人和公司测试拒绝更少的 GPT-6 Astra 和 GPT-6.1 Sol。明年计划向更多防御者扩大访问。",
+        "页面称在 ExploitBench Plus 上，GPT-6.2 Cyber 在 82.7% 的 cases 里做到任意代码执行，Gemini Titanium 是 63.5%，Mythos 5.2 是 36.5%。输出 token 比 Gemini 模型少五倍以上。这些是公司自己的评测。"
+      ],
+      "conditions": [
+        "82.7% 是 OpenAI 自己的评测，没有复测。",
+        "GPT-6.2 Cyber 只写给部分 Daybreak Red 客户。",
+        "订阅源时间是当天零点 GMT，页面钟点是 14:00 UTC。二者都在窗口内。"
+      ],
+      "background": [
+        "12 月 2 日的正刊写过 GPT-6.2 Cyber 即将进入 Bedrock。这一条是模型发布和 Daybreak 扩围。"
+      ],
+      "sources": [
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+          "kind": "primary",
+          "published_at": "2026-12-21T00:00:00+00:00",
+          "verified": true,
+          "note": "核验说明（OpenAI）：可见日期是 December 21, 2026。页面 datetime 是 2026-12-21T14:00:00.000Z。订阅源 pubDate 是 Mon, 21 Dec 2026 00:00:00 GMT。Daybreak Red 部分客户可用、Bedrock、ExploitBench Plus 82.7%，取自这篇。没有复测。published_at 取订阅源时间。"
+        },
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+          "kind": "secondary",
+          "published_at": "2026-12-21T21:35:40+00:00",
+          "verified": true,
+          "note": "核验说明（TechCrunch）：datePublished 是 2026-12-21T21:35:40+00:00，dateModified 是 2026-12-21T23:24:06+00:00。文章写 OpenAI 向网络安全从业者放宽模型限制。开放范围以 OpenAI 页面为准。"
+        }
+      ],
+      "lede": "OpenAI 发布 GPT-6.2 Cyber，并向 Daybreak 客户扩大网络安全模型访问。公司称该模型在 ExploitBench Plus 上任意代码执行比例为 82.7%。目前只给部分 Daybreak Red 客户。",
+      "caveat": "82.7% 是 OpenAI 自己的评测。"
+    },
+    {
+      "id": "anthropic-speed-limit-pilot",
+      "placement": "story",
+      "window": "in_window",
+      "title": "Anthropic 公布首次 14 天自我改进限速试点结果",
+      "kicker": "政策 · Anthropic",
+      "facts": [
+        "Anthropic 页面可见日期是 Dec 21, 2026。datePublished 是 2026-12-21T00:00:00.000Z，dateModified 是 2026-12-22T00:51:34.562Z。修改时间落在本期窗口之后，入选依据是发布时间。页面只有日期，没有钟点。",
+        "页面写 11 月 30 日宣布试点：新前沿模型可用 14 天做安全工作，但不能做能力研究。12 月 3 日完成内部称为 Model 8 的模型训练，随后开始等待期。",
+        "页面估计，等待期内 Model 8 按算力计有 0.3% 直接用于原计划暂停的能力研究，95% 置信区间是 0.1% 到 1.1%。上一款前沿模型 Model 7 在投入使用的前 14 天约为 12%，区间是 11% 到 14%。公司写成大约减少 98%。",
+        "页面写这是公司自己设计和解释规则的第一次试点，覆盖一个模型、14 天。发现的违规一般较轻、并非故意。等待期结束后，相关限制已经解除。"
+      ],
+      "conditions": [
+        "0.3% 和 12% 是 Anthropic 自己的估计，没有复测。",
+        "这是内部自愿试点，不是法律要求。",
+        "dateModified 晚于本期截止时间，窗口依据是 datePublished。"
+      ],
+      "background": [
+        "12 月 19 日的正刊写过 Anthropic 将限制公开模型协助预训练研究，并提到内部试用 14 天等待。这一条是第一次等待期的结果。"
+      ],
+      "sources": [
+        {
+          "label": "Anthropic",
+          "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+          "kind": "primary",
+          "published_at": "2026-12-21T00:00:00.000Z",
+          "verified": true,
+          "note": "核验说明（Anthropic）：可见日期是 Dec 21, 2026。datePublished 是 2026-12-21T00:00:00.000Z，dateModified 是 2026-12-22T00:51:34.562Z。14 天等待期、Model 8、0.3% 对 12%、大约减少 98%，取自这篇。没有复测。页面只有日期。"
+        }
+      ],
+      "lede": "Anthropic 公布首次 14 天自我改进限速试点。公司估计新模型算力中只有 0.3% 用于原计划暂停的能力研究，上一款前沿模型同期约为 12%。等待期内仍可用于安全工作。",
+      "caveat": "0.3% 和 12% 是公司自己的估计。"
+    },
+    {
+      "id": "claude-constitution-v2",
+      "placement": "story",
+      "window": "in_window",
+      "title": "Anthropic 发布 Claude 宪法第二版",
+      "kicker": "政策 · Anthropic",
+      "facts": [
+        "Anthropic 页面可见日期是 Dec 21, 2026。datePublished 是 2026-12-21T00:00:00.000Z，dateModified 是 2026-12-21T18:40:56.003Z。页面写今天发布更新后的 Claude 宪法。",
+        "页面称第二版与 2026 年 1 月的第一版在内容和路径上大体相近，这些更新并不意味着 Claude 的日常行为会有显著变化。多数修改是澄清文本。",
+        "页面写新版明显缩短，并新增一节，说明 Claude 如何与许多其他 AI 智能体协作，包括参与模型开发。宪法以 Creative Commons CC0 1.0 许可发布。",
+        "页面还写，超过 100 名 Anthropic 以外的人提供过反馈。第二版不再按安全、伦理、遵守公司准则、有用这四项排序，改为讨论 Claude 的角色与品格。"
+      ],
+      "conditions": [
+        "公司称日常行为不会因此大变。",
+        "页面只有日期。窗口依据是 datePublished。",
+        "宪法是训练目标说明，不是已经测完的行为报告。"
+      ],
+      "background": [],
+      "sources": [
+        {
+          "label": "Anthropic",
+          "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+          "kind": "primary",
+          "published_at": "2026-12-21T00:00:00.000Z",
+          "verified": true,
+          "note": "核验说明（Anthropic）：可见日期是 Dec 21, 2026。datePublished 是 2026-12-21T00:00:00.000Z，dateModified 是 2026-12-21T18:40:56.003Z。第二版、CC0、多智能体协作、日常行为不会显著变化、超过 100 名外部反馈者，取自这篇。"
+        }
+      ],
+      "lede": "Anthropic 发布 Claude 宪法第二版，并以 CC0 许可公开。新版增加多智能体协作规范，公司称多数修改是澄清文本，日常行为不会因此大变。文本今天起可自由取用。",
+      "caveat": "公司称日常行为不会因此大变。"
+    },
+    {
+      "id": "jfrog-skills-sh-infostealer",
+      "placement": "story",
+      "window": "in_window",
+      "title": "JFrog 披露 skills.sh 上超过 8000 个恶意技能",
+      "kicker": "安全 · 开源工具",
+      "facts": [
+        "JFrog 页面作者是 Yair Benamou 和 David Cohen，可见日期是 21 Dec, 2026。datePublished 写成 2026-12-21，没有钟点。页面标题写超过 8000 个看起来评分很高的恶意技能，用来投放 Windows 信息窃取程序。",
+        "页面写合计大约 9100 个恶意技能：其中 3778 个来自 33 个免费 surge.sh 站点，5327 个来自 448 个 GitHub 的 -kit 仓库。Hot 榜顶部被这些技能占据，安装计数看起来不真实。",
+        "页面写每个技能都让代理在安装时运行脚本。脚本在 Windows 上下载并执行程序；在 macOS 和普通 Linux 上不做这些事。该程序会窃取浏览器密码和 cookie、钱包扩展数据，以及 Steam 和 Roblox 会话。",
+        "页面写发稿时攻击仍在继续，新一波来自新建的 GitHub 仓库。JFrog 称已向 skills.sh 和 surge.sh 报告。"
+      ],
+      "conditions": [
+        "技能数量和安装计数取自 JFrog 页面，没有独立复核。",
+        "页面只有日期。窗口依据是可见日期 21 Dec, 2026。",
+        "macOS 和普通 Linux 上，页面写脚本不会执行后续步骤。"
+      ],
+      "background": [],
+      "sources": [
+        {
+          "label": "JFrog",
+          "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+          "kind": "primary",
+          "published_at": "2026-12-21T00:00:00.000Z",
+          "verified": true,
+          "note": "核验说明（JFrog）：可见日期是 21 Dec, 2026。datePublished 是 2026-12-21，没有钟点。超过 8000 个、合计约 9100 个、3778 与 5327 的拆分、Windows 窃密程序、攻击仍在继续，取自这篇。没有独立复核。页面只有日期，published_at 写成当天零点 UTC。"
+        }
+      ],
+      "lede": "JFrog 披露 skills.sh 上超过 8000 个恶意技能，用来投放 Windows 窃密程序。页面写活动把伪造技能推上 Hot 榜，安装计数看起来不真实。攻击在发稿时仍在继续。",
+      "caveat": "安装计数和技能数量取自 JFrog 页面。"
+    }
+  ],
+  "contribution_count": 0,
+  "failure": null,
+  "content_hash": "sha256:137da6d4a157df84030772ebefda3f672534980e543664ff6a6fa7c8bd579a86"
+}
