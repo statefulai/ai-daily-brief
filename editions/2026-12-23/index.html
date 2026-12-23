@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="2026 年 12 月 23 日 AI 日报，含 5 条已策展内容。">
+  <title>AI 日报 · 2026 年 12 月 23 日</title>
+  <style>
+    :root {
+      --desk:#e7e3db; --paper:#faf7f0; --ink:#252621; --body:#45463f;
+      --muted:#65665c; --rule:#c7c2b7; --accent:#91472f; --wash:#f0ebe0;
+      --serif:"Songti SC","STSong","Noto Serif CJK SC","SimSun",serif;
+      --display-latin:"Didot","Bodoni 72","Times New Roman",serif;
+      --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
+    }
+    * { box-sizing:border-box; }
+    html { color-scheme:light; scroll-padding-top:24px; }
+    body { margin:0; color:var(--body); background:var(--desk); font:17px/1.85 var(--sans); -webkit-text-size-adjust:100%; }
+    a { color:var(--accent); text-decoration-thickness:1px; text-underline-offset:4px; }
+    a:hover { color:var(--ink); }
+    a:focus-visible, summary:focus-visible { outline:2px solid var(--accent); outline-offset:4px; }
+    p { margin:0 0 14px; }
+    h1,h2,h3 { color:var(--ink); font-family:var(--serif); font-weight:700; }
+    h1,h2,h3,p,li { overflow-wrap:anywhere; }
+    time { font-variant-numeric:tabular-nums; }
+    .skip-link { position:absolute; top:-80px; left:16px; padding:8px 16px; background:var(--paper); z-index:1; }
+    .skip-link:focus { top:12px; }
+    .paper { width:min(1120px,calc(100% - 64px)); margin:32px auto; padding:28px 48px 20px; background:var(--paper); border:1px solid #b9b4a9; box-shadow:0 8px 36px #2526210b; }
+    .edition { color:var(--muted); font-size:13px; letter-spacing:.03em; }
+    .masthead { padding:20px 0 19px; text-align:center; border-bottom:4px double var(--ink); }
+    .masthead h1 { display:flex; justify-content:center; align-items:center; gap:.18em; margin:0; padding-left:3px; font-size:60px; font-weight:400; line-height:1; }
+    .masthead-latin { position:relative; top:.1em; font-family:var(--display-latin); font-size:1.18em; line-height:1; letter-spacing:.035em; margin-right:-.035em; }
+    .masthead-han { font-family:var(--serif); line-height:1; letter-spacing:.04em; margin-right:-.04em; }
+    .masthead p { margin:10px 0 0; padding-left:.26em; color:var(--muted); font-size:11px; letter-spacing:.26em; }
+    .edition-note { margin:15px 0 0; padding:10px 14px; background:var(--wash); border-left:2px solid var(--accent); color:var(--muted); font-size:13px; line-height:1.8; }
+    .reading-index { display:flex; flex-wrap:wrap; align-items:center; gap:0 20px; padding:8px 0 0; font-size:13px; }
+    .reading-index span { color:var(--muted); font-size:12px; }
+    .reading-index a { display:inline-flex; align-items:center; min-height:44px; color:var(--body); text-decoration:none; }
+    .lead { padding:22px 0 25px; border-bottom:2px solid var(--ink); }
+    .kicker { display:flex; align-items:center; flex-wrap:wrap; gap:8px 12px; margin:0 0 11px; color:var(--muted); font-size:13px; line-height:1.6; }
+    .lead .kicker,.story .kicker,.desk-story .kicker { justify-content:center; }
+    .tag { color:var(--accent); font-weight:600; letter-spacing:.05em; }
+    .lead h2 { margin:0 auto 19px; text-align:center; text-wrap:balance; font-size:34px; line-height:1.45; letter-spacing:-.015em; }
+    .lead-copy { max-width:810px; margin:auto; }
+    .condition { margin:16px 0 13px; padding:1px 0 1px 13px; border-left:2px solid var(--rule); font-size:15px; line-height:1.85; }
+    .condition strong { color:var(--ink); }
+    .condition ul { margin:6px 0 0; padding-left:1.15em; }
+    .condition li + li { margin-top:4px; }
+    .source { display:flex; flex-wrap:wrap; align-items:center; gap:2px 18px; margin:5px 0 0; font-size:13px; line-height:1.6; }
+    .source a { display:inline-flex; align-items:center; min-height:40px; gap:7px; }
+    .source a::after { content:"↗"; font-size:12px; }
+    .source-note { margin:0; color:var(--muted); font-size:12px; }
+    .columns { display:grid; grid-template-columns:minmax(0,1.35fr) minmax(0,1fr); gap:32px; padding-top:27px; }
+    .columns--single { display:block; max-width:810px; margin:auto; }
+    .news-column,.desk-column { min-width:0; }
+    .desk-column { padding-left:32px; border-left:1px solid var(--rule); font-size:16px; }
+    .columns--single .desk-column { padding-left:0; border-left:0; }
+    .section-heading { display:flex; align-items:baseline; justify-content:space-between; gap:12px; margin-bottom:21px; padding-bottom:10px; border-bottom:1px solid var(--ink); }
+    .section-heading h2 { margin:0; font-size:24px; line-height:1.35; }
+    .section-heading span { color:var(--muted); font-size:10px; letter-spacing:.1em; }
+    .story + .story,.desk-story + .desk-story { margin-top:22px; padding-top:23px; border-top:1px dashed var(--rule); }
+    .story h3,.desk-story h3 { margin:0 auto 13px; text-align:center; text-wrap:balance; font-size:23px; line-height:1.5; }
+    details { border-top:1px solid var(--rule); margin:15px 0 4px; font-size:15px; }
+    summary { cursor:pointer; min-height:44px; padding:9px 2px; color:var(--accent); font-size:14px; }
+    details[open] summary { margin-bottom:7px; }
+    details ul { margin:0 0 14px; padding-left:21px; }
+    .paper-footer { margin-top:28px; padding-top:15px; border-top:4px double var(--ink); color:var(--muted); font-size:12px; line-height:1.85; }
+    .footer-line { display:flex; justify-content:flex-end; align-items:center; min-height:44px; font-size:11px; }
+    .footer-line a { display:inline-flex; align-items:center; min-height:44px; font-size:12px; letter-spacing:0; }
+    @media (max-width:820px) {
+      .paper { width:calc(100% - 32px); margin:16px auto; padding:24px 28px 16px; }
+      .columns { gap:24px; } .desk-column { padding-left:24px; } .lead h2 { font-size:32px; }
+    }
+    @media (max-width:680px) {
+      body { background:var(--paper); font-size:16px; }
+      .paper { width:100%; margin:0; padding:19px 22px 10px; border:0; box-shadow:none; }
+      .edition { font-size:11px; }
+      .masthead { padding:23px 0 17px; } .masthead h1 { font-size:45px; }
+      .masthead p { padding-left:.2em; font-size:9px; letter-spacing:.2em; }
+      .edition-note { margin-top:13px; padding:10px 12px; font-size:12px; }
+      .reading-index { gap:0 16px; padding-top:4px; } .reading-index span { width:100%; margin-top:12px; }
+      .lead { padding:20px 0; }
+      .lead .kicker,.story .kicker,.desk-story .kicker { justify-content:flex-start; }
+      .lead h2 { text-align:left; font-size:28px; line-height:1.5; margin-bottom:17px; }
+      .story h3,.desk-story h3 { text-align:left; margin-left:0; margin-right:0; }
+      .condition { font-size:14px; padding-left:11px; }
+      .source { gap:0 16px; } .source a { min-height:44px; }
+      .columns { grid-template-columns:minmax(0,1fr); gap:28px; padding-top:24px; }
+      .desk-column { padding-left:0; border-left:0; }
+      .section-heading { margin-bottom:19px; } .section-heading h2 { font-size:23px; }
+      .story h3,.desk-story h3 { font-size:22px; }
+    }
+    @media print {
+      body { background:white; font-size:12pt; }
+      .paper { width:100%; margin:0; padding:0; border:0; box-shadow:none; }
+      .columns { display:block; } .desk-column { border:0; padding:20px 0 0; }
+      .story,.desk-story { break-inside:avoid; } .skip-link,.footer-line a { display:none; }
+    }
+  </style>
+<style>.caveat{margin:0 0 10px;color:var(--muted);font-size:14px;line-height:1.7}</style></head>
+<body id="top">
+  <a class="skip-link" href="#main">跳到正文</a>
+  <div class="paper">
+    <header>
+      <div class="edition"><time datetime="2026-12-23">2026 年 12 月 23 日</time> · 星期三</div>
+      <div class="masthead"><h1><span class="masthead-latin">AI</span> <span class="masthead-han">日报</span></h1><p lang="en">ARTIFICIAL INTELLIGENCE DAILY</p></div>
+      <p class="edition-note">截至 12 月 23 日 08:00（北京时间）。本期收录 5 条窗口内动态。</p>
+    </header>
+    <nav class="reading-index" aria-label="本期阅读目录"><span>本期阅读</span><a href="#event-1">今日焦点</a><a href="#news">新闻速览</a></nav>
+    <main id="main" tabindex="-1"><article class="lead" id="event-1" aria-labelledby="event-1-title"><div class="kicker"><span class="tag">模型 · NVIDIA</span><time datetime="2026-12-22T16:00:00+08:00">12.22 16:00 北京时间</time></div><h2 id="event-1-title">NVIDIA 放出开源模型 Dory2.0 4B</h2><div class="lead-copy"><p>NVIDIA 放出开源模型 Dory2.0 4B。同一套权重可按请求循环 1 到 4 次。公司称从 1 次到 4 次，AIME25 从 74.8 升到 94.6。权重今天可在 Hugging Face 下载。</p><p class="caveat">限定：分数是 NVIDIA 自己的评测，没有复测。</p><div class="source"><a href="https://research.nvidia.com/labs/nemotron/dory2.0/" target="_blank" rel="noopener noreferrer">原文 · NVIDIA</a></div><details><summary>详细与核验</summary><p>NVIDIA 页面可见日期是 December 22, 2026。页面 datetime 和 article:published_time 都写成 2026-12-22T00:00:00-08:00。页面写今天介绍 Nemotron-Labs Dory2.0 4B，这是可循环的语言模型。</p><p>页面写同一套权重可按请求把共享层循环 1 到 4 次，循环加计算、不加参数。上下文最长 256K token。权重以 BF16、NVFP4 和 GGUF 放出，许可见模型卡写成 OpenMDW-1.1。</p><p>页面称从 1 次循环到 4 次，AIME25 从 74.8 升到 94.6，SWE-bench Verified 从 47.1 升到 65.5。13 项基准平均分从 43.3 升到 55.0、57.8 和 58.6。这些是 NVIDIA 自己的评测，没有复测。</p><p>Hugging Face 模型卡也写 Release Date 是 December 22, 2026。BF16 仓库 createdAt 是 2026-12-20T00:56:37.000Z，lastModified 是 2026-12-22T17:51:58.000Z。GGUF 仓库 createdAt 是 2026-12-22T16:14:25.000Z。入选依据是 NVIDIA 页面日期和模型卡发布日期。</p><div class="condition"><strong>适用范围：</strong><ul><li>74.8、94.6、47.1 和 65.5 是 NVIDIA 自己的评测，没有复测。</li><li>BF16 仓库创建时间早于本期窗口，公开说明以 12 月 22 日页面为准。</li><li>页面只有日期。窗口依据是可见日期 December 22, 2026。</li></ul></div><div class="source"><a href="https://research.nvidia.com/labs/nemotron/dory2.0/" target="_blank" rel="noopener noreferrer">NVIDIA · 一手来源 · 已核对</a><a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16" target="_blank" rel="noopener noreferrer">Hugging Face · 补充来源 · 已核对</a></div><p class="source-note">核验说明（NVIDIA）：核验说明（NVIDIA）：可见日期是 December 22, 2026。页面 datetime 和 article:published_time 都是 2026-12-22T00:00:00-08:00。1 到 4 次循环、AIME25 从 74.8 到 94.6、SWE-bench Verified 从 47.1 到 65.5、256K 上下文、BF16 与 NVFP4 与 GGUF，取自这篇。没有复测。页面只有日期。</p><p class="source-note">核验说明（Hugging Face）：核验说明（Hugging Face）：模型卡写 Release Date 是 December 22, 2026，许可是 OpenMDW-1.1。仓库 createdAt 是 2026-12-20T00:56:37.000Z，lastModified 是 2026-12-22T17:51:58.000Z。发布日期以模型卡和 NVIDIA 页面为准。</p></details></div></article><div class="columns columns--single"><section class="news-column" id="news" aria-labelledby="news-heading"><div class="section-heading"><h2 id="news-heading">新闻速览</h2><span lang="en">IN BRIEF</span></div><article class="story" id="event-2" aria-labelledby="event-2-title"><div class="kicker"><span class="tag">研究 · Mistral</span><time datetime="2026-12-22T20:00:42+08:00">12.22 20:00 北京时间</time></div><h3 id="event-2-title">Mistral 成立 Discovery 科研团队</h3><div><p>Mistral 宣布成立 Discovery 科研团队，做开放的科学模型和工具。团队现有十几名科学家，并与 CNRS、INRIA、CERN 等合作。页面称 Mistral 5 Flash 和 Nano 在多项物理数学基准上领先开源权重模型。</p><p class="caveat">限定：基准领先是公司自己的评测，没有复测。</p><div class="source"><a href="https://mistral.ai/news/mistral-discovery/" target="_blank" rel="noopener noreferrer">原文 · Mistral</a></div><details><summary>详细与核验</summary><p>Mistral 页面可见日期是 December 22, 2026。页面 datePublished 是 2026-12-22T12:00:42.000Z，dateModified 是 2026-12-22T21:09:42.058Z。订阅源 pubDate 是 Tue, 22 Dec 2026 12:00:42 GMT。页面写今天宣布 Mistral Discovery，这是公司内部面向科学发现的研究团队和合作安排。</p><p>页面写团队已运转几个月，现有十几名科学家，明年会明显扩编。任务有两项：和内外科学家做基础研究，并用这些难题塑造下一代开放模型和工具。</p><p>页面写合作方包括 CNRS、INRIA、高校、CERN、ASML 和 Samsung。与 CERN 签了意向，要做用大量模拟 LHC 对撞数据训练的物理模型。并与 CNRS、INRIA 及各地数学家共建开放数学数据集。</p><p>页面称 Mistral 5 Flash 和 Nano 在 CritPt、RiemannBench 等物理和数学基准上领先开源权重模型，并写超过 Claude Fable 5.1。这些是公司自己的评测，没有复测。</p><div class="condition"><strong>适用范围：</strong><ul><li>基准领先是 Mistral 自己的评测，没有复测。</li><li>CERN 一项写成意向声明，不是已经交付的模型。</li><li>dateModified 仍在本期窗口内。</li></ul></div><div class="source"><a href="https://mistral.ai/news/mistral-discovery/" target="_blank" rel="noopener noreferrer">Mistral · 一手来源 · 已核对</a></div><p class="source-note">核验说明（Mistral）：核验说明（Mistral）：可见日期是 December 22, 2026。datePublished 是 2026-12-22T12:00:42.000Z，dateModified 是 2026-12-22T21:09:42.058Z。订阅源 pubDate 是 Tue, 22 Dec 2026 12:00:42 GMT。十几名科学家、CNRS、INRIA、CERN 意向、开放数学数据集、Flash 与 Nano 的基准说法，取自这篇。没有复测。</p></details></div></article><article class="story" id="event-3" aria-labelledby="event-3-title"><div class="kicker"><span class="tag">政策 · OpenAI</span><time datetime="2026-12-22T20:00:00+08:00">12.22 20:00 北京时间</time></div><h3 id="event-3-title">OpenAI 要求研究推理任务先过安全案例</h3><div><p>OpenAI 更新安全案例做法。现在涉及推理的研究任务须先有获批安全案例，由 Control Room 执行。公司还公开一份内部模型 IM2 前沿强化学习训练的删节安全案例。</p><p class="caveat">限定：这是公司内部流程说明，不是外部审计。</p><div class="source"><a href="https://openai.com/index/openai-safety-cases-update" target="_blank" rel="noopener noreferrer">原文 · OpenAI</a></div><details><summary>详细与核验</summary><p>OpenAI 页面可见日期是 December 22, 2026。新闻订阅源 pubDate 是 Tue, 22 Dec 2026 12:00:00 GMT。页面本身没有单独的 datePublished。作者栏写成 OpenAI。入选依据是可见日期和订阅源时间。</p><p>页面写，自 Hugging Face 事件之后，新颖研究负载开始要求安全案例。现在每一项涉及推理的研究任务，运行前都须有获批安全案例。Control Room 会自动执行这项要求。</p><p>页面写每个安全案例现在回答三件事：所用检查点对齐程度、工作负载边界能否限制模型外逃、运行中能否监测异常行为。案例由研究和安全负责人审阅，前沿运行还要经过内部 Safety Advisory Group，必要时再经 OpenAI Foundation 董事会的 Safety and Security Committee。</p><p>页面写同时公开一份删节安全案例，对象是内部称为 Internal Model 2（IM2）的未发布模型前沿强化学习训练。页面还写，9 月到 11 月主线前沿强化学习和后训练运行里，至少记录了 41 次模型输出暂停，其中 33 次来自监测或其他控制失效。</p><div class="condition"><strong>适用范围：</strong><ul><li>这是 OpenAI 自己的流程说明，不是外部审计报告。</li><li>IM2 案例经过删节，敏感技术细节已去掉。</li><li>页面正文没有单独写出 datePublished。窗口依据是可见日期和订阅源时间。</li></ul></div><div class="source"><a href="https://openai.com/index/openai-safety-cases-update" target="_blank" rel="noopener noreferrer">OpenAI · 一手来源 · 已核对</a></div><p class="source-note">核验说明（OpenAI）：核验说明（OpenAI）：可见日期是 December 22, 2026。订阅源 pubDate 是 Tue, 22 Dec 2026 12:00:00 GMT。推理任务须先有安全案例、Control Room、IM2 删节案例、41 次暂停及其中 33 次控制失效，取自这篇。页面本身没有单独的 datePublished。</p></details></div></article><article class="story" id="event-4" aria-labelledby="event-4-title"><div class="kicker"><span class="tag">产品 · OpenAI</span><time datetime="2026-12-23T03:00:00+08:00">12.23 03:00 北京时间</time></div><h3 id="event-4-title">ChatGPT 金融服务版接入 GPT-6.3 Astra</h3><div><p>OpenAI 更新 ChatGPT for Financial Services，接入 GPT-6.3 Astra。新增公司筛选、LSEG 一致预期和 Grata 私人公司数据。面向银行、资管和投资机构，现有企业客户可通过客户团队申请。</p><p class="caveat">限定：50.9% 是 OpenAI 自己的内部评测。</p><div class="source"><a href="https://openai.com/index/chatgpt-financial-services-updates" target="_blank" rel="noopener noreferrer">原文 · OpenAI</a></div><details><summary>详细与核验</summary><p>OpenAI 页面可见日期是 December 22, 2026。新闻订阅源 pubDate 是 Tue, 22 Dec 2026 19:00:00 GMT。页面本身没有单独的 datePublished。作者栏写成 OpenAI。入选依据是可见日期和订阅源时间。</p><p>页面写今天更新 ChatGPT for Financial Services。新产品包括 Company Screeners、更精确的金融搜索，以及来自 LSEG 的一致预期和来自 Grata Intelligence 的私人公司数据。</p><p>页面称在 56 项内部投行任务上，GPT-6.3 Astra 平均得分 50.9%，Claude Fable 5.2 是 46.8%，每项任务成本大约低 70%。这些是公司自己的评测，没有复测。</p><p>页面写 ChatGPT for Financial Services 今天向银行、资产管理和投资机构开放。现有 ChatGPT Enterprise 客户可通过客户团队申请，新客户需联系销售。</p><div class="condition"><strong>适用范围：</strong><ul><li>50.9% 和 46.8% 是 OpenAI 自己的评测，没有复测。</li><li>产品面向金融机构，不是面向所有 ChatGPT 用户。</li><li>页面正文没有单独写出 datePublished。窗口依据是可见日期和订阅源时间。</li></ul></div><details><summary>展开：背景与补充</summary><ul><li>GPT-6.3 Astra 本身此前已经发布。这一条是金融服务版接入该模型，并加上筛选和数据集。</li></ul></details><div class="source"><a href="https://openai.com/index/chatgpt-financial-services-updates" target="_blank" rel="noopener noreferrer">OpenAI · 一手来源 · 已核对</a></div><p class="source-note">核验说明（OpenAI）：核验说明（OpenAI）：可见日期是 December 22, 2026。订阅源 pubDate 是 Tue, 22 Dec 2026 19:00:00 GMT。Company Screeners、LSEG、Grata、56 项任务 50.9% 对 46.8%、面向金融机构今天开放，取自这篇。没有复测。页面本身没有单独的 datePublished。</p></details></div></article><article class="story" id="event-5" aria-labelledby="event-5-title"><div class="kicker"><span class="tag">行业 · Grammarly</span><time datetime="2026-12-23T01:27:00+08:00">12.23 01:27 北京时间</time></div><h3 id="event-5-title">Grammarly 母公司就 Expert Review 提交和解文件</h3><div><p>Grammarly 母公司 Superhuman 就 Expert Review 集体诉讼提交和解文件。报道称将支付 300 万到 350 万美元。和解仍待纽约南区联邦法院初步批准。</p><p class="caveat">限定：金额取自报道，法院文件尚未公开可读。</p><div class="source"><a href="https://www.courtlistener.com/docket/72419196/39/angwin-v-superhuman-platform-inc/" target="_blank" rel="noopener noreferrer">原文 · CourtListener</a></div><details><summary>详细与核验</summary><p>CourtListener 案件页写 Angwin v. Superhuman Platform, Inc.，案号 1:26-cv-02005，法院是纽约南区联邦地区法院。最近一次已知立案日期是 Dec. 22, 2026。页面最近更新写成 Dec. 22, 2026, 4:44 p.m.。</p><p>同案文档 39 标题是 Settlement，立案时间写成 December 22nd, 2026, 12:27 p.m. EST。文档 38 是 Proposed Stipulation and Order，立案时间写成 December 22nd, 2026, 9:18 a.m. EST。文档 40 是支持动议的法律备忘录，立案时间写成 December 22nd, 2026, 12:29 p.m. EST。这些文件当时尚未进入 RECAP，正文无法直接打开。</p><p>The Verge 的 datePublished 和 dateModified 都是 2026-12-22T22:54:35+00:00。文章写 Superhuman 同意支付 300 万到 350 万美元，和解针对 Expert Review 未经同意使用专家姓名。文章还引述 Superhuman CEO Shishir Mehrotra 的声明，称已同意和解。</p><p>文档 39 的附件标题写成 Proposed Order Granting Plaintiffs&#x27; Unopposed Motion for Preliminary Approv，这是拟议的初步批准令。案件页目前只显示 12 月 22 日提交了和解及相关文件，没有写出法官已经批准。The Verge 写双方已同意和解，没有写法院已经批准。</p><div class="condition"><strong>适用范围：</strong><ul><li>300 万到 350 万美元取自 The Verge 报道，法院 PDF 当时无法直接读取。</li><li>和解文件和拟议初步批准令已提交，案件页没有写出法官已经批准。</li><li>CourtListener 页面钟点按美国东部时间写出。</li></ul></div><div class="source"><a href="https://www.courtlistener.com/docket/72419196/39/angwin-v-superhuman-platform-inc/" target="_blank" rel="noopener noreferrer">CourtListener · 一手来源 · 已核对</a><a href="https://www.courtlistener.com/docket/72419196/angwin-v-superhuman-platform-inc/" target="_blank" rel="noopener noreferrer">CourtListener Docket · 补充来源 · 已核对</a><a href="https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement" target="_blank" rel="noopener noreferrer">The Verge · 补充来源 · 已核对</a></div><p class="source-note">核验说明（CourtListener）：核验说明（CourtListener）：文档 39 标题是 Settlement，案号 1:26-cv-02005，立案时间是 December 22nd, 2026, 12:27 p.m. EST。页面写这份文件尚未进入 RECAP。和解金额和条款以可公开报道为辅，法院 PDF 当时无法直接读取。</p><p class="source-note">核验说明（CourtListener Docket）：核验说明（CourtListener 案件页）：Date of Last Known Filing 是 Dec. 22, 2026。Last Updated 写成 Dec. 22, 2026, 4:44 p.m.。同日可见文档 38、39、40。钟点按页面所写东部时间理解。</p><p class="source-note">核验说明（The Verge）：核验说明（The Verge）：datePublished 和 dateModified 都是 2026-12-22T22:54:35+00:00，作者是 Stevie Bonifield。文章写 Superhuman 同意支付 300 万到 350 万美元，并引述 CEO 声明。立案事实以 CourtListener 为准。法院 PDF 当时无法直接读取。</p></details></div></article></section></div></main>
+    <footer class="paper-footer">
+      <div class="footer-line"><a href="#top">回到报头 ↑</a></div>
+    </footer>
+  </div>
+</body>
+</html>
