@@ -1,0 +1,256 @@
+{
+  "schema_version": "1",
+  "edition_id": "2026-12-24",
+  "timezone": "Asia/Shanghai",
+  "cutoff_at": "2026-12-24T08:00:00+08:00",
+  "generated_at": "2026-12-24T08:26:50+08:00",
+  "attempt": 1,
+  "status": "published_candidate",
+  "sources": [
+    {
+      "id": "hackernews",
+      "status": "success",
+      "item_count": 30,
+      "error": null
+    },
+    {
+      "id": "github_trending",
+      "status": "failed",
+      "item_count": 0,
+      "error": "GitHub Trending failed: python: HTTP 403; typescript: HTTP 403; rust: HTTP 403; go: HTTP 403"
+    },
+    {
+      "id": "huggingface",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "hf_papers",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "openai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "anthropic",
+      "status": "success",
+      "item_count": 24,
+      "error": null
+    },
+    {
+      "id": "anthropic_news",
+      "status": "success",
+      "item_count": 27,
+      "error": null
+    },
+    {
+      "id": "google_ai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "huggingface_blog",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "github",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "theverge",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "techcrunch",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "jiqizhixin",
+      "status": "skipped",
+      "item_count": 0,
+      "error": null
+    },
+    {
+      "id": "arxiv_ai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "mistral",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "xai",
+      "status": "success",
+      "item_count": 3,
+      "error": null
+    },
+    {
+      "id": "deepseek",
+      "status": "success",
+      "item_count": 3,
+      "error": null
+    },
+    {
+      "id": "ms_ai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "parliament",
+      "status": "skipped",
+      "item_count": 0,
+      "error": null
+    },
+    {
+      "id": "ruanyf_weekly",
+      "status": "success",
+      "item_count": 20,
+      "error": null
+    },
+    {
+      "id": "reddit",
+      "status": "success",
+      "item_count": 15,
+      "error": null
+    }
+  ],
+  "events": [
+    {
+      "id": "anthropic-golden-library",
+      "placement": "lead",
+      "window": "in_window",
+      "title": "Anthropic 公开量子拓扑 Lean 库和配套工具",
+      "kicker": "研究 · Anthropic",
+      "facts": [
+        "Anthropic 研究页可见日期是 Dec 23, 2026。datePublished 是 2026-12-23T00:00:00.000Z，dateModified 是 2026-12-23T20:39:44.224Z。publishedOn 是 2026-12-23。页面只有日期。入选依据是可见日期和发布时间。",
+        "客座作者是数学家 David Jordan。文章写目前库中有 421 个 pinnacles，其中 385 个是标志性定理，另有 36 个高知名度猜想的陈述。这些结果下面有 1819 条已证明的 supporting theorems。",
+        "文章写这些结果建立在 24957 个定义上，编码在 356248 个 Lean 文件里，大约 7700 万行 Lean。覆盖量子拓扑，包括配边假设和几何朗兰兹的证明。文章写这些内容此前几乎没有进入 Lean。",
+        "文章介绍 cataloger、author、referee 和 auditor 四件工具。文章写自家这次发布的审核里，确认的 critical 或 major 错误是零，并写这个数字要打折看，因为方法会迭代到可疑错误被消除为止。",
+        "GitHub 仓库 formal-math-library/quantum-topology 的 created_at 是 2026-12-23T18:33:44Z。README 写数学家审核了库的一部分，没有人审稿这些证明，多数审核由人工智能完成。代码许可是 Apache-2.0。"
+      ],
+      "conditions": [
+        "421、385、1819 和 24957 取自 Anthropic 文章，没有逐条复算。",
+        "README 对已证明条目和文件数的写法与文章不完全相同，正文以文章为准。",
+        "页面只有日期。窗口依据是可见日期 Dec 23, 2026。"
+      ],
+      "background": [],
+      "sources": [
+        {
+          "label": "Anthropic",
+          "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
+          "kind": "primary",
+          "published_at": "2026-12-23T00:00:00.000Z",
+          "verified": true,
+          "note": "核验说明（Anthropic）：可见日期是 Dec 23, 2026。datePublished 是 2026-12-23T00:00:00.000Z，dateModified 是 2026-12-23T20:39:44.224Z。421 个 pinnacles、385 个定理、36 个猜想、1819 条 supporting theorems、24957 个定义、356248 个文件、约 7700 万行、配边假设和几何朗兰兹、四件工具、自家审核零确认严重错误，取自这篇。页面只有日期。"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/formal-math-library/quantum-topology",
+          "kind": "secondary",
+          "published_at": "2026-12-23T18:33:44Z",
+          "verified": true,
+          "note": "核验说明（GitHub）：仓库 formal-math-library/quantum-topology 的 created_at 是 2026-12-23T18:33:44Z。README 写数学家审核了部分内容，证明尚未经数学家审稿，多数审核由人工智能完成。代码许可是 Apache-2.0。README 的条目计数与文章不完全相同。"
+        }
+      ],
+      "lede": "Anthropic 发布客座文章，介绍与数学家 David Jordan 合作建成的量子拓扑 Lean 库。文章写库中有 421 个标志性条目，含配边假设和几何朗兰兹的证明。仓库已经公开，多数审核由人工智能完成。",
+      "caveat": "多数审核由人工智能完成，证明尚未经数学家审稿。"
+    },
+    {
+      "id": "altman-federal-ai-agency",
+      "placement": "story",
+      "window": "in_window",
+      "title": "Altman 提议设立美国联邦人工智能监管机构",
+      "kicker": "政策 · OpenAI",
+      "facts": [
+        "Sam Altman 的 X 帖 created_at 是 Wed Dec 23 20:56:00 +0000 2026。帖文写 This is an urgent moment for AI，并写模型在一些重要方面已经比人更聪明。",
+        "帖文提议设立联邦机构，任务有两项：保护人们免受人工智能可能造成的严重伤害，并确保各地的人都能充分获得这项技术和它的好处。",
+        "帖文写该机构应只盯开发最先进人工智能系统的少数公司，并且只针对合理可能造成灾难性伤害的系统。",
+        "帖文写该机构应设定共同能力上限，超出上限前须提交安全案例，并应能检查受监管公司的开发过程。帖文还写，最终该机构将不得不限制人工智能相对人类能有多聪明。",
+        "帖文写全国统一框架优于各州分别立法，并写该机构最终应主导国际标准。帖文没有写出法案编号、预算或启动日期。"
+      ],
+      "conditions": [
+        "这是 Altman 的公开政策提议，不是已经成立的机构或已经通过的法案。",
+        "帖文没有写出覆盖哪些公司的名单。",
+        "一手来源是 Altman 本人的 X 帖。"
+      ],
+      "background": [],
+      "sources": [
+        {
+          "label": "Sam Altman",
+          "url": "https://x.com/sama/status/2135841878721589325",
+          "kind": "primary",
+          "published_at": "2026-12-23T20:56:00+00:00",
+          "verified": true,
+          "note": "核验说明（Sam Altman 的 X 帖）：created_at 是 Wed Dec 23 20:56:00 +0000 2026。联邦机构双重任务、只监管最先进公司和可能造成灾难性伤害的系统、共同能力上限、安全案例、检查开发、最终限制相对人类的智能、全国框架和国际标准，取自这篇。帖文没有写出法案编号、预算或启动日期。"
+        },
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+          "kind": "secondary",
+          "published_at": "2026-12-23T22:19:38+00:00",
+          "verified": true,
+          "note": "核验说明（TechCrunch）：datePublished 是 2026-12-23T22:19:38+00:00，dateModified 是 2026-12-23T22:19:44+00:00。文章转述 Altman 提议设立联邦机构。具体原则以 X 帖原文为准。"
+        }
+      ],
+      "lede": "OpenAI 首席执行官 Sam Altman 发帖提议设立美国联邦机构，监管最先进的人工智能系统。他写该机构应设定共同能力上限，超出前须提交安全案例。这是政策表态，国会尚未据此立法。",
+      "caveat": "这是个人政策提议，不是已经通过的法案。"
+    },
+    {
+      "id": "openai-animating-worlds",
+      "placement": "story",
+      "window": "in_window",
+      "title": "OpenAI 展示用 GPT-Ada 制作可编辑动画",
+      "kicker": "产品 · OpenAI",
+      "facts": [
+        "OpenAI 页面可见日期是 December 23, 2026。新闻订阅源 pubDate 是 Wed, 23 Dec 2026 00:00:00 GMT。页面本身没有单独的 datePublished。入选依据是可见日期和订阅源时间。",
+        "页面写这次给出更深入的预览，说明艺术家如何用公司最先进的模型协助创作可完整编辑的动画。",
+        "页面写 OpenAI Voyager 计划里的首批模型之一是 GPT-Ada。该模型能写代码，并使用专业三维工具，做出动画所需的角色、环境和镜头运动。",
+        "页面写目前通过 Voyager 向入选公司和科研机构提前开放。动画示例包括围巾受力模拟、在 900 万个网格单元上计算水下洋流，以及超过 1200 万条模拟光路。",
+        "12 月 22 日正刊已经写过 Voyager 计划和 GPT-Ada 发布。这一条是随后放出的动画预览，不是 Voyager 的首次公布。"
+      ],
+      "conditions": [
+        "900 万个网格单元和 1200 万条光路是 OpenAI 页面自己的说法，没有复测。",
+        "GPT-Ada 目前只给 Voyager 伙伴。",
+        "页面正文没有单独写出 datePublished。窗口依据是可见日期和订阅源时间。"
+      ],
+      "background": [
+        "Voyager 和 GPT-Ada 已在 2026-12-22 期报道。本期只写新的动画预览。"
+      ],
+      "sources": [
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com/index/animating-worlds",
+          "kind": "primary",
+          "published_at": "2026-12-23T00:00:00+00:00",
+          "verified": true,
+          "note": "核验说明（OpenAI）：可见日期是 December 23, 2026。订阅源 pubDate 是 Wed, 23 Dec 2026 00:00:00 GMT。可编辑动画、GPT-Ada、Voyager 提前开放、900 万个网格单元、超过 1200 万条模拟光路，取自这篇。页面本身没有单独的 datePublished。"
+        }
+      ],
+      "lede": "OpenAI 发布 Animating worlds，展示艺术家如何用 Voyager 计划里的 GPT-Ada 做可逐项修改的动画。页面写模型能用代码搭建角色、环境和镜头。目前仍只向入选公司和科研机构开放。",
+      "caveat": "GPT-Ada 仍只给 Voyager 伙伴，不是全面开放。"
+    }
+  ],
+  "contribution_count": 0,
+  "failure": null,
+  "content_hash": "sha256:1dcfeb611a9130a7f3b412cf39e9ec8ae4147cb08dc94ffed89ee920bfdba264"
+}
