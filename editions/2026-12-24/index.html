@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="2026 年 12 月 24 日 AI 日报，含 3 条已策展内容。">
+  <title>AI 日报 · 2026 年 12 月 24 日</title>
+  <style>
+    :root {
+      --desk:#e7e3db; --paper:#faf7f0; --ink:#252621; --body:#45463f;
+      --muted:#65665c; --rule:#c7c2b7; --accent:#91472f; --wash:#f0ebe0;
+      --serif:"Songti SC","STSong","Noto Serif CJK SC","SimSun",serif;
+      --display-latin:"Didot","Bodoni 72","Times New Roman",serif;
+      --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
+    }
+    * { box-sizing:border-box; }
+    html { color-scheme:light; scroll-padding-top:24px; }
+    body { margin:0; color:var(--body); background:var(--desk); font:17px/1.85 var(--sans); -webkit-text-size-adjust:100%; }
+    a { color:var(--accent); text-decoration-thickness:1px; text-underline-offset:4px; }
+    a:hover { color:var(--ink); }
+    a:focus-visible, summary:focus-visible { outline:2px solid var(--accent); outline-offset:4px; }
+    p { margin:0 0 14px; }
+    h1,h2,h3 { color:var(--ink); font-family:var(--serif); font-weight:700; }
+    h1,h2,h3,p,li { overflow-wrap:anywhere; }
+    time { font-variant-numeric:tabular-nums; }
+    .skip-link { position:absolute; top:-80px; left:16px; padding:8px 16px; background:var(--paper); z-index:1; }
+    .skip-link:focus { top:12px; }
+    .paper { width:min(1120px,calc(100% - 64px)); margin:32px auto; padding:28px 48px 20px; background:var(--paper); border:1px solid #b9b4a9; box-shadow:0 8px 36px #2526210b; }
+    .edition { color:var(--muted); font-size:13px; letter-spacing:.03em; }
+    .masthead { padding:20px 0 19px; text-align:center; border-bottom:4px double var(--ink); }
+    .masthead h1 { display:flex; justify-content:center; align-items:center; gap:.18em; margin:0; padding-left:3px; font-size:60px; font-weight:400; line-height:1; }
+    .masthead-latin { position:relative; top:.1em; font-family:var(--display-latin); font-size:1.18em; line-height:1; letter-spacing:.035em; margin-right:-.035em; }
+    .masthead-han { font-family:var(--serif); line-height:1; letter-spacing:.04em; margin-right:-.04em; }
+    .masthead p { margin:10px 0 0; padding-left:.26em; color:var(--muted); font-size:11px; letter-spacing:.26em; }
+    .edition-note { margin:15px 0 0; padding:10px 14px; background:var(--wash); border-left:2px solid var(--accent); color:var(--muted); font-size:13px; line-height:1.8; }
+    .reading-index { display:flex; flex-wrap:wrap; align-items:center; gap:0 20px; padding:8px 0 0; font-size:13px; }
+    .reading-index span { color:var(--muted); font-size:12px; }
+    .reading-index a { display:inline-flex; align-items:center; min-height:44px; color:var(--body); text-decoration:none; }
+    .lead { padding:22px 0 25px; border-bottom:2px solid var(--ink); }
+    .kicker { display:flex; align-items:center; flex-wrap:wrap; gap:8px 12px; margin:0 0 11px; color:var(--muted); font-size:13px; line-height:1.6; }
+    .lead .kicker,.story .kicker,.desk-story .kicker { justify-content:center; }
+    .tag { color:var(--accent); font-weight:600; letter-spacing:.05em; }
+    .lead h2 { margin:0 auto 19px; text-align:center; text-wrap:balance; font-size:34px; line-height:1.45; letter-spacing:-.015em; }
+    .lead-copy { max-width:810px; margin:auto; }
+    .condition { margin:16px 0 13px; padding:1px 0 1px 13px; border-left:2px solid var(--rule); font-size:15px; line-height:1.85; }
+    .condition strong { color:var(--ink); }
+    .condition ul { margin:6px 0 0; padding-left:1.15em; }
+    .condition li + li { margin-top:4px; }
+    .source { display:flex; flex-wrap:wrap; align-items:center; gap:2px 18px; margin:5px 0 0; font-size:13px; line-height:1.6; }
+    .source a { display:inline-flex; align-items:center; min-height:40px; gap:7px; }
+    .source a::after { content:"↗"; font-size:12px; }
+    .source-note { margin:0; color:var(--muted); font-size:12px; }
+    .columns { display:grid; grid-template-columns:minmax(0,1.35fr) minmax(0,1fr); gap:32px; padding-top:27px; }
+    .columns--single { display:block; max-width:810px; margin:auto; }
+    .news-column,.desk-column { min-width:0; }
+    .desk-column { padding-left:32px; border-left:1px solid var(--rule); font-size:16px; }
+    .columns--single .desk-column { padding-left:0; border-left:0; }
+    .section-heading { display:flex; align-items:baseline; justify-content:space-between; gap:12px; margin-bottom:21px; padding-bottom:10px; border-bottom:1px solid var(--ink); }
+    .section-heading h2 { margin:0; font-size:24px; line-height:1.35; }
+    .section-heading span { color:var(--muted); font-size:10px; letter-spacing:.1em; }
+    .story + .story,.desk-story + .desk-story { margin-top:22px; padding-top:23px; border-top:1px dashed var(--rule); }
+    .story h3,.desk-story h3 { margin:0 auto 13px; text-align:center; text-wrap:balance; font-size:23px; line-height:1.5; }
+    details { border-top:1px solid var(--rule); margin:15px 0 4px; font-size:15px; }
+    summary { cursor:pointer; min-height:44px; padding:9px 2px; color:var(--accent); font-size:14px; }
+    details[open] summary { margin-bottom:7px; }
+    details ul { margin:0 0 14px; padding-left:21px; }
+    .paper-footer { margin-top:28px; padding-top:15px; border-top:4px double var(--ink); color:var(--muted); font-size:12px; line-height:1.85; }
+    .footer-line { display:flex; justify-content:flex-end; align-items:center; min-height:44px; font-size:11px; }
+    .footer-line a { display:inline-flex; align-items:center; min-height:44px; font-size:12px; letter-spacing:0; }
+    @media (max-width:820px) {
+      .paper { width:calc(100% - 32px); margin:16px auto; padding:24px 28px 16px; }
+      .columns { gap:24px; } .desk-column { padding-left:24px; } .lead h2 { font-size:32px; }
+    }
+    @media (max-width:680px) {
+      body { background:var(--paper); font-size:16px; }
+      .paper { width:100%; margin:0; padding:19px 22px 10px; border:0; box-shadow:none; }
+      .edition { font-size:11px; }
+      .masthead { padding:23px 0 17px; } .masthead h1 { font-size:45px; }
+      .masthead p { padding-left:.2em; font-size:9px; letter-spacing:.2em; }
+      .edition-note { margin-top:13px; padding:10px 12px; font-size:12px; }
+      .reading-index { gap:0 16px; padding-top:4px; } .reading-index span { width:100%; margin-top:12px; }
+      .lead { padding:20px 0; }
+      .lead .kicker,.story .kicker,.desk-story .kicker { justify-content:flex-start; }
+      .lead h2 { text-align:left; font-size:28px; line-height:1.5; margin-bottom:17px; }
+      .story h3,.desk-story h3 { text-align:left; margin-left:0; margin-right:0; }
+      .condition { font-size:14px; padding-left:11px; }
+      .source { gap:0 16px; } .source a { min-height:44px; }
+      .columns { grid-template-columns:minmax(0,1fr); gap:28px; padding-top:24px; }
+      .desk-column { padding-left:0; border-left:0; }
+      .section-heading { margin-bottom:19px; } .section-heading h2 { font-size:23px; }
+      .story h3,.desk-story h3 { font-size:22px; }
+    }
+    @media print {
+      body { background:white; font-size:12pt; }
+      .paper { width:100%; margin:0; padding:0; border:0; box-shadow:none; }
+      .columns { display:block; } .desk-column { border:0; padding:20px 0 0; }
+      .story,.desk-story { break-inside:avoid; } .skip-link,.footer-line a { display:none; }
+    }
+  </style>
+<style>.caveat{margin:0 0 10px;color:var(--muted);font-size:14px;line-height:1.7}</style></head>
+<body id="top">
+  <a class="skip-link" href="#main">跳到正文</a>
+  <div class="paper">
+    <header>
+      <div class="edition"><time datetime="2026-12-24">2026 年 12 月 24 日</time> · 星期四</div>
+      <div class="masthead"><h1><span class="masthead-latin">AI</span> <span class="masthead-han">日报</span></h1><p lang="en">ARTIFICIAL INTELLIGENCE DAILY</p></div>
+      <p class="edition-note">截至 12 月 24 日 08:00（北京时间）。本期收录 3 条窗口内动态；另有 1 个来源采集失败，本期覆盖可能不完整。</p>
+    </header>
+    <nav class="reading-index" aria-label="本期阅读目录"><span>本期阅读</span><a href="#event-1">今日焦点</a><a href="#news">新闻速览</a></nav>
+    <main id="main" tabindex="-1"><article class="lead" id="event-1" aria-labelledby="event-1-title"><div class="kicker"><span class="tag">研究 · Anthropic</span><time datetime="2026-12-23T08:00:00+08:00">12.23 08:00 北京时间</time></div><h2 id="event-1-title">Anthropic 公开量子拓扑 Lean 库和配套工具</h2><div class="lead-copy"><p>Anthropic 发布客座文章，介绍与数学家 David Jordan 合作建成的量子拓扑 Lean 库。文章写库中有 421 个标志性条目，含配边假设和几何朗兰兹的证明。仓库已经公开，多数审核由人工智能完成。</p><p class="caveat">限定：多数审核由人工智能完成，证明尚未经数学家审稿。</p><div class="source"><a href="https://www.anthropic.com/research/tools-for-a-golden-library" target="_blank" rel="noopener noreferrer">原文 · Anthropic</a></div><details><summary>详细与核验</summary><p>Anthropic 研究页可见日期是 Dec 23, 2026。datePublished 是 2026-12-23T00:00:00.000Z，dateModified 是 2026-12-23T20:39:44.224Z。publishedOn 是 2026-12-23。页面只有日期。入选依据是可见日期和发布时间。</p><p>客座作者是数学家 David Jordan。文章写目前库中有 421 个 pinnacles，其中 385 个是标志性定理，另有 36 个高知名度猜想的陈述。这些结果下面有 1819 条已证明的 supporting theorems。</p><p>文章写这些结果建立在 24957 个定义上，编码在 356248 个 Lean 文件里，大约 7700 万行 Lean。覆盖量子拓扑，包括配边假设和几何朗兰兹的证明。文章写这些内容此前几乎没有进入 Lean。</p><p>文章介绍 cataloger、author、referee 和 auditor 四件工具。文章写自家这次发布的审核里，确认的 critical 或 major 错误是零，并写这个数字要打折看，因为方法会迭代到可疑错误被消除为止。</p><p>GitHub 仓库 formal-math-library/quantum-topology 的 created_at 是 2026-12-23T18:33:44Z。README 写数学家审核了库的一部分，没有人审稿这些证明，多数审核由人工智能完成。代码许可是 Apache-2.0。</p><div class="condition"><strong>适用范围：</strong><ul><li>421、385、1819 和 24957 取自 Anthropic 文章，没有逐条复算。</li><li>README 对已证明条目和文件数的写法与文章不完全相同，正文以文章为准。</li><li>页面只有日期。窗口依据是可见日期 Dec 23, 2026。</li></ul></div><div class="source"><a href="https://www.anthropic.com/research/tools-for-a-golden-library" target="_blank" rel="noopener noreferrer">Anthropic · 一手来源 · 已核对</a><a href="https://github.com/formal-math-library/quantum-topology" target="_blank" rel="noopener noreferrer">GitHub · 补充来源 · 已核对</a></div><p class="source-note">核验说明（Anthropic）：核验说明（Anthropic）：可见日期是 Dec 23, 2026。datePublished 是 2026-12-23T00:00:00.000Z，dateModified 是 2026-12-23T20:39:44.224Z。421 个 pinnacles、385 个定理、36 个猜想、1819 条 supporting theorems、24957 个定义、356248 个文件、约 7700 万行、配边假设和几何朗兰兹、四件工具、自家审核零确认严重错误，取自这篇。页面只有日期。</p><p class="source-note">核验说明（GitHub）：核验说明（GitHub）：仓库 formal-math-library/quantum-topology 的 created_at 是 2026-12-23T18:33:44Z。README 写数学家审核了部分内容，证明尚未经数学家审稿，多数审核由人工智能完成。代码许可是 Apache-2.0。README 的条目计数与文章不完全相同。</p></details></div></article><div class="columns columns--single"><section class="news-column" id="news" aria-labelledby="news-heading"><div class="section-heading"><h2 id="news-heading">新闻速览</h2><span lang="en">IN BRIEF</span></div><article class="story" id="event-2" aria-labelledby="event-2-title"><div class="kicker"><span class="tag">政策 · OpenAI</span><time datetime="2026-12-24T04:56:00+08:00">12.24 04:56 北京时间</time></div><h3 id="event-2-title">Altman 提议设立美国联邦人工智能监管机构</h3><div><p>OpenAI 首席执行官 Sam Altman 发帖提议设立美国联邦机构，监管最先进的人工智能系统。他写该机构应设定共同能力上限，超出前须提交安全案例。这是政策表态，国会尚未据此立法。</p><p class="caveat">限定：这是个人政策提议，不是已经通过的法案。</p><div class="source"><a href="https://x.com/sama/status/2135841878721589325" target="_blank" rel="noopener noreferrer">原文 · Sam Altman</a></div><details><summary>详细与核验</summary><p>Sam Altman 的 X 帖 created_at 是 Wed Dec 23 20:56:00 +0000 2026。帖文写 This is an urgent moment for AI，并写模型在一些重要方面已经比人更聪明。</p><p>帖文提议设立联邦机构，任务有两项：保护人们免受人工智能可能造成的严重伤害，并确保各地的人都能充分获得这项技术和它的好处。</p><p>帖文写该机构应只盯开发最先进人工智能系统的少数公司，并且只针对合理可能造成灾难性伤害的系统。</p><p>帖文写该机构应设定共同能力上限，超出上限前须提交安全案例，并应能检查受监管公司的开发过程。帖文还写，最终该机构将不得不限制人工智能相对人类能有多聪明。</p><p>帖文写全国统一框架优于各州分别立法，并写该机构最终应主导国际标准。帖文没有写出法案编号、预算或启动日期。</p><div class="condition"><strong>适用范围：</strong><ul><li>这是 Altman 的公开政策提议，不是已经成立的机构或已经通过的法案。</li><li>帖文没有写出覆盖哪些公司的名单。</li><li>一手来源是 Altman 本人的 X 帖。</li></ul></div><div class="source"><a href="https://x.com/sama/status/2135841878721589325" target="_blank" rel="noopener noreferrer">Sam Altman · 一手来源 · 已核对</a><a href="https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/" target="_blank" rel="noopener noreferrer">TechCrunch · 补充来源 · 已核对</a></div><p class="source-note">核验说明（Sam Altman）：核验说明（Sam Altman 的 X 帖）：created_at 是 Wed Dec 23 20:56:00 +0000 2026。联邦机构双重任务、只监管最先进公司和可能造成灾难性伤害的系统、共同能力上限、安全案例、检查开发、最终限制相对人类的智能、全国框架和国际标准，取自这篇。帖文没有写出法案编号、预算或启动日期。</p><p class="source-note">核验说明（TechCrunch）：核验说明（TechCrunch）：datePublished 是 2026-12-23T22:19:38+00:00，dateModified 是 2026-12-23T22:19:44+00:00。文章转述 Altman 提议设立联邦机构。具体原则以 X 帖原文为准。</p></details></div></article><article class="story" id="event-3" aria-labelledby="event-3-title"><div class="kicker"><span class="tag">产品 · OpenAI</span><time datetime="2026-12-23T08:00:00+08:00">12.23 08:00 北京时间</time></div><h3 id="event-3-title">OpenAI 展示用 GPT-Ada 制作可编辑动画</h3><div><p>OpenAI 发布 Animating worlds，展示艺术家如何用 Voyager 计划里的 GPT-Ada 做可逐项修改的动画。页面写模型能用代码搭建角色、环境和镜头。目前仍只向入选公司和科研机构开放。</p><p class="caveat">限定：GPT-Ada 仍只给 Voyager 伙伴，不是全面开放。</p><div class="source"><a href="https://openai.com/index/animating-worlds" target="_blank" rel="noopener noreferrer">原文 · OpenAI</a></div><details><summary>详细与核验</summary><p>OpenAI 页面可见日期是 December 23, 2026。新闻订阅源 pubDate 是 Wed, 23 Dec 2026 00:00:00 GMT。页面本身没有单独的 datePublished。入选依据是可见日期和订阅源时间。</p><p>页面写这次给出更深入的预览，说明艺术家如何用公司最先进的模型协助创作可完整编辑的动画。</p><p>页面写 OpenAI Voyager 计划里的首批模型之一是 GPT-Ada。该模型能写代码，并使用专业三维工具，做出动画所需的角色、环境和镜头运动。</p><p>页面写目前通过 Voyager 向入选公司和科研机构提前开放。动画示例包括围巾受力模拟、在 900 万个网格单元上计算水下洋流，以及超过 1200 万条模拟光路。</p><p>12 月 22 日正刊已经写过 Voyager 计划和 GPT-Ada 发布。这一条是随后放出的动画预览，不是 Voyager 的首次公布。</p><div class="condition"><strong>适用范围：</strong><ul><li>900 万个网格单元和 1200 万条光路是 OpenAI 页面自己的说法，没有复测。</li><li>GPT-Ada 目前只给 Voyager 伙伴。</li><li>页面正文没有单独写出 datePublished。窗口依据是可见日期和订阅源时间。</li></ul></div><details><summary>展开：背景与补充</summary><ul><li>Voyager 和 GPT-Ada 已在 2026-12-22 期报道。本期只写新的动画预览。</li></ul></details><div class="source"><a href="https://openai.com/index/animating-worlds" target="_blank" rel="noopener noreferrer">OpenAI · 一手来源 · 已核对</a></div><p class="source-note">核验说明（OpenAI）：核验说明（OpenAI）：可见日期是 December 23, 2026。订阅源 pubDate 是 Wed, 23 Dec 2026 00:00:00 GMT。可编辑动画、GPT-Ada、Voyager 提前开放、900 万个网格单元、超过 1200 万条模拟光路，取自这篇。页面本身没有单独的 datePublished。</p></details></div></article></section></div></main>
+    <footer class="paper-footer">
+      <div class="footer-line"><a href="#top">回到报头 ↑</a></div>
+    </footer>
+  </div>
+</body>
+</html>
