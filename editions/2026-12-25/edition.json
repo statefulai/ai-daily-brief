@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "edition_id": "2026-12-25",
+  "timezone": "Asia/Shanghai",
+  "cutoff_at": "2026-12-25T08:00:00+08:00",
+  "generated_at": "2026-12-25T08:22:37+08:00",
+  "attempt": 1,
+  "status": "published_candidate",
+  "sources": [
+    {
+      "id": "hackernews",
+      "status": "success",
+      "item_count": 30,
+      "error": null
+    },
+    {
+      "id": "github_trending",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "huggingface",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "hf_papers",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "openai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "anthropic",
+      "status": "success",
+      "item_count": 24,
+      "error": null
+    },
+    {
+      "id": "anthropic_news",
+      "status": "success",
+      "item_count": 27,
+      "error": null
+    },
+    {
+      "id": "google_ai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "huggingface_blog",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "github",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "theverge",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "techcrunch",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "jiqizhixin",
+      "status": "skipped",
+      "item_count": 0,
+      "error": null
+    },
+    {
+      "id": "arxiv_ai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "mistral",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "xai",
+      "status": "success",
+      "item_count": 3,
+      "error": null
+    },
+    {
+      "id": "deepseek",
+      "status": "success",
+      "item_count": 3,
+      "error": null
+    },
+    {
+      "id": "ms_ai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "parliament",
+      "status": "skipped",
+      "item_count": 0,
+      "error": null
+    },
+    {
+      "id": "ruanyf_weekly",
+      "status": "success",
+      "item_count": 20,
+      "error": null
+    },
+    {
+      "id": "reddit",
+      "status": "success",
+      "item_count": 15,
+      "error": null
+    }
+  ],
+  "events": [
+    {
+      "id": "dutch-court-meta-glasses-ban",
+      "placement": "lead",
+      "window": "in_window",
+      "title": "荷兰法院禁止 Meta 在荷兰销售智能眼镜",
+      "kicker": "政策 · 荷兰",
+      "facts": [
+        "阿姆斯特丹地方法院两份临时判决的 uitspraakdatum 和 publicatiedatum 都是 24-12-2026。案号分别是 C/13/795186 / KG ZA 26-899 和 C/13/795193 / KG ZA 26-901。ECLI 分别是 ECLI:NL:RBAMS:2026:12601 和 ECLI:NL:RBAMS:2026:12602。两份判决都写在 2026 年 12 月 24 日公开宣判。",
+        "法院新闻页可见日期是 24 december 2026。datePublished 是 2026-12-24T12:00:08+01:00。页面写法院禁止在荷兰销售 Meta-bril，并写 Meta 不得再处理荷兰居民的相关录像并用于训练 AI 模型。页面写逾期自 2027 年 1 月 18 日起每天罚 10 万欧元，上限 1000 万欧元。",
+        "判决把 Meta 自有型号以及与 Ray-Ban、Oakley 合作的型号都称为 Meta-bril。禁止销售的对象限于判决所附清单上的这些眼镜。法院写 LED 指示灯和安装提示不足以保护旁人，并认定在荷兰市场提供当前形态的这款眼镜构成不法行为。",
+        "法院禁止 Meta Platforms Technologies Ireland Limited 立即在荷兰向公众提供这些眼镜。要求已售眼镜关闭拍摄功能的请求被驳回。针对 Luxottica 的请求因证据不足被驳回。",
+        "法院禁止 Meta Platforms Ireland Limited 在没有 GDPR 第 6 条或第 9 条合法依据时，处理可识别荷兰居民的眼镜影像和录音，训练 AI 模型包含在内。Offlimits 和 Firewall 一案中该禁令立即生效。消费者协会一案中该禁令在判决两周后生效。",
+        "两案都规定书面确认须在 2027 年 1 月 17 日前作出，罚款从 2027 年 1 月 18 日起算。判决可立即执行。这是临时程序，当事人仍可进入实体审理。",
+        "TechCrunch 的 article:published_time 是 2026-12-24T13:45:26+00:00，article:modified_time 是 2026-12-24T22:03:40+00:00。文章转述法院禁售，并写 Meta 发言人称裁决基于不正确评估、将上诉。上诉意向取自这篇报道，判决正文没有上诉声明。"
+      ],
+      "conditions": [
+        "这是临时判决，不是实体审结案。",
+        "已售出眼镜的拍摄功能未被要求关闭。",
+        "消费者协会一案的数据处理禁令在判决两周后才生效，销售禁令在另一案中立即生效。",
+        "罚款须在判决送达后才开始计算，且不早于 2027 年 1 月 18 日。"
+      ],
+      "background": [],
+      "sources": [
+        {
+          "label": "Rechtspraak",
+          "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12601",
+          "kind": "primary",
+          "published_at": null,
+          "verified": true,
+          "note": "核验说明（Rechtspraak）：ECLI:NL:RBAMS:2026:12601，案号 C/13/795186 / KG ZA 26-899。uitspraakdatum 和 publicatiedatum 都是 24-12-2026。立即禁止在荷兰提供 Meta-bril、驳回关闭已售眼镜拍摄功能、驳回对 Luxottica 的请求、数据处理禁令立即生效、2027 年 1 月 17 日前书面确认、2027 年 1 月 18 日起每天 10 万欧元上限 1000 万欧元，取自这篇。页面只有日期。"
+        },
+        {
+          "label": "Rechtspraak",
+          "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
+          "kind": "primary",
+          "published_at": null,
+          "verified": true,
+          "note": "核验说明（Rechtspraak）：ECLI:NL:RBAMS:2026:12602，案号 C/13/795193 / KG ZA 26-901。uitspraakdatum 和 publicatiedatum 都是 24-12-2026。消费者协会一案禁止 Meta Ireland 在没有合法依据时处理荷兰居民的眼镜影像和录音，禁令在判决两周后生效。罚款同样从 2027 年 1 月 18 日起每天 10 万欧元，上限 1000 万欧元。页面只有日期。"
+        },
+        {
+          "label": "Rechtbank Amsterdam",
+          "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden",
+          "kind": "primary",
+          "published_at": "2026-12-24T12:00:08+01:00",
+          "verified": true,
+          "note": "核验说明（Rechtbank Amsterdam）：可见日期是 24 december 2026。datePublished 是 2026-12-24T12:00:08+01:00。禁售、限制处理荷兰居民录像并用于训练 AI 模型、每天 10 万欧元上限 1000 万欧元、自 2027 年 1 月 18 日起算，取自这篇。"
+        },
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+          "kind": "secondary",
+          "published_at": "2026-12-24T13:45:26+00:00",
+          "verified": true,
+          "note": "核验说明（TechCrunch）：article:published_time 是 2026-12-24T13:45:26+00:00，article:modified_time 是 2026-12-24T22:03:40+00:00。文章转述禁售，并写 Meta 发言人称将上诉。具体禁令以法院判决为准。"
+        }
+      ],
+      "lede": "阿姆斯特丹地方法院作出临时判决，禁止 Meta 在荷兰销售其智能眼镜，并限制处理荷兰居民用这款眼镜拍下的影像。逾期不履行的，自 2027 年 1 月 18 日起每天罚 10 万欧元，上限 1000 万欧元。",
+      "caveat": "这是临时判决，已售眼镜未被要求关闭拍摄功能。"
+    }
+  ],
+  "contribution_count": 0,
+  "failure": null,
+  "content_hash": "sha256:d770fc0d7ec740103b05931968eb3e3c9f0c7375e12f688b1723626b79a7a1d4"
+}
