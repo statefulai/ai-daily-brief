@@ -1,0 +1,232 @@
+{
+  "schema_version": "1",
+  "edition_id": "2026-12-26",
+  "timezone": "Asia/Shanghai",
+  "cutoff_at": "2026-12-26T08:00:00+08:00",
+  "generated_at": "2026-12-26T08:27:52+08:00",
+  "attempt": 1,
+  "status": "published_candidate",
+  "sources": [
+    {
+      "id": "hackernews",
+      "status": "success",
+      "item_count": 30,
+      "error": null
+    },
+    {
+      "id": "github_trending",
+      "status": "failed",
+      "item_count": 0,
+      "error": "GitHub Trending failed: python: HTTP 403; typescript: HTTP 403; rust: HTTP 403; go: HTTP 403"
+    },
+    {
+      "id": "huggingface",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "hf_papers",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "openai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "anthropic",
+      "status": "success",
+      "item_count": 24,
+      "error": null
+    },
+    {
+      "id": "anthropic_news",
+      "status": "success",
+      "item_count": 27,
+      "error": null
+    },
+    {
+      "id": "google_ai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "huggingface_blog",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "github",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "theverge",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "techcrunch",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "jiqizhixin",
+      "status": "skipped",
+      "item_count": 0,
+      "error": null
+    },
+    {
+      "id": "arxiv_ai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "mistral",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "xai",
+      "status": "success",
+      "item_count": 3,
+      "error": null
+    },
+    {
+      "id": "deepseek",
+      "status": "success",
+      "item_count": 3,
+      "error": null
+    },
+    {
+      "id": "ms_ai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "parliament",
+      "status": "skipped",
+      "item_count": 0,
+      "error": null
+    },
+    {
+      "id": "ruanyf_weekly",
+      "status": "success",
+      "item_count": 20,
+      "error": null
+    },
+    {
+      "id": "reddit",
+      "status": "success",
+      "item_count": 15,
+      "error": null
+    }
+  ],
+  "events": [
+    {
+      "id": "ling-3-3-flash",
+      "placement": "lead",
+      "window": "in_window",
+      "title": "inclusionAI 公开 Ling-3.3-flash，智能指数写成 41",
+      "kicker": "模型 · inclusionAI",
+      "facts": [
+        "Hugging Face 模型 inclusionAI/Ling-3.3-flash 的 createdAt 是 2026-12-24T06:30:25.000Z，lastModified 是 2026-12-25T16:51:22.000Z。仓库在 12 月 24 日只有许可证页。完整 Introduction 第一次出现在 2026-12-25T10:20:21.000Z 的 README 更新。入选依据是模型卡说明写入窗口。",
+        "模型卡写 Ling-3.3-flash 是原生多模态混合专家模型，总参数 560B，每个 token 激活 25B。它支持文字、图像和视频输入，上下文窗口 1M token。架构表写成 Hybrid-linear MoE，72 层，512 个路由专家，每个 token 激活 8 个专家。",
+        "模型卡称，在与 Ling-3.2-flash 相同参数规模下，Artificial Analysis Intelligence Index v5.1.1 得分 41，比 30 高 11 分。Terminal-Bench-Science 0.1 从 19.1% 升到 39.0%，HLE Diamond 从 18.5 升到 37.1，AutomationBench-AA 从 64.4 升到 78.7。这些是模型卡自己的数字，没有复测。",
+        "模型卡还写 GDP.pdf 上满足全部要求的任务比例从 24.8% 升到 38.0%；AA-Omniscience 幻觉率从 34.7% 降到 20.8%，准确率从 31.8% 升到 34.0%。许可证标记是 MIT。页面给出 SGLang 与 vLLM 启动方式，并写 Day-0 可用 SGLang。",
+        "LocalLLaMA 帖发布时间是 2026-12-25T17:35:42+00:00，标题写成 inclusionAI Ling 3.3 Flash 560b-a25b，链接指向这张模型卡。帖文没有另给参数或分数。"
+      ],
+      "conditions": [
+        "41 分、11 分和其他基准都写在模型卡上，没有复测。",
+        "仓库创建于 12 月 24 日。完整能力说明在 12 月 25 日才写入模型卡。",
+        "560B 和 25B 取自模型卡，没有另行清点权重文件。"
+      ],
+      "background": [],
+      "sources": [
+        {
+          "label": "Hugging Face",
+          "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+          "kind": "primary",
+          "published_at": "2026-12-25T10:20:21.000Z",
+          "verified": true,
+          "note": "核验说明（Hugging Face）：createdAt 是 2026-12-24T06:30:25.000Z，lastModified 是 2026-12-25T16:51:22.000Z。完整 Introduction 第一次出现在 2026-12-25T10:20:21.000Z。560B 总参数、25B 激活、文字图像视频、1M 上下文、智能指数 41 对 30、Terminal-Bench-Science 39.0%、HLE Diamond 37.1、AutomationBench-AA 78.7、MIT，取自这张模型卡。没有复测。"
+        },
+        {
+          "label": "LocalLLaMA",
+          "url": "https://sh.itjust.works/post/72118893",
+          "kind": "secondary",
+          "published_at": "2026-12-25T17:35:42+00:00",
+          "verified": true,
+          "note": "核验说明（LocalLLaMA）：帖发布时间是 2026-12-25T17:35:42.255885Z。标题写成 inclusionAI Ling 3.3 Flash 560b-a25b，链接指向 Hugging Face 模型卡。参数和分数以模型卡为准。"
+        }
+      ],
+      "lede": "inclusionAI 公开 Ling-3.3-flash。模型卡写总参数 5600 亿、每个 token 激活 250 亿，支持文字、图像和视频输入，上下文最长 100 万 token。页面称智能指数从 30 升到 41。权重可在 Hugging Face 下载。",
+      "caveat": "仓库 12 月 24 日已建，分数没有复测。"
+    },
+    {
+      "id": "deepseek-search-image",
+      "placement": "story",
+      "window": "in_window",
+      "title": "DeepSeek 搜索接口开始支持图片搜索",
+      "kicker": "产品 · DeepSeek",
+      "facts": [
+        "DeepSeek API 更新日志英文页和中文页都把这条写在 Date: 2026-12-25 或 时间: 2026-12-25 下面。页面没有钟点，也没有 datePublished。入选依据是可见日期。",
+        "更新日志写 Search API 现已支持图片搜索，由 DeepSeek 自研搜索引擎提供。可用文字搜图，也可用查询图找相似图，并可附带文字描述，或只搜索图片中的指定区域。结果包含图片和文字。",
+        "更新日志写图片搜索计费与文本搜索一致。中文页写法相同。",
+        "网页搜索指南写接口是 POST https://api.deepseek.com/v1/tools/search。text_to_image 用文字搜图，image_to_image 用图片搜图。查询图可用 URL 或 base64，解码后最大 32 MiB。支持 JPEG、PNG、GIF 首帧和 WebP。",
+        "指南写文本搜索和图片搜索都按每 1000 次成功请求 0.75 美元计费。只有返回 HTTP 200 且 results 非空才计费。两种搜索共用同一价格和每秒 100 次的账户配额。模型通过服务端工具发起的搜索不计这次接口费，只计模型 token。"
+      ],
+      "conditions": [
+        "更新日志只有日期，没有钟点。",
+        "0.75 美元和每秒 100 次写在搜索指南里，没有实测账单。",
+        "查询图最大 32 MiB，边长须在 10 到 8192 像素之间。"
+      ],
+      "background": [
+        "10 月 17 日的更新日志已经写过开放自研搜索接口。这一条是后来加上的图片搜索。"
+      ],
+      "sources": [
+        {
+          "label": "DeepSeek 更新日志",
+          "url": "https://api-docs.deepseek.com/updates/",
+          "kind": "primary",
+          "published_at": null,
+          "verified": true,
+          "note": "核验说明（DeepSeek 更新日志）：可见日期是 Date: 2026-12-25，没有钟点，也没有 datePublished。图片搜索、以文搜图、以图搜图、可附带文字或指定区域、结果含图片和文字、计费与文本搜索一致，取自这篇。中文更新日志同日同条。"
+        },
+        {
+          "label": "DeepSeek 搜索指南",
+          "url": "https://api-docs.deepseek.com/guides/search",
+          "kind": "primary",
+          "published_at": null,
+          "verified": true,
+          "note": "核验说明（DeepSeek 搜索指南）：接口地址、text_to_image 与 image_to_image、32 MiB、每 1000 次成功请求 0.75 美元、空结果不计费、QPS 100，取自这篇。指南页没有单独的发布时间。"
+        },
+        {
+          "label": "DeepSeek 中文更新日志",
+          "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+          "kind": "primary",
+          "published_at": null,
+          "verified": true,
+          "note": "核验说明（DeepSeek 中文更新日志）：可见时间是 2026-12-25，没有钟点。以文搜图、以图搜图、指定区域、计费与文本搜索一致，取自这篇。"
+        }
+      ],
+      "lede": "DeepSeek 的搜索接口现已支持以文搜图和以图搜图，也可指定图片区域。文档写图片搜索与文本搜索同价，每千次成功请求 0.75 美元。开发者用现有接口密钥即可调用。",
+      "caveat": "更新日志只写了日期，没有钟点。"
+    }
+  ],
+  "contribution_count": 0,
+  "failure": null,
+  "content_hash": "sha256:fc3a8977bdaacf6f50cfbe9ce01db801a73b2fc69b96ad90ea23a4abcd8f2e59"
+}
