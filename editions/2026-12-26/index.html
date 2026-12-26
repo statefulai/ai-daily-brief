@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="2026 年 12 月 26 日 AI 日报，含 2 条已策展内容。">
+  <title>AI 日报 · 2026 年 12 月 26 日</title>
+  <style>
+    :root {
+      --desk:#e7e3db; --paper:#faf7f0; --ink:#252621; --body:#45463f;
+      --muted:#65665c; --rule:#c7c2b7; --accent:#91472f; --wash:#f0ebe0;
+      --serif:"Songti SC","STSong","Noto Serif CJK SC","SimSun",serif;
+      --display-latin:"Didot","Bodoni 72","Times New Roman",serif;
+      --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
+    }
+    * { box-sizing:border-box; }
+    html { color-scheme:light; scroll-padding-top:24px; }
+    body { margin:0; color:var(--body); background:var(--desk); font:17px/1.85 var(--sans); -webkit-text-size-adjust:100%; }
+    a { color:var(--accent); text-decoration-thickness:1px; text-underline-offset:4px; }
+    a:hover { color:var(--ink); }
+    a:focus-visible, summary:focus-visible { outline:2px solid var(--accent); outline-offset:4px; }
+    p { margin:0 0 14px; }
+    h1,h2,h3 { color:var(--ink); font-family:var(--serif); font-weight:700; }
+    h1,h2,h3,p,li { overflow-wrap:anywhere; }
+    time { font-variant-numeric:tabular-nums; }
+    .skip-link { position:absolute; top:-80px; left:16px; padding:8px 16px; background:var(--paper); z-index:1; }
+    .skip-link:focus { top:12px; }
+    .paper { width:min(1120px,calc(100% - 64px)); margin:32px auto; padding:28px 48px 20px; background:var(--paper); border:1px solid #b9b4a9; box-shadow:0 8px 36px #2526210b; }
+    .edition { color:var(--muted); font-size:13px; letter-spacing:.03em; }
+    .masthead { padding:20px 0 19px; text-align:center; border-bottom:4px double var(--ink); }
+    .masthead h1 { display:flex; justify-content:center; align-items:center; gap:.18em; margin:0; padding-left:3px; font-size:60px; font-weight:400; line-height:1; }
+    .masthead-latin { position:relative; top:.1em; font-family:var(--display-latin); font-size:1.18em; line-height:1; letter-spacing:.035em; margin-right:-.035em; }
+    .masthead-han { font-family:var(--serif); line-height:1; letter-spacing:.04em; margin-right:-.04em; }
+    .masthead p { margin:10px 0 0; padding-left:.26em; color:var(--muted); font-size:11px; letter-spacing:.26em; }
+    .edition-note { margin:15px 0 0; padding:10px 14px; background:var(--wash); border-left:2px solid var(--accent); color:var(--muted); font-size:13px; line-height:1.8; }
+    .reading-index { display:flex; flex-wrap:wrap; align-items:center; gap:0 20px; padding:8px 0 0; font-size:13px; }
+    .reading-index span { color:var(--muted); font-size:12px; }
+    .reading-index a { display:inline-flex; align-items:center; min-height:44px; color:var(--body); text-decoration:none; }
+    .lead { padding:22px 0 25px; border-bottom:2px solid var(--ink); }
+    .kicker { display:flex; align-items:center; flex-wrap:wrap; gap:8px 12px; margin:0 0 11px; color:var(--muted); font-size:13px; line-height:1.6; }
+    .lead .kicker,.story .kicker,.desk-story .kicker { justify-content:center; }
+    .tag { color:var(--accent); font-weight:600; letter-spacing:.05em; }
+    .lead h2 { margin:0 auto 19px; text-align:center; text-wrap:balance; font-size:34px; line-height:1.45; letter-spacing:-.015em; }
+    .lead-copy { max-width:810px; margin:auto; }
+    .condition { margin:16px 0 13px; padding:1px 0 1px 13px; border-left:2px solid var(--rule); font-size:15px; line-height:1.85; }
+    .condition strong { color:var(--ink); }
+    .condition ul { margin:6px 0 0; padding-left:1.15em; }
+    .condition li + li { margin-top:4px; }
+    .source { display:flex; flex-wrap:wrap; align-items:center; gap:2px 18px; margin:5px 0 0; font-size:13px; line-height:1.6; }
+    .source a { display:inline-flex; align-items:center; min-height:40px; gap:7px; }
+    .source a::after { content:"↗"; font-size:12px; }
+    .source-note { margin:0; color:var(--muted); font-size:12px; }
+    .columns { display:grid; grid-template-columns:minmax(0,1.35fr) minmax(0,1fr); gap:32px; padding-top:27px; }
+    .columns--single { display:block; max-width:810px; margin:auto; }
+    .news-column,.desk-column { min-width:0; }
+    .desk-column { padding-left:32px; border-left:1px solid var(--rule); font-size:16px; }
+    .columns--single .desk-column { padding-left:0; border-left:0; }
+    .section-heading { display:flex; align-items:baseline; justify-content:space-between; gap:12px; margin-bottom:21px; padding-bottom:10px; border-bottom:1px solid var(--ink); }
+    .section-heading h2 { margin:0; font-size:24px; line-height:1.35; }
+    .section-heading span { color:var(--muted); font-size:10px; letter-spacing:.1em; }
+    .story + .story,.desk-story + .desk-story { margin-top:22px; padding-top:23px; border-top:1px dashed var(--rule); }
+    .story h3,.desk-story h3 { margin:0 auto 13px; text-align:center; text-wrap:balance; font-size:23px; line-height:1.5; }
+    details { border-top:1px solid var(--rule); margin:15px 0 4px; font-size:15px; }
+    summary { cursor:pointer; min-height:44px; padding:9px 2px; color:var(--accent); font-size:14px; }
+    details[open] summary { margin-bottom:7px; }
+    details ul { margin:0 0 14px; padding-left:21px; }
+    .paper-footer { margin-top:28px; padding-top:15px; border-top:4px double var(--ink); color:var(--muted); font-size:12px; line-height:1.85; }
+    .footer-line { display:flex; justify-content:flex-end; align-items:center; min-height:44px; font-size:11px; }
+    .footer-line a { display:inline-flex; align-items:center; min-height:44px; font-size:12px; letter-spacing:0; }
+    @media (max-width:820px) {
+      .paper { width:calc(100% - 32px); margin:16px auto; padding:24px 28px 16px; }
+      .columns { gap:24px; } .desk-column { padding-left:24px; } .lead h2 { font-size:32px; }
+    }
+    @media (max-width:680px) {
+      body { background:var(--paper); font-size:16px; }
+      .paper { width:100%; margin:0; padding:19px 22px 10px; border:0; box-shadow:none; }
+      .edition { font-size:11px; }
+      .masthead { padding:23px 0 17px; } .masthead h1 { font-size:45px; }
+      .masthead p { padding-left:.2em; font-size:9px; letter-spacing:.2em; }
+      .edition-note { margin-top:13px; padding:10px 12px; font-size:12px; }
+      .reading-index { gap:0 16px; padding-top:4px; } .reading-index span { width:100%; margin-top:12px; }
+      .lead { padding:20px 0; }
+      .lead .kicker,.story .kicker,.desk-story .kicker { justify-content:flex-start; }
+      .lead h2 { text-align:left; font-size:28px; line-height:1.5; margin-bottom:17px; }
+      .story h3,.desk-story h3 { text-align:left; margin-left:0; margin-right:0; }
+      .condition { font-size:14px; padding-left:11px; }
+      .source { gap:0 16px; } .source a { min-height:44px; }
+      .columns { grid-template-columns:minmax(0,1fr); gap:28px; padding-top:24px; }
+      .desk-column { padding-left:0; border-left:0; }
+      .section-heading { margin-bottom:19px; } .section-heading h2 { font-size:23px; }
+      .story h3,.desk-story h3 { font-size:22px; }
+    }
+    @media print {
+      body { background:white; font-size:12pt; }
+      .paper { width:100%; margin:0; padding:0; border:0; box-shadow:none; }
+      .columns { display:block; } .desk-column { border:0; padding:20px 0 0; }
+      .story,.desk-story { break-inside:avoid; } .skip-link,.footer-line a { display:none; }
+    }
+  </style>
+<style>.caveat{margin:0 0 10px;color:var(--muted);font-size:14px;line-height:1.7}</style></head>
+<body id="top">
+  <a class="skip-link" href="#main">跳到正文</a>
+  <div class="paper">
+    <header>
+      <div class="edition"><time datetime="2026-12-26">2026 年 12 月 26 日</time> · 星期六</div>
+      <div class="masthead"><h1><span class="masthead-latin">AI</span> <span class="masthead-han">日报</span></h1><p lang="en">ARTIFICIAL INTELLIGENCE DAILY</p></div>
+      <p class="edition-note">截至 12 月 26 日 08:00（北京时间）。本期收录 2 条窗口内动态；另有 1 个来源采集失败，本期覆盖可能不完整。</p>
+    </header>
+    <nav class="reading-index" aria-label="本期阅读目录"><span>本期阅读</span><a href="#event-1">今日焦点</a><a href="#news">新闻速览</a></nav>
+    <main id="main" tabindex="-1"><article class="lead" id="event-1" aria-labelledby="event-1-title"><div class="kicker"><span class="tag">模型 · inclusionAI</span><time datetime="2026-12-25T18:20:21+08:00">12.25 18:20 北京时间</time></div><h2 id="event-1-title">inclusionAI 公开 Ling-3.3-flash，智能指数写成 41</h2><div class="lead-copy"><p>inclusionAI 公开 Ling-3.3-flash。模型卡写总参数 5600 亿、每个 token 激活 250 亿，支持文字、图像和视频输入，上下文最长 100 万 token。页面称智能指数从 30 升到 41。权重可在 Hugging Face 下载。</p><p class="caveat">限定：仓库 12 月 24 日已建，分数没有复测。</p><div class="source"><a href="https://huggingface.co/inclusionAI/Ling-3.3-flash" target="_blank" rel="noopener noreferrer">原文 · Hugging Face</a></div><details><summary>详细与核验</summary><p>Hugging Face 模型 inclusionAI/Ling-3.3-flash 的 createdAt 是 2026-12-24T06:30:25.000Z，lastModified 是 2026-12-25T16:51:22.000Z。仓库在 12 月 24 日只有许可证页。完整 Introduction 第一次出现在 2026-12-25T10:20:21.000Z 的 README 更新。入选依据是模型卡说明写入窗口。</p><p>模型卡写 Ling-3.3-flash 是原生多模态混合专家模型，总参数 560B，每个 token 激活 25B。它支持文字、图像和视频输入，上下文窗口 1M token。架构表写成 Hybrid-linear MoE，72 层，512 个路由专家，每个 token 激活 8 个专家。</p><p>模型卡称，在与 Ling-3.2-flash 相同参数规模下，Artificial Analysis Intelligence Index v5.1.1 得分 41，比 30 高 11 分。Terminal-Bench-Science 0.1 从 19.1% 升到 39.0%，HLE Diamond 从 18.5 升到 37.1，AutomationBench-AA 从 64.4 升到 78.7。这些是模型卡自己的数字，没有复测。</p><p>模型卡还写 GDP.pdf 上满足全部要求的任务比例从 24.8% 升到 38.0%；AA-Omniscience 幻觉率从 34.7% 降到 20.8%，准确率从 31.8% 升到 34.0%。许可证标记是 MIT。页面给出 SGLang 与 vLLM 启动方式，并写 Day-0 可用 SGLang。</p><p>LocalLLaMA 帖发布时间是 2026-12-25T17:35:42+00:00，标题写成 inclusionAI Ling 3.3 Flash 560b-a25b，链接指向这张模型卡。帖文没有另给参数或分数。</p><div class="condition"><strong>适用范围：</strong><ul><li>41 分、11 分和其他基准都写在模型卡上，没有复测。</li><li>仓库创建于 12 月 24 日。完整能力说明在 12 月 25 日才写入模型卡。</li><li>560B 和 25B 取自模型卡，没有另行清点权重文件。</li></ul></div><div class="source"><a href="https://huggingface.co/inclusionAI/Ling-3.3-flash" target="_blank" rel="noopener noreferrer">Hugging Face · 一手来源 · 已核对</a><a href="https://sh.itjust.works/post/72118893" target="_blank" rel="noopener noreferrer">LocalLLaMA · 补充来源 · 已核对</a></div><p class="source-note">核验说明（Hugging Face）：核验说明（Hugging Face）：createdAt 是 2026-12-24T06:30:25.000Z，lastModified 是 2026-12-25T16:51:22.000Z。完整 Introduction 第一次出现在 2026-12-25T10:20:21.000Z。560B 总参数、25B 激活、文字图像视频、1M 上下文、智能指数 41 对 30、Terminal-Bench-Science 39.0%、HLE Diamond 37.1、AutomationBench-AA 78.7、MIT，取自这张模型卡。没有复测。</p><p class="source-note">核验说明（LocalLLaMA）：核验说明（LocalLLaMA）：帖发布时间是 2026-12-25T17:35:42.255885Z。标题写成 inclusionAI Ling 3.3 Flash 560b-a25b，链接指向 Hugging Face 模型卡。参数和分数以模型卡为准。</p></details></div></article><div class="columns columns--single"><section class="news-column" id="news" aria-labelledby="news-heading"><div class="section-heading"><h2 id="news-heading">新闻速览</h2><span lang="en">IN BRIEF</span></div><article class="story" id="event-2" aria-labelledby="event-2-title"><div class="kicker"><span class="tag">产品 · DeepSeek</span></div><h3 id="event-2-title">DeepSeek 搜索接口开始支持图片搜索</h3><div><p>DeepSeek 的搜索接口现已支持以文搜图和以图搜图，也可指定图片区域。文档写图片搜索与文本搜索同价，每千次成功请求 0.75 美元。开发者用现有接口密钥即可调用。</p><p class="caveat">限定：更新日志只写了日期，没有钟点。</p><div class="source"><a href="https://api-docs.deepseek.com/updates/" target="_blank" rel="noopener noreferrer">原文 · DeepSeek 更新日志</a></div><details><summary>详细与核验</summary><p>DeepSeek API 更新日志英文页和中文页都把这条写在 Date: 2026-12-25 或 时间: 2026-12-25 下面。页面没有钟点，也没有 datePublished。入选依据是可见日期。</p><p>更新日志写 Search API 现已支持图片搜索，由 DeepSeek 自研搜索引擎提供。可用文字搜图，也可用查询图找相似图，并可附带文字描述，或只搜索图片中的指定区域。结果包含图片和文字。</p><p>更新日志写图片搜索计费与文本搜索一致。中文页写法相同。</p><p>网页搜索指南写接口是 POST https://api.deepseek.com/v1/tools/search。text_to_image 用文字搜图，image_to_image 用图片搜图。查询图可用 URL 或 base64，解码后最大 32 MiB。支持 JPEG、PNG、GIF 首帧和 WebP。</p><p>指南写文本搜索和图片搜索都按每 1000 次成功请求 0.75 美元计费。只有返回 HTTP 200 且 results 非空才计费。两种搜索共用同一价格和每秒 100 次的账户配额。模型通过服务端工具发起的搜索不计这次接口费，只计模型 token。</p><div class="condition"><strong>适用范围：</strong><ul><li>更新日志只有日期，没有钟点。</li><li>0.75 美元和每秒 100 次写在搜索指南里，没有实测账单。</li><li>查询图最大 32 MiB，边长须在 10 到 8192 像素之间。</li></ul></div><details><summary>展开：背景与补充</summary><ul><li>10 月 17 日的更新日志已经写过开放自研搜索接口。这一条是后来加上的图片搜索。</li></ul></details><div class="source"><a href="https://api-docs.deepseek.com/updates/" target="_blank" rel="noopener noreferrer">DeepSeek 更新日志 · 一手来源 · 已核对</a><a href="https://api-docs.deepseek.com/guides/search" target="_blank" rel="noopener noreferrer">DeepSeek 搜索指南 · 一手来源 · 已核对</a><a href="https://api-docs.deepseek.com/zh-cn/updates/" target="_blank" rel="noopener noreferrer">DeepSeek 中文更新日志 · 一手来源 · 已核对</a></div><p class="source-note">核验说明（DeepSeek 更新日志）：核验说明（DeepSeek 更新日志）：可见日期是 Date: 2026-12-25，没有钟点，也没有 datePublished。图片搜索、以文搜图、以图搜图、可附带文字或指定区域、结果含图片和文字、计费与文本搜索一致，取自这篇。中文更新日志同日同条。</p><p class="source-note">核验说明（DeepSeek 搜索指南）：核验说明（DeepSeek 搜索指南）：接口地址、text_to_image 与 image_to_image、32 MiB、每 1000 次成功请求 0.75 美元、空结果不计费、QPS 100，取自这篇。指南页没有单独的发布时间。</p><p class="source-note">核验说明（DeepSeek 中文更新日志）：核验说明（DeepSeek 中文更新日志）：可见时间是 2026-12-25，没有钟点。以文搜图、以图搜图、指定区域、计费与文本搜索一致，取自这篇。</p></details></div></article></section></div></main>
+    <footer class="paper-footer">
+      <div class="footer-line"><a href="#top">回到报头 ↑</a></div>
+    </footer>
+  </div>
+</body>
+</html>
