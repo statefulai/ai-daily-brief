@@ -1,0 +1,298 @@
+{
+  "schema_version": "1",
+  "edition_id": "2026-12-28",
+  "timezone": "Asia/Shanghai",
+  "cutoff_at": "2026-12-28T08:00:00+08:00",
+  "generated_at": "2026-12-28T08:23:55+08:00",
+  "attempt": 1,
+  "status": "published_candidate",
+  "sources": [
+    {
+      "id": "hackernews",
+      "status": "success",
+      "item_count": 30,
+      "error": null
+    },
+    {
+      "id": "github_trending",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "huggingface",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "hf_papers",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "openai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "anthropic",
+      "status": "success",
+      "item_count": 24,
+      "error": null
+    },
+    {
+      "id": "anthropic_news",
+      "status": "success",
+      "item_count": 27,
+      "error": null
+    },
+    {
+      "id": "google_ai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "huggingface_blog",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "github",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "theverge",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "techcrunch",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "jiqizhixin",
+      "status": "skipped",
+      "item_count": 0,
+      "error": null
+    },
+    {
+      "id": "arxiv_ai",
+      "status": "no_candidates",
+      "item_count": 0,
+      "error": null
+    },
+    {
+      "id": "mistral",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "xai",
+      "status": "success",
+      "item_count": 3,
+      "error": null
+    },
+    {
+      "id": "deepseek",
+      "status": "success",
+      "item_count": 3,
+      "error": null
+    },
+    {
+      "id": "ms_ai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "parliament",
+      "status": "skipped",
+      "item_count": 0,
+      "error": null
+    },
+    {
+      "id": "ruanyf_weekly",
+      "status": "success",
+      "item_count": 20,
+      "error": null
+    },
+    {
+      "id": "reddit",
+      "status": "success",
+      "item_count": 15,
+      "error": null
+    }
+  ],
+  "events": [
+    {
+      "id": "openai-strong-bsd",
+      "placement": "lead",
+      "window": "in_window",
+      "title": "OpenAI 公开完整 BSD 公式证明稿和 Lean 形式化",
+      "kicker": "研究 · OpenAI",
+      "facts": [
+        "GitHub 仓库 openai/math 的拉取请求 #11 创建于 2026-12-27T07:08:38Z，合并于 2026-12-27T07:10:01Z。合并提交是 0364b3e06d1c3b91010358658966a9ae79491f15。提交说明是 Add December 25 mathematics manuscripts and Lean formalizations。入选依据是合并时间落在窗口内。",
+        "拉取请求写这次发布加入八篇手稿及其 Lean 形式化，编为 family 387。主定理给出数域上阿贝尔簇的完整 Birch and Swinnerton-Dyer 公式：在 s=1 处，Hasse-Weil L 函数的零点阶等于 Mordell-Weil 秩，首项泰勒系数等于猜想给出的算术值。",
+        "椭圆曲线主稿 PDF 共 192 页，标题是 The strong Birch and Swinnerton-Dyer conjecture for elliptic curves over Q，作者栏写成 OpenAI。摘要写证明有理数域上每条椭圆曲线的 BSD 首项系数公式。定理 1.1 写出首项系数等于周期、调节子、Tate-Shafarevich 群阶、挠点阶平方和 Tamagawa 数所给出的算术值。",
+        "阿贝尔簇主稿 PDF 共 99 页。README 写对每个数域上的阿贝尔簇，L 函数在 1 处的阶等于秩，首项系数由 BSD 公式给出。全局亚纯延拓和函数方程在一般情形仍未解决。",
+        "仓库 history.md 把这批结果记在 December 25, 2026 下。12 月 19 日那批只给出有理数域上椭圆曲线的秩猜想，并写明一般情形不决定首项系数。2026-12-21 期已报道秩猜想，本期新增的是首项系数公式和更广的阿贝尔簇陈述。",
+        "Lean 说明列出 11 个 Comparator 陈述，包括数域阿贝尔簇强 BSD、有理数域椭圆曲线强 BSD 和椭圆曲线黎曼猜想。Artin 扭转的形式化陈述只给出 s=1 处的零点阶。Kato 原类的对应使用了 Lean 之外的比较结果。"
+      ],
+      "conditions": [
+        "这是 OpenAI 公开的预印本和 Lean 材料，不是期刊已经接受的论文。",
+        "手稿日期写成 December 25, 2026。公开时间以拉取请求合并时间为准。",
+        "页数按本次下载的 PDF 清点，没有复算证明。"
+      ],
+      "background": [
+        "2026-12-21 期写过 OpenAI 称证明有理数域上的 BSD 秩猜想，并写明一般情形下不决定领先系数。"
+      ],
+      "sources": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/openai/math/pull/11",
+          "kind": "primary",
+          "published_at": "2026-12-27T07:10:01Z",
+          "verified": true,
+          "note": "核验说明（GitHub）：拉取请求 #11 创建于 2026-12-27T07:08:38Z，合并于 2026-12-27T07:10:01Z。八篇手稿、family 387、数域阿贝尔簇完整 BSD 公式、椭圆曲线首项系数，取自这篇说明。合并提交是 0364b3e06d1c3b91010358658966a9ae79491f15。"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/openai/math/blob/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026/paper.pdf",
+          "kind": "primary",
+          "published_at": "2026-12-27T07:10:01Z",
+          "verified": true,
+          "note": "核验说明（GitHub PDF）：椭圆曲线主稿 192 页。摘要写证明有理数域上每条椭圆曲线的 BSD 首项系数公式。定理 1.1 给出首项系数公式。PDF 本身没有单独的发布时间，公开时间以同次合并为准。"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/openai/math/blob/main/preprints/The-Birch-and-Swinnerton-Dyer-conjecture-for-abelian-varieties-over-number-fields-December-25-2026/paper.pdf",
+          "kind": "primary",
+          "published_at": "2026-12-27T07:10:01Z",
+          "verified": true,
+          "note": "核验说明（GitHub PDF）：阿贝尔簇主稿 99 页。摘要写证明每个数域上阿贝尔簇的 BSD 猜想。README 写全球亚纯延拓和函数方程在一般情形仍未解决。"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/openai/math/blob/main/history.md",
+          "kind": "primary",
+          "published_at": null,
+          "verified": true,
+          "note": "核验说明（GitHub history.md）：December 25, 2026 条目列出 family 387 的八篇手稿。December 19 条目写明秩结果在一般情形不决定首项系数。history 页没有单独钟点。"
+        }
+      ],
+      "lede": "OpenAI 公开完整 BSD 公式的证明稿。稿件写有理数域上每条椭圆曲线的首项系数等于猜想给出的算术值，数域上的阿贝尔簇也给出同样结论。仓库同时附上 Lean 形式化，数学界尚未完成独立审稿。",
+      "caveat": "手稿日期写成 12 月 25 日，公开合并在窗口内。"
+    },
+    {
+      "id": "google-gemini-crypto-safeguards",
+      "placement": "story",
+      "window": "in_window",
+      "title": "Google 开始限制 Gemini 协助破解常用密码",
+      "kicker": "产品 · Google",
+      "facts": [
+        "Google DeepMind 博文可见日期是 December 27, 2026。datePublished 和 dateModified 都是 2026-12-27T14:50:31.082052+00:00。标题是 Dedicated cryptanalysis safeguards for Gemini。",
+        "博文写，在与防御方广泛讨论并接触美国政府之后，将更新 Generative AI Prohibited Use Policy，更明确禁止用其模型降低广泛使用的密码的安全性。",
+        "博文写已开始在最新 Gemini 模型上部署防护，目前点名 Carbon 和 Neon。防护针对三类用法：破解广泛使用的密码方案、削弱密码所依赖的困难性假设，以及以影响密码的方式缩小计算复杂性类之间的差距。",
+        "博文写防御方仍可用 Gemini 把代码迁到后量子密码，并用密码库加固软件，也可继续做安全审查和防御性安全操作。学术上仍支持密码学和密码分析算法的教学。博文承认可能出现不必要的拒绝，并写会持续改进以减少误伤。",
+        "博文回顾 12 月 2 日 NSA、CISA 和国家网络总监办公室的顾问意见，以及包括 Google 在内的多家公司支持加快迁到后量子加密。TechCrunch 同日转述了同一公告。"
+      ],
+      "conditions": [
+        "博文没有给出误伤比例，也没有写出 Carbon 和 Neon 之外的模型名单。",
+        "禁用政策更新写成 will be updating，防护写成已经开始部署。"
+      ],
+      "background": [],
+      "sources": [
+        {
+          "label": "Google DeepMind",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+          "kind": "primary",
+          "published_at": "2026-12-27T14:50:31.082052+00:00",
+          "verified": true,
+          "note": "核验说明（Google DeepMind）：可见日期是 December 27, 2026。datePublished 和 dateModified 都是 2026-12-27T14:50:31.082052+00:00。政策更新、Carbon 和 Neon、三类限制用法、防御和教学仍可用、可能误伤，取自这篇。"
+        },
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+          "kind": "secondary",
+          "published_at": "2026-12-27T19:32:22+00:00",
+          "verified": true,
+          "note": "核验说明（TechCrunch）：采集记录发布时间是 2026-12-27T19:32:22+00:00。文章转述 Google 为 Gemini 增加防止削弱密码的防护。细节以 DeepMind 博文为准。"
+        }
+      ],
+      "lede": "Google DeepMind 开始给 Gemini 的 Carbon 和 Neon 加防护，限制用模型破解广泛使用的密码方案。公司同时要把禁用政策写得更明确。防御方仍可用它把代码迁到后量子密码。",
+      "caveat": "防护目前点名 Carbon 和 Neon，可能误伤部分请求。"
+    },
+    {
+      "id": "trump-chip-export-no-sign",
+      "placement": "story",
+      "window": "in_window",
+      "title": "特朗普称不签署芯片出口管制法案",
+      "kicker": "政策 · 美国",
+      "facts": [
+        "Truth Social 帖文存档页写出 Original Post Date 是 Sunday, December 27, 2026, 04:26 pm EST，status ID 是 117860386332225859。存档页 JSON-LD 的 datePublished 是 2026-12-27T21:26:13+00:00。原文地址是 https://truthsocial.com/@realDonaldTrump/117860386332225859。核验时原文站点返回拦截页，正文按存档页核对。",
+        "帖文写 I am not going to sign the Export Controls Modernization Act of 2026，理由是该法案没有必要，并严重损害与中国的关系。帖文还写将允许这项立法继续推进，但不会签署。",
+        "帖文写该法案伤害美国农民，并称中国本准备把农产品采购扩大一倍。帖文写现有立法已经提供保护芯片所需的权力，并称关税正推动芯片工厂在美国建设。",
+        "Axios 同日报道，一份以特朗普名义发给国会共和党人的信息警告，限制芯片出口的立法可能引向第三次世界大战，并写中国攻击台湾将变得不可避免。Axios 写周日下午的帖文称不会签署，但没有明确说会否决。",
+        "Congress.gov 上 S.6088 全称是 Export Controls Modernization Act of 2026。最新动作仍写成 12/21/2026 Presented to President。参议院 12 月 20 日一致同意通过，众议院 12 月 21 日 331 对 0 通过。上一公开相关报道写过国会通过，尚未写总统是否签署。"
+      ],
+      "conditions": [
+        "这是总统表示不签署，不是已经否决，也还没有写成法律。",
+        "Truth Social 原文核验时无法直接打开，正文按存档页和多家转述核对。",
+        "Axios 所引白宫致议员信息不是帖文本身。"
+      ],
+      "background": [
+        "2026-12-21 期写过参议院一致同意通过芯片出口管制法案。2026-12-22 期写过众议院 331 票对 0 票通过，当时法案送到总统，还没有成为法律。"
+      ],
+      "sources": [
+        {
+          "label": "Truth Social",
+          "url": "https://truthsocial.com/@realDonaldTrump/117860386332225859",
+          "kind": "primary",
+          "published_at": "2026-12-27T21:26:13+00:00",
+          "verified": true,
+          "note": "核验说明（Truth Social）：原文地址对应 status ID 117860386332225859。核验时原文站点返回拦截页。存档页写出 Original Post Date 是 Sunday, December 27, 2026, 04:26 pm EST，datePublished 是 2026-12-27T21:26:13+00:00。不签署、允许法案继续推进、损害美中关系和农民利益，取自存档正文。"
+        },
+        {
+          "label": "Axios",
+          "url": "https://www.axios.com/2026/12/27/trump-china-taiwan-invasion",
+          "kind": "secondary",
+          "published_at": null,
+          "verified": true,
+          "note": "核验说明（Axios）：文章写白宫致共和党议员的信息警告法案可能引向第三次世界大战，并写周日 Truth Social 帖称不会签署、没有明确说会否决。页面没有给出可核对的钟点。"
+        },
+        {
+          "label": "Congress.gov",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088",
+          "kind": "primary",
+          "published_at": null,
+          "verified": true,
+          "note": "核验说明（Congress.gov）：S.6088 全称 Export Controls Modernization Act of 2026。最新动作仍写成 12/21/2026 Presented to President。页面没有写出签署或否决。"
+        },
+        {
+          "label": "Fox Business",
+          "url": "https://www.foxbusiness.com/politics/trump-says-he-wont-sign-ai-chip-export-bill-cites-damage-farmers-china-ties",
+          "kind": "secondary",
+          "published_at": null,
+          "verified": true,
+          "note": "核验说明（Fox Business）：页面可见时间是 December 27, 2026 4:54pm EST，没有单独的机器可读发布时间。文章转述同一帖文，并回顾周四曾表示会签署。"
+        }
+      ],
+      "lede": "特朗普发帖称不会签署出口管制现代化法案 S.6088，但会让法案继续推进。帖文写该法案没有必要，并会损害美中关系。法案此前已在国会以 331 对 0 通过，目前仍待总统处理。",
+      "caveat": "帖文没有说会否决，法案仍待总统处理。"
+    }
+  ],
+  "contribution_count": 0,
+  "failure": null,
+  "content_hash": "sha256:0c3c58f8b92a4c7ab3f5353a38f1257a1c090ed3f4c0f8cdfd5a9df8fce49632"
+}

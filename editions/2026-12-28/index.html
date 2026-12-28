@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="2026 年 12 月 28 日 AI 日报，含 3 条已策展内容。">
+  <title>AI 日报 · 2026 年 12 月 28 日</title>
+  <style>
+    :root {
+      --desk:#e7e3db; --paper:#faf7f0; --ink:#252621; --body:#45463f;
+      --muted:#65665c; --rule:#c7c2b7; --accent:#91472f; --wash:#f0ebe0;
+      --serif:"Songti SC","STSong","Noto Serif CJK SC","SimSun",serif;
+      --display-latin:"Didot","Bodoni 72","Times New Roman",serif;
+      --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
+    }
+    * { box-sizing:border-box; }
+    html { color-scheme:light; scroll-padding-top:24px; }
+    body { margin:0; color:var(--body); background:var(--desk); font:17px/1.85 var(--sans); -webkit-text-size-adjust:100%; }
+    a { color:var(--accent); text-decoration-thickness:1px; text-underline-offset:4px; }
+    a:hover { color:var(--ink); }
+    a:focus-visible, summary:focus-visible { outline:2px solid var(--accent); outline-offset:4px; }
+    p { margin:0 0 14px; }
+    h1,h2,h3 { color:var(--ink); font-family:var(--serif); font-weight:700; }
+    h1,h2,h3,p,li { overflow-wrap:anywhere; }
+    time { font-variant-numeric:tabular-nums; }
+    .skip-link { position:absolute; top:-80px; left:16px; padding:8px 16px; background:var(--paper); z-index:1; }
+    .skip-link:focus { top:12px; }
+    .paper { width:min(1120px,calc(100% - 64px)); margin:32px auto; padding:28px 48px 20px; background:var(--paper); border:1px solid #b9b4a9; box-shadow:0 8px 36px #2526210b; }
+    .edition { color:var(--muted); font-size:13px; letter-spacing:.03em; }
+    .masthead { padding:20px 0 19px; text-align:center; border-bottom:4px double var(--ink); }
+    .masthead h1 { display:flex; justify-content:center; align-items:center; gap:.18em; margin:0; padding-left:3px; font-size:60px; font-weight:400; line-height:1; }
+    .masthead-latin { position:relative; top:.1em; font-family:var(--display-latin); font-size:1.18em; line-height:1; letter-spacing:.035em; margin-right:-.035em; }
+    .masthead-han { font-family:var(--serif); line-height:1; letter-spacing:.04em; margin-right:-.04em; }
+    .masthead p { margin:10px 0 0; padding-left:.26em; color:var(--muted); font-size:11px; letter-spacing:.26em; }
+    .edition-note { margin:15px 0 0; padding:10px 14px; background:var(--wash); border-left:2px solid var(--accent); color:var(--muted); font-size:13px; line-height:1.8; }
+    .reading-index { display:flex; flex-wrap:wrap; align-items:center; gap:0 20px; padding:8px 0 0; font-size:13px; }
+    .reading-index span { color:var(--muted); font-size:12px; }
+    .reading-index a { display:inline-flex; align-items:center; min-height:44px; color:var(--body); text-decoration:none; }
+    .lead { padding:22px 0 25px; border-bottom:2px solid var(--ink); }
+    .kicker { display:flex; align-items:center; flex-wrap:wrap; gap:8px 12px; margin:0 0 11px; color:var(--muted); font-size:13px; line-height:1.6; }
+    .lead .kicker,.story .kicker,.desk-story .kicker { justify-content:center; }
+    .tag { color:var(--accent); font-weight:600; letter-spacing:.05em; }
+    .lead h2 { margin:0 auto 19px; text-align:center; text-wrap:balance; font-size:34px; line-height:1.45; letter-spacing:-.015em; }
+    .lead-copy { max-width:810px; margin:auto; }
+    .condition { margin:16px 0 13px; padding:1px 0 1px 13px; border-left:2px solid var(--rule); font-size:15px; line-height:1.85; }
+    .condition strong { color:var(--ink); }
+    .condition ul { margin:6px 0 0; padding-left:1.15em; }
+    .condition li + li { margin-top:4px; }
+    .source { display:flex; flex-wrap:wrap; align-items:center; gap:2px 18px; margin:5px 0 0; font-size:13px; line-height:1.6; }
+    .source a { display:inline-flex; align-items:center; min-height:40px; gap:7px; }
+    .source a::after { content:"↗"; font-size:12px; }
+    .source-note { margin:0; color:var(--muted); font-size:12px; }
+    .columns { display:grid; grid-template-columns:minmax(0,1.35fr) minmax(0,1fr); gap:32px; padding-top:27px; }
+    .columns--single { display:block; max-width:810px; margin:auto; }
+    .news-column,.desk-column { min-width:0; }
+    .desk-column { padding-left:32px; border-left:1px solid var(--rule); font-size:16px; }
+    .columns--single .desk-column { padding-left:0; border-left:0; }
+    .section-heading { display:flex; align-items:baseline; justify-content:space-between; gap:12px; margin-bottom:21px; padding-bottom:10px; border-bottom:1px solid var(--ink); }
+    .section-heading h2 { margin:0; font-size:24px; line-height:1.35; }
+    .section-heading span { color:var(--muted); font-size:10px; letter-spacing:.1em; }
+    .story + .story,.desk-story + .desk-story { margin-top:22px; padding-top:23px; border-top:1px dashed var(--rule); }
+    .story h3,.desk-story h3 { margin:0 auto 13px; text-align:center; text-wrap:balance; font-size:23px; line-height:1.5; }
+    details { border-top:1px solid var(--rule); margin:15px 0 4px; font-size:15px; }
+    summary { cursor:pointer; min-height:44px; padding:9px 2px; color:var(--accent); font-size:14px; }
+    details[open] summary { margin-bottom:7px; }
+    details ul { margin:0 0 14px; padding-left:21px; }
+    .paper-footer { margin-top:28px; padding-top:15px; border-top:4px double var(--ink); color:var(--muted); font-size:12px; line-height:1.85; }
+    .footer-line { display:flex; justify-content:flex-end; align-items:center; min-height:44px; font-size:11px; }
+    .footer-line a { display:inline-flex; align-items:center; min-height:44px; font-size:12px; letter-spacing:0; }
+    @media (max-width:820px) {
+      .paper { width:calc(100% - 32px); margin:16px auto; padding:24px 28px 16px; }
+      .columns { gap:24px; } .desk-column { padding-left:24px; } .lead h2 { font-size:32px; }
+    }
+    @media (max-width:680px) {
+      body { background:var(--paper); font-size:16px; }
+      .paper { width:100%; margin:0; padding:19px 22px 10px; border:0; box-shadow:none; }
+      .edition { font-size:11px; }
+      .masthead { padding:23px 0 17px; } .masthead h1 { font-size:45px; }
+      .masthead p { padding-left:.2em; font-size:9px; letter-spacing:.2em; }
+      .edition-note { margin-top:13px; padding:10px 12px; font-size:12px; }
+      .reading-index { gap:0 16px; padding-top:4px; } .reading-index span { width:100%; margin-top:12px; }
+      .lead { padding:20px 0; }
+      .lead .kicker,.story .kicker,.desk-story .kicker { justify-content:flex-start; }
+      .lead h2 { text-align:left; font-size:28px; line-height:1.5; margin-bottom:17px; }
+      .story h3,.desk-story h3 { text-align:left; margin-left:0; margin-right:0; }
+      .condition { font-size:14px; padding-left:11px; }
+      .source { gap:0 16px; } .source a { min-height:44px; }
+      .columns { grid-template-columns:minmax(0,1fr); gap:28px; padding-top:24px; }
+      .desk-column { padding-left:0; border-left:0; }
+      .section-heading { margin-bottom:19px; } .section-heading h2 { font-size:23px; }
+      .story h3,.desk-story h3 { font-size:22px; }
+    }
+    @media print {
+      body { background:white; font-size:12pt; }
+      .paper { width:100%; margin:0; padding:0; border:0; box-shadow:none; }
+      .columns { display:block; } .desk-column { border:0; padding:20px 0 0; }
+      .story,.desk-story { break-inside:avoid; } .skip-link,.footer-line a { display:none; }
+    }
+  </style>
+<style>.caveat{margin:0 0 10px;color:var(--muted);font-size:14px;line-height:1.7}</style></head>
+<body id="top">
+  <a class="skip-link" href="#main">跳到正文</a>
+  <div class="paper">
+    <header>
+      <div class="edition"><time datetime="2026-12-28">2026 年 12 月 28 日</time> · 星期一</div>
+      <div class="masthead"><h1><span class="masthead-latin">AI</span> <span class="masthead-han">日报</span></h1><p lang="en">ARTIFICIAL INTELLIGENCE DAILY</p></div>
+      <p class="edition-note">截至 12 月 28 日 08:00（北京时间）。本期收录 3 条窗口内动态。</p>
+    </header>
+    <nav class="reading-index" aria-label="本期阅读目录"><span>本期阅读</span><a href="#event-1">今日焦点</a><a href="#news">新闻速览</a></nav>
+    <main id="main" tabindex="-1"><article class="lead" id="event-1" aria-labelledby="event-1-title"><div class="kicker"><span class="tag">研究 · OpenAI</span><time datetime="2026-12-27T15:10:01+08:00">12.27 15:10 北京时间</time></div><h2 id="event-1-title">OpenAI 公开完整 BSD 公式证明稿和 Lean 形式化</h2><div class="lead-copy"><p>OpenAI 公开完整 BSD 公式的证明稿。稿件写有理数域上每条椭圆曲线的首项系数等于猜想给出的算术值，数域上的阿贝尔簇也给出同样结论。仓库同时附上 Lean 形式化，数学界尚未完成独立审稿。</p><p class="caveat">限定：手稿日期写成 12 月 25 日，公开合并在窗口内。</p><div class="source"><a href="https://github.com/openai/math/pull/11" target="_blank" rel="noopener noreferrer">原文 · GitHub</a></div><details><summary>详细与核验</summary><p>GitHub 仓库 openai/math 的拉取请求 #11 创建于 2026-12-27T07:08:38Z，合并于 2026-12-27T07:10:01Z。合并提交是 0364b3e06d1c3b91010358658966a9ae79491f15。提交说明是 Add December 25 mathematics manuscripts and Lean formalizations。入选依据是合并时间落在窗口内。</p><p>拉取请求写这次发布加入八篇手稿及其 Lean 形式化，编为 family 387。主定理给出数域上阿贝尔簇的完整 Birch and Swinnerton-Dyer 公式：在 s=1 处，Hasse-Weil L 函数的零点阶等于 Mordell-Weil 秩，首项泰勒系数等于猜想给出的算术值。</p><p>椭圆曲线主稿 PDF 共 192 页，标题是 The strong Birch and Swinnerton-Dyer conjecture for elliptic curves over Q，作者栏写成 OpenAI。摘要写证明有理数域上每条椭圆曲线的 BSD 首项系数公式。定理 1.1 写出首项系数等于周期、调节子、Tate-Shafarevich 群阶、挠点阶平方和 Tamagawa 数所给出的算术值。</p><p>阿贝尔簇主稿 PDF 共 99 页。README 写对每个数域上的阿贝尔簇，L 函数在 1 处的阶等于秩，首项系数由 BSD 公式给出。全局亚纯延拓和函数方程在一般情形仍未解决。</p><p>仓库 history.md 把这批结果记在 December 25, 2026 下。12 月 19 日那批只给出有理数域上椭圆曲线的秩猜想，并写明一般情形不决定首项系数。2026-12-21 期已报道秩猜想，本期新增的是首项系数公式和更广的阿贝尔簇陈述。</p><p>Lean 说明列出 11 个 Comparator 陈述，包括数域阿贝尔簇强 BSD、有理数域椭圆曲线强 BSD 和椭圆曲线黎曼猜想。Artin 扭转的形式化陈述只给出 s=1 处的零点阶。Kato 原类的对应使用了 Lean 之外的比较结果。</p><div class="condition"><strong>适用范围：</strong><ul><li>这是 OpenAI 公开的预印本和 Lean 材料，不是期刊已经接受的论文。</li><li>手稿日期写成 December 25, 2026。公开时间以拉取请求合并时间为准。</li><li>页数按本次下载的 PDF 清点，没有复算证明。</li></ul></div><details><summary>展开：背景与补充</summary><ul><li>2026-12-21 期写过 OpenAI 称证明有理数域上的 BSD 秩猜想，并写明一般情形下不决定领先系数。</li></ul></details><div class="source"><a href="https://github.com/openai/math/pull/11" target="_blank" rel="noopener noreferrer">GitHub · 一手来源 · 已核对</a><a href="https://github.com/openai/math/blob/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026/paper.pdf" target="_blank" rel="noopener noreferrer">GitHub · 一手来源 · 已核对</a><a href="https://github.com/openai/math/blob/main/preprints/The-Birch-and-Swinnerton-Dyer-conjecture-for-abelian-varieties-over-number-fields-December-25-2026/paper.pdf" target="_blank" rel="noopener noreferrer">GitHub · 一手来源 · 已核对</a><a href="https://github.com/openai/math/blob/main/history.md" target="_blank" rel="noopener noreferrer">GitHub · 一手来源 · 已核对</a></div><p class="source-note">核验说明（GitHub）：核验说明（GitHub）：拉取请求 #11 创建于 2026-12-27T07:08:38Z，合并于 2026-12-27T07:10:01Z。八篇手稿、family 387、数域阿贝尔簇完整 BSD 公式、椭圆曲线首项系数，取自这篇说明。合并提交是 0364b3e06d1c3b91010358658966a9ae79491f15。</p><p class="source-note">核验说明（GitHub）：核验说明（GitHub PDF）：椭圆曲线主稿 192 页。摘要写证明有理数域上每条椭圆曲线的 BSD 首项系数公式。定理 1.1 给出首项系数公式。PDF 本身没有单独的发布时间，公开时间以同次合并为准。</p><p class="source-note">核验说明（GitHub）：核验说明（GitHub PDF）：阿贝尔簇主稿 99 页。摘要写证明每个数域上阿贝尔簇的 BSD 猜想。README 写全球亚纯延拓和函数方程在一般情形仍未解决。</p><p class="source-note">核验说明（GitHub）：核验说明（GitHub history.md）：December 25, 2026 条目列出 family 387 的八篇手稿。December 19 条目写明秩结果在一般情形不决定首项系数。history 页没有单独钟点。</p></details></div></article><div class="columns columns--single"><section class="news-column" id="news" aria-labelledby="news-heading"><div class="section-heading"><h2 id="news-heading">新闻速览</h2><span lang="en">IN BRIEF</span></div><article class="story" id="event-2" aria-labelledby="event-2-title"><div class="kicker"><span class="tag">产品 · Google</span><time datetime="2026-12-27T22:50:31.082052+08:00">12.27 22:50 北京时间</time></div><h3 id="event-2-title">Google 开始限制 Gemini 协助破解常用密码</h3><div><p>Google DeepMind 开始给 Gemini 的 Carbon 和 Neon 加防护，限制用模型破解广泛使用的密码方案。公司同时要把禁用政策写得更明确。防御方仍可用它把代码迁到后量子密码。</p><p class="caveat">限定：防护目前点名 Carbon 和 Neon，可能误伤部分请求。</p><div class="source"><a href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/" target="_blank" rel="noopener noreferrer">原文 · Google DeepMind</a></div><details><summary>详细与核验</summary><p>Google DeepMind 博文可见日期是 December 27, 2026。datePublished 和 dateModified 都是 2026-12-27T14:50:31.082052+00:00。标题是 Dedicated cryptanalysis safeguards for Gemini。</p><p>博文写，在与防御方广泛讨论并接触美国政府之后，将更新 Generative AI Prohibited Use Policy，更明确禁止用其模型降低广泛使用的密码的安全性。</p><p>博文写已开始在最新 Gemini 模型上部署防护，目前点名 Carbon 和 Neon。防护针对三类用法：破解广泛使用的密码方案、削弱密码所依赖的困难性假设，以及以影响密码的方式缩小计算复杂性类之间的差距。</p><p>博文写防御方仍可用 Gemini 把代码迁到后量子密码，并用密码库加固软件，也可继续做安全审查和防御性安全操作。学术上仍支持密码学和密码分析算法的教学。博文承认可能出现不必要的拒绝，并写会持续改进以减少误伤。</p><p>博文回顾 12 月 2 日 NSA、CISA 和国家网络总监办公室的顾问意见，以及包括 Google 在内的多家公司支持加快迁到后量子加密。TechCrunch 同日转述了同一公告。</p><div class="condition"><strong>适用范围：</strong><ul><li>博文没有给出误伤比例，也没有写出 Carbon 和 Neon 之外的模型名单。</li><li>禁用政策更新写成 will be updating，防护写成已经开始部署。</li></ul></div><div class="source"><a href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/" target="_blank" rel="noopener noreferrer">Google DeepMind · 一手来源 · 已核对</a><a href="https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/" target="_blank" rel="noopener noreferrer">TechCrunch · 补充来源 · 已核对</a></div><p class="source-note">核验说明（Google DeepMind）：核验说明（Google DeepMind）：可见日期是 December 27, 2026。datePublished 和 dateModified 都是 2026-12-27T14:50:31.082052+00:00。政策更新、Carbon 和 Neon、三类限制用法、防御和教学仍可用、可能误伤，取自这篇。</p><p class="source-note">核验说明（TechCrunch）：核验说明（TechCrunch）：采集记录发布时间是 2026-12-27T19:32:22+00:00。文章转述 Google 为 Gemini 增加防止削弱密码的防护。细节以 DeepMind 博文为准。</p></details></div></article><article class="story" id="event-3" aria-labelledby="event-3-title"><div class="kicker"><span class="tag">政策 · 美国</span><time datetime="2026-12-28T05:26:13+08:00">12.28 05:26 北京时间</time></div><h3 id="event-3-title">特朗普称不签署芯片出口管制法案</h3><div><p>特朗普发帖称不会签署出口管制现代化法案 S.6088，但会让法案继续推进。帖文写该法案没有必要，并会损害美中关系。法案此前已在国会以 331 对 0 通过，目前仍待总统处理。</p><p class="caveat">限定：帖文没有说会否决，法案仍待总统处理。</p><div class="source"><a href="https://truthsocial.com/@realDonaldTrump/117860386332225859" target="_blank" rel="noopener noreferrer">原文 · Truth Social</a></div><details><summary>详细与核验</summary><p>Truth Social 帖文存档页写出 Original Post Date 是 Sunday, December 27, 2026, 04:26 pm EST，status ID 是 117860386332225859。存档页 JSON-LD 的 datePublished 是 2026-12-27T21:26:13+00:00。原文地址是 https://truthsocial.com/@realDonaldTrump/117860386332225859。核验时原文站点返回拦截页，正文按存档页核对。</p><p>帖文写 I am not going to sign the Export Controls Modernization Act of 2026，理由是该法案没有必要，并严重损害与中国的关系。帖文还写将允许这项立法继续推进，但不会签署。</p><p>帖文写该法案伤害美国农民，并称中国本准备把农产品采购扩大一倍。帖文写现有立法已经提供保护芯片所需的权力，并称关税正推动芯片工厂在美国建设。</p><p>Axios 同日报道，一份以特朗普名义发给国会共和党人的信息警告，限制芯片出口的立法可能引向第三次世界大战，并写中国攻击台湾将变得不可避免。Axios 写周日下午的帖文称不会签署，但没有明确说会否决。</p><p>Congress.gov 上 S.6088 全称是 Export Controls Modernization Act of 2026。最新动作仍写成 12/21/2026 Presented to President。参议院 12 月 20 日一致同意通过，众议院 12 月 21 日 331 对 0 通过。上一公开相关报道写过国会通过，尚未写总统是否签署。</p><div class="condition"><strong>适用范围：</strong><ul><li>这是总统表示不签署，不是已经否决，也还没有写成法律。</li><li>Truth Social 原文核验时无法直接打开，正文按存档页和多家转述核对。</li><li>Axios 所引白宫致议员信息不是帖文本身。</li></ul></div><details><summary>展开：背景与补充</summary><ul><li>2026-12-21 期写过参议院一致同意通过芯片出口管制法案。2026-12-22 期写过众议院 331 票对 0 票通过，当时法案送到总统，还没有成为法律。</li></ul></details><div class="source"><a href="https://truthsocial.com/@realDonaldTrump/117860386332225859" target="_blank" rel="noopener noreferrer">Truth Social · 一手来源 · 已核对</a><a href="https://www.axios.com/2026/12/27/trump-china-taiwan-invasion" target="_blank" rel="noopener noreferrer">Axios · 补充来源 · 已核对</a><a href="https://www.congress.gov/bill/119th-congress/senate-bill/6088" target="_blank" rel="noopener noreferrer">Congress.gov · 一手来源 · 已核对</a><a href="https://www.foxbusiness.com/politics/trump-says-he-wont-sign-ai-chip-export-bill-cites-damage-farmers-china-ties" target="_blank" rel="noopener noreferrer">Fox Business · 补充来源 · 已核对</a></div><p class="source-note">核验说明（Truth Social）：核验说明（Truth Social）：原文地址对应 status ID 117860386332225859。核验时原文站点返回拦截页。存档页写出 Original Post Date 是 Sunday, December 27, 2026, 04:26 pm EST，datePublished 是 2026-12-27T21:26:13+00:00。不签署、允许法案继续推进、损害美中关系和农民利益，取自存档正文。</p><p class="source-note">核验说明（Axios）：核验说明（Axios）：文章写白宫致共和党议员的信息警告法案可能引向第三次世界大战，并写周日 Truth Social 帖称不会签署、没有明确说会否决。页面没有给出可核对的钟点。</p><p class="source-note">核验说明（Congress.gov）：核验说明（Congress.gov）：S.6088 全称 Export Controls Modernization Act of 2026。最新动作仍写成 12/21/2026 Presented to President。页面没有写出签署或否决。</p><p class="source-note">核验说明（Fox Business）：核验说明（Fox Business）：页面可见时间是 December 27, 2026 4:54pm EST，没有单独的机器可读发布时间。文章转述同一帖文，并回顾周四曾表示会签署。</p></details></div></article></section></div></main>
+    <footer class="paper-footer">
+      <div class="footer-line"><a href="#top">回到报头 ↑</a></div>
+    </footer>
+  </div>
+</body>
+</html>
