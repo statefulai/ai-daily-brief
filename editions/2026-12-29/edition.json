@@ -1,0 +1,211 @@
+{
+  "schema_version": "1",
+  "edition_id": "2026-12-29",
+  "timezone": "Asia/Shanghai",
+  "cutoff_at": "2026-12-29T08:00:00+08:00",
+  "generated_at": "2026-12-29T08:29:14+08:00",
+  "attempt": 1,
+  "status": "published_candidate",
+  "sources": [
+    {
+      "id": "hackernews",
+      "status": "success",
+      "item_count": 30,
+      "error": null
+    },
+    {
+      "id": "github_trending",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "huggingface",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "hf_papers",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "openai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "anthropic",
+      "status": "success",
+      "item_count": 24,
+      "error": null
+    },
+    {
+      "id": "anthropic_news",
+      "status": "success",
+      "item_count": 27,
+      "error": null
+    },
+    {
+      "id": "google_ai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "huggingface_blog",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "github",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "theverge",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "techcrunch",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "jiqizhixin",
+      "status": "skipped",
+      "item_count": 0,
+      "error": null
+    },
+    {
+      "id": "arxiv_ai",
+      "status": "no_candidates",
+      "item_count": 0,
+      "error": null
+    },
+    {
+      "id": "mistral",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "xai",
+      "status": "success",
+      "item_count": 3,
+      "error": null
+    },
+    {
+      "id": "deepseek",
+      "status": "success",
+      "item_count": 3,
+      "error": null
+    },
+    {
+      "id": "ms_ai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "parliament",
+      "status": "skipped",
+      "item_count": 0,
+      "error": null
+    },
+    {
+      "id": "ruanyf_weekly",
+      "status": "success",
+      "item_count": 20,
+      "error": null
+    },
+    {
+      "id": "reddit",
+      "status": "success",
+      "item_count": 15,
+      "error": null
+    }
+  ],
+  "events": [
+    {
+      "id": "claude-desktop-umber-finch-removed",
+      "placement": "lead",
+      "window": "in_window",
+      "title": "Claude Desktop 新安装包不再包含 Umber Finch 设备检查模块",
+      "kicker": "产品 · Anthropic",
+      "facts": [
+        "Claude Desktop 更新日志把 v20.3155.2 写在 2026-12-28 下面。页面 JSON-LD 的 dateModified 是 2026-12-28T17:35:12.530Z。说明写这是 20.3155.1 的更新，20.3155.1 的说明同样适用，并写同捆 Claude Code 2.1.358。更新说明没有提到 Umber Finch，也没有提到设备检查。",
+        "官方 Windows x64 安装包的 HTTP last-modified 是 Mon, 28 Dec 2026 03:03:31 GMT，大小 283837600 字节。下载后的 SHA-256 是 fd408f79ae6d99b78b8c94f72dae60e0659f48206fd4bb484dba632a8642b689。解开内嵌的 AnthropicClaude-20.3155.2-full.nupkg 后，131 个文件路径中没有 umber 或 finch，resources 目录下也没有 umber-finch.bin。nupkg 的 SHA-256 是 4fbb8721cbdf2ee3e05b87f328a7b0d20fb38cb6cf547e14127f8648a5ac4965。",
+        "同一 Windows 包里，app.asar 大小 155520904 字节，SHA-256 是 3e17e6e6e17383b36331dfbb7bee29ac28909b12e7c70a70be85f55a39d1df12。umber-finch、umberFinch、UmberFinch、sendUmberFinch、umberFinchAsk、device_check_token 和 4002574122 的出现次数都是 0。device_check_unavailable 出现 1 次。ion-dist.asar 大小 186141369 字节，SHA-256 是 89566774c8b0ef89cde2a8d37f8e95672ce6ef09e20ee206eac4c4ac82968024，umber-finch 相关标识出现 0 次，device_check_token 出现 1 次。",
+        "官方 macOS arm64 安装包的 HTTP last-modified 是 Mon, 28 Dec 2026 03:03:25 GMT，大小 279048383 字节。核验时没有解开这份 DMG。",
+        "LiteLoaderCC 的调查仓库创建于 2026-12-26T13:27:21Z。2026-12-28T12:43:49Z 的提交写入 macOS 复核，2026-12-28T12:53:00Z 的提交补上 Windows x64 复核。evidence/umber-finch/20.3155.2/verification.json 写 verifiedOn 是 2026-12-28，result 是 umber-finch removed，并记录了与这次 Windows 核对相同的安装包大小和 asar 哈希。",
+        "该报告此前写 Windows 20.3155.1 含 resources/umber-finch.bin，大小 255597 字节。离线测试写出 153 次本地系统查询和 136 个字段，覆盖硬件标识、TPM、安全软件、监听端口、用户名和键鼠次数等。报告写这些数字说明组件能问什么，不代表某台真实机器上传了什么。一次真实抓包里服务器点名了 26 项。",
+        "Addy Osmani 在 X 上的帖文时间写成 Dec 27, 2026 · 7:55 PM UTC。帖文写这是部分 Claude Desktop 账号上的测试，用来查找账号农场和倒卖 Claude 访问的人，没有读取聊天，测试已经关掉。该帖时间早于本期窗口，这里只作背景。",
+        "anthropics/claude-code 议题 #121066 创建于 2026-12-28T12:19:04Z，要求公布采集范围、测试账号数量、保留期限和用户控制。核验时议题仍是 open，页面上没有 Anthropic 的正式答复。"
+      ],
+      "conditions": [
+        "官方更新说明没有写这次移除，也没有写移除原因。",
+        "工程师此前称这是部分账号上的测试，并且已经关掉。测试账号数量仍未公布。",
+        "153 次查询和 136 个字段来自离线测试，不是某台用户电脑的实际上传清单。"
+      ],
+      "background": [
+        "调查报告在 12 月 26 日公开。工程师确认测试的帖文时间是 12 月 27 日。上一公开期没有写这件事。本期新增的是 12 月 28 日的 20.3155.2 安装包，以及对官方 Windows 包的核对。"
+      ],
+      "sources": [
+        {
+          "label": "Claude Desktop 更新日志",
+          "url": "https://claude.com/docs/cowork/changelog",
+          "kind": "primary",
+          "published_at": "2026-12-28T17:35:12.530Z",
+          "verified": true,
+          "note": "核验说明（Claude Desktop 更新日志）：v20.3155.2 写在 2026-12-28 下面。dateModified 是 2026-12-28T17:35:12.530Z。说明写这是 20.3155.1 的更新，同捆 Claude Code 2.1.358。页面没有写 Umber Finch 或设备检查。更新日志只有日期，钟点取自页面修改时间。"
+        },
+        {
+          "label": "Claude 下载",
+          "url": "https://downloads.claude.ai/releases/win32/x64/20.3155.2/Claude-1847149e60d3b83cb48e04053a2fc80581d4eea5.exe",
+          "kind": "primary",
+          "published_at": "2026-12-28T03:03:31Z",
+          "verified": true,
+          "note": "核验说明（Claude 下载）：Windows x64 安装包 last-modified 是 Mon, 28 Dec 2026 03:03:31 GMT，大小 283837600 字节，SHA-256 是 fd408f79ae6d99b78b8c94f72dae60e0659f48206fd4bb484dba632a8642b689。解开 nupkg 后没有 umber-finch.bin，app.asar 中 umber-finch 相关标识为 0。macOS arm64 安装包 last-modified 是 Mon, 28 Dec 2026 03:03:25 GMT，大小 279048383 字节，核验时没有解开这份 DMG。"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/LiteLoaderCC/claude-risk-control-report",
+          "kind": "primary",
+          "published_at": "2026-12-28T12:53:00Z",
+          "verified": true,
+          "note": "核验说明（GitHub）：仓库创建于 2026-12-26T13:27:21Z。Windows 复核提交时间是 2026-12-28T12:53:00Z。verification.json 写 verifiedOn 是 2026-12-28，result 是 umber-finch removed。报告写 20.3155.1 含 umber-finch.bin。离线测试的 153 次查询和 136 个字段取自这篇，报告写明那不是真实上传清单。"
+        },
+        {
+          "label": "X",
+          "url": "https://x.com/addyosmani/status/2137276318526148657",
+          "kind": "primary",
+          "published_at": "2026-12-27T19:55:00Z",
+          "verified": true,
+          "note": "核验说明（X）：核验时原文站点无法直接打开。镜像页写出帖文时间 Dec 27, 2026 · 7:55 PM UTC。测试、部分账号、查找倒卖访问、没有读取聊天、测试已关掉，取自这篇。该时间早于本期窗口。"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/anthropics/claude-code/issues/121066",
+          "kind": "secondary",
+          "published_at": "2026-12-28T12:19:04Z",
+          "verified": true,
+          "note": "核验说明（GitHub）：议题 #121066 创建于 2026-12-28T12:19:04Z，要求公布采集范围、测试规模和保留期限。核验时仍是 open，没有 Anthropic 正式答复。"
+        }
+      ],
+      "lede": "Claude Desktop 发布 20.3155.2。官方 Windows 安装包里已没有 Umber Finch 设备检查模块。更新说明只写这是 20.3155.1 的更新。工程师此前称这是部分账号上的测试，用来查找倒卖访问的人，没有读取聊天。",
+      "caveat": "官方说明没写移除原因，测试账号数量仍未公布。"
+    }
+  ],
+  "contribution_count": 0,
+  "failure": null,
+  "content_hash": "sha256:3db9458b027c34b4acb545b75895e5e1e5daf3f9e6921fa596662f48635fe118"
+}
