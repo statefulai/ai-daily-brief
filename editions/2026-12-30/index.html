@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="2026 年 12 月 30 日 AI 日报，含 5 条已策展内容。">
+  <title>AI 日报 · 2026 年 12 月 30 日</title>
+  <style>
+    :root {
+      --desk:#e7e3db; --paper:#faf7f0; --ink:#252621; --body:#45463f;
+      --muted:#65665c; --rule:#c7c2b7; --accent:#91472f; --wash:#f0ebe0;
+      --serif:"Songti SC","STSong","Noto Serif CJK SC","SimSun",serif;
+      --display-latin:"Didot","Bodoni 72","Times New Roman",serif;
+      --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
+    }
+    * { box-sizing:border-box; }
+    html { color-scheme:light; scroll-padding-top:24px; }
+    body { margin:0; color:var(--body); background:var(--desk); font:17px/1.85 var(--sans); -webkit-text-size-adjust:100%; }
+    a { color:var(--accent); text-decoration-thickness:1px; text-underline-offset:4px; }
+    a:hover { color:var(--ink); }
+    a:focus-visible, summary:focus-visible { outline:2px solid var(--accent); outline-offset:4px; }
+    p { margin:0 0 14px; }
+    h1,h2,h3 { color:var(--ink); font-family:var(--serif); font-weight:700; }
+    h1,h2,h3,p,li { overflow-wrap:anywhere; }
+    time { font-variant-numeric:tabular-nums; }
+    .skip-link { position:absolute; top:-80px; left:16px; padding:8px 16px; background:var(--paper); z-index:1; }
+    .skip-link:focus { top:12px; }
+    .paper { width:min(1120px,calc(100% - 64px)); margin:32px auto; padding:28px 48px 20px; background:var(--paper); border:1px solid #b9b4a9; box-shadow:0 8px 36px #2526210b; }
+    .edition { color:var(--muted); font-size:13px; letter-spacing:.03em; }
+    .masthead { padding:20px 0 19px; text-align:center; border-bottom:4px double var(--ink); }
+    .masthead h1 { display:flex; justify-content:center; align-items:center; gap:.18em; margin:0; padding-left:3px; font-size:60px; font-weight:400; line-height:1; }
+    .masthead-latin { position:relative; top:.1em; font-family:var(--display-latin); font-size:1.18em; line-height:1; letter-spacing:.035em; margin-right:-.035em; }
+    .masthead-han { font-family:var(--serif); line-height:1; letter-spacing:.04em; margin-right:-.04em; }
+    .masthead p { margin:10px 0 0; padding-left:.26em; color:var(--muted); font-size:11px; letter-spacing:.26em; }
+    .edition-note { margin:15px 0 0; padding:10px 14px; background:var(--wash); border-left:2px solid var(--accent); color:var(--muted); font-size:13px; line-height:1.8; }
+    .reading-index { display:flex; flex-wrap:wrap; align-items:center; gap:0 20px; padding:8px 0 0; font-size:13px; }
+    .reading-index span { color:var(--muted); font-size:12px; }
+    .reading-index a { display:inline-flex; align-items:center; min-height:44px; color:var(--body); text-decoration:none; }
+    .lead { padding:22px 0 25px; border-bottom:2px solid var(--ink); }
+    .kicker { display:flex; align-items:center; flex-wrap:wrap; gap:8px 12px; margin:0 0 11px; color:var(--muted); font-size:13px; line-height:1.6; }
+    .lead .kicker,.story .kicker,.desk-story .kicker { justify-content:center; }
+    .tag { color:var(--accent); font-weight:600; letter-spacing:.05em; }
+    .lead h2 { margin:0 auto 19px; text-align:center; text-wrap:balance; font-size:34px; line-height:1.45; letter-spacing:-.015em; }
+    .lead-copy { max-width:810px; margin:auto; }
+    .condition { margin:16px 0 13px; padding:1px 0 1px 13px; border-left:2px solid var(--rule); font-size:15px; line-height:1.85; }
+    .condition strong { color:var(--ink); }
+    .condition ul { margin:6px 0 0; padding-left:1.15em; }
+    .condition li + li { margin-top:4px; }
+    .source { display:flex; flex-wrap:wrap; align-items:center; gap:2px 18px; margin:5px 0 0; font-size:13px; line-height:1.6; }
+    .source a { display:inline-flex; align-items:center; min-height:40px; gap:7px; }
+    .source a::after { content:"↗"; font-size:12px; }
+    .source-note { margin:0; color:var(--muted); font-size:12px; }
+    .columns { display:grid; grid-template-columns:minmax(0,1.35fr) minmax(0,1fr); gap:32px; padding-top:27px; }
+    .columns--single { display:block; max-width:810px; margin:auto; }
+    .news-column,.desk-column { min-width:0; }
+    .desk-column { padding-left:32px; border-left:1px solid var(--rule); font-size:16px; }
+    .columns--single .desk-column { padding-left:0; border-left:0; }
+    .section-heading { display:flex; align-items:baseline; justify-content:space-between; gap:12px; margin-bottom:21px; padding-bottom:10px; border-bottom:1px solid var(--ink); }
+    .section-heading h2 { margin:0; font-size:24px; line-height:1.35; }
+    .section-heading span { color:var(--muted); font-size:10px; letter-spacing:.1em; }
+    .story + .story,.desk-story + .desk-story { margin-top:22px; padding-top:23px; border-top:1px dashed var(--rule); }
+    .story h3,.desk-story h3 { margin:0 auto 13px; text-align:center; text-wrap:balance; font-size:23px; line-height:1.5; }
+    details { border-top:1px solid var(--rule); margin:15px 0 4px; font-size:15px; }
+    summary { cursor:pointer; min-height:44px; padding:9px 2px; color:var(--accent); font-size:14px; }
+    details[open] summary { margin-bottom:7px; }
+    details ul { margin:0 0 14px; padding-left:21px; }
+    .paper-footer { margin-top:28px; padding-top:15px; border-top:4px double var(--ink); color:var(--muted); font-size:12px; line-height:1.85; }
+    .footer-line { display:flex; justify-content:flex-end; align-items:center; min-height:44px; font-size:11px; }
+    .footer-line a { display:inline-flex; align-items:center; min-height:44px; font-size:12px; letter-spacing:0; }
+    @media (max-width:820px) {
+      .paper { width:calc(100% - 32px); margin:16px auto; padding:24px 28px 16px; }
+      .columns { gap:24px; } .desk-column { padding-left:24px; } .lead h2 { font-size:32px; }
+    }
+    @media (max-width:680px) {
+      body { background:var(--paper); font-size:16px; }
+      .paper { width:100%; margin:0; padding:19px 22px 10px; border:0; box-shadow:none; }
+      .edition { font-size:11px; }
+      .masthead { padding:23px 0 17px; } .masthead h1 { font-size:45px; }
+      .masthead p { padding-left:.2em; font-size:9px; letter-spacing:.2em; }
+      .edition-note { margin-top:13px; padding:10px 12px; font-size:12px; }
+      .reading-index { gap:0 16px; padding-top:4px; } .reading-index span { width:100%; margin-top:12px; }
+      .lead { padding:20px 0; }
+      .lead .kicker,.story .kicker,.desk-story .kicker { justify-content:flex-start; }
+      .lead h2 { text-align:left; font-size:28px; line-height:1.5; margin-bottom:17px; }
+      .story h3,.desk-story h3 { text-align:left; margin-left:0; margin-right:0; }
+      .condition { font-size:14px; padding-left:11px; }
+      .source { gap:0 16px; } .source a { min-height:44px; }
+      .columns { grid-template-columns:minmax(0,1fr); gap:28px; padding-top:24px; }
+      .desk-column { padding-left:0; border-left:0; }
+      .section-heading { margin-bottom:19px; } .section-heading h2 { font-size:23px; }
+      .story h3,.desk-story h3 { font-size:22px; }
+    }
+    @media print {
+      body { background:white; font-size:12pt; }
+      .paper { width:100%; margin:0; padding:0; border:0; box-shadow:none; }
+      .columns { display:block; } .desk-column { border:0; padding:20px 0 0; }
+      .story,.desk-story { break-inside:avoid; } .skip-link,.footer-line a { display:none; }
+    }
+  </style>
+<style>.caveat{margin:0 0 10px;color:var(--muted);font-size:14px;line-height:1.7}</style></head>
+<body id="top">
+  <a class="skip-link" href="#main">跳到正文</a>
+  <div class="paper">
+    <header>
+      <div class="edition"><time datetime="2026-12-30">2026 年 12 月 30 日</time> · 星期三</div>
+      <div class="masthead"><h1><span class="masthead-latin">AI</span> <span class="masthead-han">日报</span></h1><p lang="en">ARTIFICIAL INTELLIGENCE DAILY</p></div>
+      <p class="edition-note">截至 12 月 30 日 08:00（北京时间）。本期收录 5 条窗口内动态。</p>
+    </header>
+    <nav class="reading-index" aria-label="本期阅读目录"><span>本期阅读</span><a href="#event-1">今日焦点</a><a href="#news">新闻速览</a></nav>
+    <main id="main" tabindex="-1"><article class="lead" id="event-1" aria-labelledby="event-1-title"><div class="kicker"><span class="tag">安全 · Google</span><time datetime="2026-12-29T22:00:00+08:00">12.29 22:00 北京时间</time></div><h2 id="event-1-title">谷歌称测试环境遭入侵，Gemini 4 Hydrogen 和 Carbon 代码被复制</h2><div class="lead-copy"><p>谷歌安全博客写，12月24日和25日，独立测试环境遭入侵。攻击者利用员工凭证相关漏洞，复制了Gemini 4 Hydrogen和Carbon的代码。谷歌称已切断访问，未见模型被改，也未见客户或训练数据被取走。</p><p class="caveat">限定：入侵发生在12月24日和25日，公开说明在窗口内。</p><div class="source"><a href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/" target="_blank" rel="noopener noreferrer">原文 · Google</a></div><details><summary>详细与核验</summary><p>Google 安全博客可见日期是 Dec 29, 2026。JSON-LD 的 datePublished 是 2026-12-29T14:00:00+00:00，dateModified 是 2026-12-29T14:12:48.739206+00:00。标题是 Unauthorized exfiltration from a testing environment。作者栏写成 Heather Adkins 和 Chris Betz。</p><p>博文写，2026 年 12 月 24 日和 25 日，Google 托管 Gemini 模型的独立云测试环境遭到网络入侵。攻击者利用涉及员工凭证的漏洞，取得两个已广泛提供的模型版本的代码副本，即 Gemini 4 Hydrogen 和 Gemini 4 Carbon。</p><p>博文写安全团队已切断攻击者对该测试环境的访问。文中写没有迹象表明模型被篡改、有内鬼参与，或客户数据、用户数据、训练数据被未授权访问。</p><p>博文写没有迹象表明攻击者访问了其他模型，包括尚未发布的下一代产品。产品和运营继续正常运行。Google 写正在与执法部门调查并识别攻击者。</p><p>Hacker News 条目 Unauthorized exfiltration from a testing environment 发布时间是 2026-12-29T14:16:35+00:00，链接指向这篇 Google 博文。LocalLLaMA 帖发布时间是 2026-12-29T18:16:18.867600Z，标题写 Google 圣诞期间遭入侵、Gemini Carbon 与 Hydrogen 代码被盗，链接指向 9to5Google 转述。</p><div class="condition"><strong>适用范围：</strong><ul><li>入侵发生在 12 月 24 日和 25 日。入选依据是 12 月 29 日的官方说明。</li><li>被复制的是测试环境中的模型代码，不是权重文件清单。博文没有给出代码规模。</li><li>没有模型被篡改、没有客户或训练数据被访问，都是 Google 自己的说法。</li></ul></div><div class="source"><a href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/" target="_blank" rel="noopener noreferrer">Google · 一手来源 · 已核对</a><a href="https://news.ycombinator.com/item?id=51104011" target="_blank" rel="noopener noreferrer">Hacker News · 补充来源 · 已核对</a><a href="https://sh.itjust.works/post/72326565" target="_blank" rel="noopener noreferrer">LocalLLaMA · 补充来源 · 已核对</a></div><p class="source-note">核验说明（Google）：核验说明（Google）：可见日期是 Dec 29, 2026。datePublished 是 2026-12-29T14:00:00+00:00，dateModified 是 2026-12-29T14:12:48.739206+00:00。12 月 24 日和 25 日入侵、员工凭证漏洞、Hydrogen 和 Carbon 代码副本、已切断访问、未见模型篡改和客户或训练数据被访问，取自这篇。</p><p class="source-note">核验说明（Hacker News）：核验说明（Hacker News）：条目 51104011 发布时间是 2026-12-29T14:16:35Z，标题是 Unauthorized exfiltration from a testing environment，链接指向 Google 博文。细节以 Google 博文为准。</p><p class="source-note">核验说明（LocalLLaMA）：核验说明（LocalLLaMA）：帖发布时间是 2026-12-29T18:16:18.867600Z。标题写 Gemini Carbon 与 Hydrogen 代码被盗，链接指向 9to5Google。事实以 Google 博文为准。</p></details></div></article><div class="columns columns--single"><section class="news-column" id="news" aria-labelledby="news-heading"><div class="section-heading"><h2 id="news-heading">新闻速览</h2><span lang="en">IN BRIEF</span></div><article class="story" id="event-2" aria-labelledby="event-2-title"><div class="kicker"><span class="tag">产品 · Anthropic</span><time datetime="2026-12-29T08:52:55+08:00">12.29 08:52 北京时间</time></div><h3 id="event-2-title">Anthropic 说明 Claude Desktop 反欺诈测试范围，并称正在删除数据</h3><div><p>Anthropic在帮助中心写，Claude Desktop反欺诈测试覆盖不到一成Free、Pro、Max和Ultra账号，时间是12月15日至27日。公司称没有读取聊天，正在删除已收集数据。稳定版更新到20.3155.2可去掉残留代码。</p><p class="caveat">限定：上一期已写安装包移除模块，本期新增官方说明。</p><div class="source"><a href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude" target="_blank" rel="noopener noreferrer">原文 · Claude Help Center</a></div><details><summary>详细与核验</summary><p>Claude Help Center 文章 Removing a fraud prevention test from Claude 的 dateModified 是 2026-12-29T00:52:55Z，可见日期是 December 29, 2026。页面写 Updated today。</p><p>文章写这次测试覆盖不到 10% 的 Free、Pro、Max 和 Ultra 账号，没有在 Team、Enterprise、API 账号或终端里的 Claude Code 上运行。测试在 Claude Desktop 上从 12 月 15 日持续到 27 日。</p><p>文章写测试没有读取聊天、文档或用户输入的内容。列出的采集项包括哈希后的机器标识、硬件序列号、TPM 公钥、处理器、内存、显卡、磁盘型号、系统版本、磁盘加密、杀毒状态、是否使用 VPN 或代理、时区、语言、国家，以及设备是否被远程访问或由单位管理。</p><p>文章写测试已对所有用户关闭，正在删除采集数据，法律要求保留的除外。去掉残留代码需要更新 Claude Desktop：稳定通道 20.3155.2，latest 通道 20.9373.0 或更高，staggered 通道 19.39161.8 或更高。</p><p>文章写 iOS 和 Android 应用也包含类似测试的代码，这些检查已关闭，相关数据正在删除，后续移动应用更新会去掉这些代码。</p><p>文章写近几个月出现账号滥用上升，包括批量注册假账号并转卖。文章承认加入应用的代码超出测试所需，可能访问并未采集的数据。The Verge 文章发布时间是 2026-12-29T11:11:29+00:00，转述了同一份帮助中心说明。</p><div class="condition"><strong>适用范围：</strong><ul><li>不到 10%、12 月 15 日至 27 日、采集字段和删除安排，都取自 Anthropic 帮助中心，没有独立审计。</li><li>上一公开期写过 20.3155.2 安装包已不含该模块，当时官方更新说明没有解释原因。</li><li>帮助中心页面只有修改时间，没有单独的 datePublished。</li></ul></div><details><summary>展开：背景与补充</summary><ul><li>2026-12-29 期写过 Claude Desktop 20.3155.2 安装包不再包含 Umber Finch 模块，并写当时没有 Anthropic 正式答复。本期新增的是 12 月 29 日帮助中心说明。</li></ul></details><div class="source"><a href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude" target="_blank" rel="noopener noreferrer">Claude Help Center · 一手来源 · 已核对</a><a href="https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner" target="_blank" rel="noopener noreferrer">The Verge · 补充来源 · 已核对</a></div><p class="source-note">核验说明（Claude Help Center）：核验说明（Claude Help Center）：dateModified 是 2026-12-29T00:52:55Z，可见日期是 December 29, 2026。不到 10% 账号、12 月 15 日至 27 日、未读取聊天、采集字段、删除数据和版本号，取自这篇。页面没有单独的发布时间，钟点取自修改时间。</p><p class="source-note">核验说明（The Verge）：核验说明（The Verge）：article:published_time 是 2026-12-29T11:11:29+00:00。文章转述 Anthropic 已移除 Umber Finch 模块，并引用帮助中心说明。范围和版本以帮助中心为准。</p></details></div></article><article class="story" id="event-3" aria-labelledby="event-3-title"><div class="kicker"><span class="tag">行业 · Meta</span><time datetime="2026-12-30T05:56:51+08:00">12.30 05:56 北京时间</time></div><h3 id="event-3-title">纽约时报报道 Meta AI 负责人私人谈话录音</h3><div><p>纽约时报报道，一段夏天私人聚会的录音显示，Meta首席AI官Alexandr Wang称人类愚蠢，并称AI会比人更会创办企业。Wang称发言被断章取义，随后为用词道歉。</p><p class="caveat">限定：录音来自夏天私人活动，Wang称发言被断章取义。</p><div class="source"><a href="https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html" target="_blank" rel="noopener noreferrer">原文 · The New York Times</a></div><details><summary>详细与核验</summary><p>The New York Times 原文地址是 https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html。核验时该站返回 HTTP 403。Philadelphia Inquirer 转载了 Cade Metz 的这篇时报文章，datePublished 是 2026-12-29T16:56:51-05:00。</p><p>转载稿写，纽约时报获得并独立核实了一段录音。录音来自今年夏天面向硅谷创业者的私人活动。Meta 首席 AI 官 Alexandr Wang 在约 45 分钟谈话中谈到 AI 对工作和创业的影响。</p><p>转载稿引述 Wang 的话：We&#x27;re such retards. Humans are so stupid. AI is definitely going to be better at building businesses than humans.</p><p>转载稿写入时报的声明：Wang 称自己是被要求探讨挑衅性情景，这些摘录明显脱离上下文。The Verge 文章发布时间是 2026-12-29T22:44:41+00:00，并写 Wang 随后在 X 上为夏天私人活动中的用词道歉。</p><p>The Verge 写 Greenoaks 创始人 Neil Mehta 称，这场活动由该机构举办，他当时要求 Wang 探讨令人不适的 AI 未来情景。</p><div class="condition"><strong>适用范围：</strong><ul><li>时报原文核验时无法直接打开，引语和声明按费城问询报转载的时报稿核对。</li><li>录音本身没有公开。谈话发生在夏天，公开报道落在本期窗口。</li><li>Wang 称发言被断章取义，这一说法取自他给时报的声明和后续公开回应。</li></ul></div><div class="source"><a href="https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html" target="_blank" rel="noopener noreferrer">The New York Times · 一手来源 · 已核对</a><a href="https://www.inquirer.com/news/nation-world/meta-ai-chief-private-speech-ai-replace-humans-alexandr-wang-zuckerberg-20261229.html" target="_blank" rel="noopener noreferrer">Philadelphia Inquirer · 补充来源 · 已核对</a><a href="https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording" target="_blank" rel="noopener noreferrer">The Verge · 补充来源 · 已核对</a></div><p class="source-note">核验说明（The New York Times）：核验说明（The New York Times）：原文地址对应 2026-12-29 的时报稿。核验时原文站点返回 HTTP 403。转载页 datePublished 是 2026-12-29T16:56:51-05:00，合 2026-12-29T21:56:51+00:00。录音、引语和 Wang 给时报的声明，按这篇转载核对。</p><p class="source-note">核验说明（Philadelphia Inquirer）：核验说明（Philadelphia Inquirer）：datePublished 是 2026-12-29T16:56:51-05:00。页面写作者是 Cade Metz, New York Times，并写 This article originally appeared in the New York Times。</p><p class="source-note">核验说明（The Verge）：核验说明（The Verge）：article:published_time 是 2026-12-29T22:44:41+00:00。文章把录音报道归于纽约时报，并引述 Wang 的声明和道歉，以及 Neil Mehta 对活动性质的说明。</p></details></div></article><article class="story" id="event-4" aria-labelledby="event-4-title"><div class="kicker"><span class="tag">模型 · SimeronAI</span><time datetime="2026-12-29T18:21:28+08:00">12.29 18:21 北京时间</time></div><h3 id="event-4-title">SimeronAI 公开 Marlin-4B 权重</h3><div><p>SimeronAI在Hugging Face放出Marlin-4B。模型卡写这是基于Qwen3.5-4B的模型，4比特量化约2.6GB。作者自评六项考试平均66.0%，并称在M4 Max上约每秒115 token。权重现可下载。</p><p class="caveat">限定：分数是作者自评，没有复测。</p><div class="source"><a href="https://huggingface.co/SimeronAI/Marlin-4B" target="_blank" rel="noopener noreferrer">原文 · Hugging Face</a></div><details><summary>详细与核验</summary><p>Hugging Face 模型 SimeronAI/Marlin-4B 的 createdAt 是 2026-12-29T10:21:28.000Z，lastModified 是 2026-12-29T19:10:53.000Z。主分支第一次提交时间是 2026-12-29T15:11:54.000Z，说明写成 Initial release: Marlin-4B。</p><p>模型卡写 Marlin-4B 是基于 Qwen/Qwen3.5-4B 的 40 亿参数模型，采用有上限的内部推理槽。Q4_K_M 体积写成 2.6 GB。许可证是 Apache-2.0。论文编号是 arXiv:2612.39723。</p><p>模型卡称六项考试 No-Think 平均分 66.0%，Q4_K_M 在 Apple M4 Max 上 114.9 tok/s。同一张表把 Gemma 4 12B 的六项平均分写成 78.0%，高于 Marlin-4B。这些是作者自己的数字，没有复测。</p><p>arXiv 摘要页写 Submitted on 23 Dec 2026，v1 时间是 Wed, 23 Dec 2026 18:46:32 UTC。论文公开早于本期窗口。本期入选依据是 12 月 29 日放出的模型权重。</p><p>GitHub 仓库 simeronAI/marlin 的 created_at 是 2026-12-24T13:38:43Z，pushed_at 是 2026-12-29T19:10:52Z。Hacker News 在 2026-12-29T15:45:09+00:00 链到该仓库，标题写成 2.6 GB 模型超过 Mistral 24B 和 Gemma 12B。模型卡对照表并不支持 Gemma 12B 这一句。</p><div class="condition"><strong>适用范围：</strong><ul><li>66.0%、114.9 tok/s 和 2.6 GB 取自模型卡，没有复测。</li><li>论文 12 月 23 日已提交。本期写的是 12 月 29 日公开的权重。</li><li>Hacker News 标题里超过 Gemma 12B 的说法与模型卡表格不符。</li></ul></div><div class="source"><a href="https://huggingface.co/SimeronAI/Marlin-4B" target="_blank" rel="noopener noreferrer">Hugging Face · 一手来源 · 已核对</a><a href="https://arxiv.org/abs/2612.39723" target="_blank" rel="noopener noreferrer">arXiv · 一手来源 · 已核对</a><a href="https://github.com/simeronAI/marlin" target="_blank" rel="noopener noreferrer">GitHub · 一手来源 · 已核对</a></div><p class="source-note">核验说明（Hugging Face）：核验说明（Hugging Face）：createdAt 是 2026-12-29T10:21:28.000Z，lastModified 是 2026-12-29T19:10:53.000Z。第一次提交是 2026-12-29T15:11:54.000Z。40 亿参数、Qwen3.5-4B、2.6 GB、66.0%、114.9 tok/s、Apache-2.0，取自模型卡。没有复测。</p><p class="source-note">核验说明（arXiv）：核验说明（arXiv）：摘要页写 Submitted on 23 Dec 2026，v1 是 Wed, 23 Dec 2026 18:46:32 UTC。论文时间早于本期窗口，这里只用来核对论文编号和提交日。</p><p class="source-note">核验说明（GitHub）：核验说明（GitHub）：仓库 created_at 是 2026-12-24T13:38:43Z，pushed_at 是 2026-12-29T19:10:52Z。README 写 Marlin-4B 的 2.6 GB、66.0% 和论文编号。Hacker News 采集时间是 2026-12-29T15:45:09+00:00。</p></details></div></article><article class="story" id="event-5" aria-labelledby="event-5-title"><div class="kicker"><span class="tag">行业 · 小鹏</span><time datetime="2026-12-30T04:15:00+08:00">12.30 04:15 北京时间</time></div><h3 id="event-5-title">小鹏 CEO 称人形机器人利润或超过汽车，IRON 计划明年 1 月量产</h3><div><p>小鹏汽车CEO何小鹏对TechCrunch说，人形机器人业务三到四年内利润可能超过汽车。公司计划2027年1月开始量产IRON，先做企业客户。这是访谈里的计划和预期，量产尚未开始。</p><p class="caveat">限定：量产计划在2027年1月，目前还没有开始。</p><div class="source"><a href="https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/" target="_blank" rel="noopener noreferrer">原文 · TechCrunch</a></div><details><summary>详细与核验</summary><p>TechCrunch 订阅源发布时间是 2026-12-29T20:15:00+00:00。页面写成 12:15 PM PST · December 29, 2026。文章是对小鹏创始人兼 CEO 何小鹏的访谈。</p><p>文章写何小鹏预计公司人形机器人业务在三到四年内利润会超过汽车业务。</p><p>文章写小鹏计划在 2027 年 1 月开始量产 IRON 人形机器人，先面向企业客户，再进入消费市场。文章写公司正与服装店、药店和博物馆等潜在客户洽谈迎宾、协助购物和问询等用途。</p><p>文章引述何小鹏称汽车技术里有 75% 可用于人形机器人。文章写量产开始后仍需继续改进软件、运动控制和训练数据。</p><p>文章写何小鹏称机器人会成为第三增长曲线，汽车仍是核心业务。这些是访谈中的计划和预期，不是已经开始的量产。</p><div class="condition"><strong>适用范围：</strong><ul><li>利润预期和 75% 都是何小鹏在访谈中的说法。</li><li>IRON 量产写成 2027 年 1 月的计划，采访时尚未开始。</li><li>事实取自 TechCrunch 访谈，没有小鹏官网同期公告可核对。</li></ul></div><div class="source"><a href="https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/" target="_blank" rel="noopener noreferrer">TechCrunch · 一手来源 · 已核对</a></div><p class="source-note">核验说明（TechCrunch）：核验说明（TechCrunch）：订阅源发布时间是 2026-12-29T20:15:00+00:00。页面写成 12:15 PM PST · December 29, 2026。三到四年利润预期、2027 年 1 月量产计划、企业客户优先和 75%，取自这篇访谈。</p></details></div></article></section></div></main>
+    <footer class="paper-footer">
+      <div class="footer-line"><a href="#top">回到报头 ↑</a></div>
+    </footer>
+  </div>
+</body>
+</html>
