@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="2026 年 12 月 31 日 AI 日报，含 3 条已策展内容。">
+  <title>AI 日报 · 2026 年 12 月 31 日</title>
+  <style>
+    :root {
+      --desk:#e7e3db; --paper:#faf7f0; --ink:#252621; --body:#45463f;
+      --muted:#65665c; --rule:#c7c2b7; --accent:#91472f; --wash:#f0ebe0;
+      --serif:"Songti SC","STSong","Noto Serif CJK SC","SimSun",serif;
+      --display-latin:"Didot","Bodoni 72","Times New Roman",serif;
+      --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
+    }
+    * { box-sizing:border-box; }
+    html { color-scheme:light; scroll-padding-top:24px; }
+    body { margin:0; color:var(--body); background:var(--desk); font:17px/1.85 var(--sans); -webkit-text-size-adjust:100%; }
+    a { color:var(--accent); text-decoration-thickness:1px; text-underline-offset:4px; }
+    a:hover { color:var(--ink); }
+    a:focus-visible, summary:focus-visible { outline:2px solid var(--accent); outline-offset:4px; }
+    p { margin:0 0 14px; }
+    h1,h2,h3 { color:var(--ink); font-family:var(--serif); font-weight:700; }
+    h1,h2,h3,p,li { overflow-wrap:anywhere; }
+    time { font-variant-numeric:tabular-nums; }
+    .skip-link { position:absolute; top:-80px; left:16px; padding:8px 16px; background:var(--paper); z-index:1; }
+    .skip-link:focus { top:12px; }
+    .paper { width:min(1120px,calc(100% - 64px)); margin:32px auto; padding:28px 48px 20px; background:var(--paper); border:1px solid #b9b4a9; box-shadow:0 8px 36px #2526210b; }
+    .edition { color:var(--muted); font-size:13px; letter-spacing:.03em; }
+    .masthead { padding:20px 0 19px; text-align:center; border-bottom:4px double var(--ink); }
+    .masthead h1 { display:flex; justify-content:center; align-items:center; gap:.18em; margin:0; padding-left:3px; font-size:60px; font-weight:400; line-height:1; }
+    .masthead-latin { position:relative; top:.1em; font-family:var(--display-latin); font-size:1.18em; line-height:1; letter-spacing:.035em; margin-right:-.035em; }
+    .masthead-han { font-family:var(--serif); line-height:1; letter-spacing:.04em; margin-right:-.04em; }
+    .masthead p { margin:10px 0 0; padding-left:.26em; color:var(--muted); font-size:11px; letter-spacing:.26em; }
+    .edition-note { margin:15px 0 0; padding:10px 14px; background:var(--wash); border-left:2px solid var(--accent); color:var(--muted); font-size:13px; line-height:1.8; }
+    .reading-index { display:flex; flex-wrap:wrap; align-items:center; gap:0 20px; padding:8px 0 0; font-size:13px; }
+    .reading-index span { color:var(--muted); font-size:12px; }
+    .reading-index a { display:inline-flex; align-items:center; min-height:44px; color:var(--body); text-decoration:none; }
+    .lead { padding:22px 0 25px; border-bottom:2px solid var(--ink); }
+    .kicker { display:flex; align-items:center; flex-wrap:wrap; gap:8px 12px; margin:0 0 11px; color:var(--muted); font-size:13px; line-height:1.6; }
+    .lead .kicker,.story .kicker,.desk-story .kicker { justify-content:center; }
+    .tag { color:var(--accent); font-weight:600; letter-spacing:.05em; }
+    .lead h2 { margin:0 auto 19px; text-align:center; text-wrap:balance; font-size:34px; line-height:1.45; letter-spacing:-.015em; }
+    .lead-copy { max-width:810px; margin:auto; }
+    .condition { margin:16px 0 13px; padding:1px 0 1px 13px; border-left:2px solid var(--rule); font-size:15px; line-height:1.85; }
+    .condition strong { color:var(--ink); }
+    .condition ul { margin:6px 0 0; padding-left:1.15em; }
+    .condition li + li { margin-top:4px; }
+    .source { display:flex; flex-wrap:wrap; align-items:center; gap:2px 18px; margin:5px 0 0; font-size:13px; line-height:1.6; }
+    .source a { display:inline-flex; align-items:center; min-height:40px; gap:7px; }
+    .source a::after { content:"↗"; font-size:12px; }
+    .source-note { margin:0; color:var(--muted); font-size:12px; }
+    .columns { display:grid; grid-template-columns:minmax(0,1.35fr) minmax(0,1fr); gap:32px; padding-top:27px; }
+    .columns--single { display:block; max-width:810px; margin:auto; }
+    .news-column,.desk-column { min-width:0; }
+    .desk-column { padding-left:32px; border-left:1px solid var(--rule); font-size:16px; }
+    .columns--single .desk-column { padding-left:0; border-left:0; }
+    .section-heading { display:flex; align-items:baseline; justify-content:space-between; gap:12px; margin-bottom:21px; padding-bottom:10px; border-bottom:1px solid var(--ink); }
+    .section-heading h2 { margin:0; font-size:24px; line-height:1.35; }
+    .section-heading span { color:var(--muted); font-size:10px; letter-spacing:.1em; }
+    .story + .story,.desk-story + .desk-story { margin-top:22px; padding-top:23px; border-top:1px dashed var(--rule); }
+    .story h3,.desk-story h3 { margin:0 auto 13px; text-align:center; text-wrap:balance; font-size:23px; line-height:1.5; }
+    details { border-top:1px solid var(--rule); margin:15px 0 4px; font-size:15px; }
+    summary { cursor:pointer; min-height:44px; padding:9px 2px; color:var(--accent); font-size:14px; }
+    details[open] summary { margin-bottom:7px; }
+    details ul { margin:0 0 14px; padding-left:21px; }
+    .paper-footer { margin-top:28px; padding-top:15px; border-top:4px double var(--ink); color:var(--muted); font-size:12px; line-height:1.85; }
+    .footer-line { display:flex; justify-content:flex-end; align-items:center; min-height:44px; font-size:11px; }
+    .footer-line a { display:inline-flex; align-items:center; min-height:44px; font-size:12px; letter-spacing:0; }
+    @media (max-width:820px) {
+      .paper { width:calc(100% - 32px); margin:16px auto; padding:24px 28px 16px; }
+      .columns { gap:24px; } .desk-column { padding-left:24px; } .lead h2 { font-size:32px; }
+    }
+    @media (max-width:680px) {
+      body { background:var(--paper); font-size:16px; }
+      .paper { width:100%; margin:0; padding:19px 22px 10px; border:0; box-shadow:none; }
+      .edition { font-size:11px; }
+      .masthead { padding:23px 0 17px; } .masthead h1 { font-size:45px; }
+      .masthead p { padding-left:.2em; font-size:9px; letter-spacing:.2em; }
+      .edition-note { margin-top:13px; padding:10px 12px; font-size:12px; }
+      .reading-index { gap:0 16px; padding-top:4px; } .reading-index span { width:100%; margin-top:12px; }
+      .lead { padding:20px 0; }
+      .lead .kicker,.story .kicker,.desk-story .kicker { justify-content:flex-start; }
+      .lead h2 { text-align:left; font-size:28px; line-height:1.5; margin-bottom:17px; }
+      .story h3,.desk-story h3 { text-align:left; margin-left:0; margin-right:0; }
+      .condition { font-size:14px; padding-left:11px; }
+      .source { gap:0 16px; } .source a { min-height:44px; }
+      .columns { grid-template-columns:minmax(0,1fr); gap:28px; padding-top:24px; }
+      .desk-column { padding-left:0; border-left:0; }
+      .section-heading { margin-bottom:19px; } .section-heading h2 { font-size:23px; }
+      .story h3,.desk-story h3 { font-size:22px; }
+    }
+    @media print {
+      body { background:white; font-size:12pt; }
+      .paper { width:100%; margin:0; padding:0; border:0; box-shadow:none; }
+      .columns { display:block; } .desk-column { border:0; padding:20px 0 0; }
+      .story,.desk-story { break-inside:avoid; } .skip-link,.footer-line a { display:none; }
+    }
+  </style>
+<style>.caveat{margin:0 0 10px;color:var(--muted);font-size:14px;line-height:1.7}</style></head>
+<body id="top">
+  <a class="skip-link" href="#main">跳到正文</a>
+  <div class="paper">
+    <header>
+      <div class="edition"><time datetime="2026-12-31">2026 年 12 月 31 日</time> · 星期四</div>
+      <div class="masthead"><h1><span class="masthead-latin">AI</span> <span class="masthead-han">日报</span></h1><p lang="en">ARTIFICIAL INTELLIGENCE DAILY</p></div>
+      <p class="edition-note">截至 12 月 31 日 08:00（北京时间）。本期收录 3 条窗口内动态。</p>
+    </header>
+    <nav class="reading-index" aria-label="本期阅读目录"><span>本期阅读</span><a href="#event-1">今日焦点</a><a href="#news">新闻速览</a></nav>
+    <main id="main" tabindex="-1"><article class="lead" id="event-1" aria-labelledby="event-1-title"><div class="kicker"><span class="tag">行业 · SpaceX</span><time datetime="2026-12-31T02:35:08+08:00">12.31 02:35 北京时间</time></div><h2 id="event-1-title">纽约时报报道 SpaceX 用 Anthropic 模型训练 Grok，马斯克称已恢复访问</h2><div class="lead-copy"><p>纽约时报报道，SpaceX工程师一年多来用Anthropic模型的回答训练Grok。报道称上月员工访问被停，相关训练项目叫停。马斯克称是他切断访问，几天后已经恢复。</p><p class="caveat">限定：时报原文核验时打不开，细节按转载核对。</p><div class="source"><a href="https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html" target="_blank" rel="noopener noreferrer">原文 · The New York Times</a></div><details><summary>详细与核验</summary><p>纽约时报科技频道 RSS 列出 How Elon Musk Copied Anthropic&#x27;s A.I. and Got Caught，链接是 https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html，pubDate 是 Wed, 30 Dec 2026 18:35:08 +0000，作者是 Grace Kay 和 Cory Weinberg。摘要写 SpaceX 工程师暗中用 Anthropic 模型训练 Grok，Anthropic 发现后访问被切断。</p><p>核验时纽约时报原文返回 HTTP 403。DNYUZ 转载了这篇时报稿，datePublished 是 2026-12-30 15:32:37，并写 The post appeared first on New York Times。转载稿写上个月 SpaceX 和 Tesla 工程师被告知 Anthropic 模型访问 disabled effective immediately。</p><p>转载稿写时报采访了十多名现任和前任 SpaceX 员工。两名知情者称 SpaceX 工程师暗中用 Anthropic 的人工智能训练 Grok。蒸馏指用一个模型的回答训练另一个模型。稿件写 Anthropic 和多数公司的服务条款禁止这种做法。</p><p>转载稿写 Anthropic 高管得知范围后向 SpaceX 投诉，随后 SpaceX 切断员工访问，Tesla 员工也失去访问。SpaceX 还叫停了涉及数百名用 Anthropic 模型训练 Grok 的工作人员的项目。</p><p>转载稿写一年多来 SpaceX 用 Anthropic 模型改进 Grok，每次被切断后另找办法。一月 Tony Wu 在内部备忘录中告诉工程师 Anthropic 已切断访问。部分工程师改用个人账号，之后又改用 Blackbox AI 等第三方服务。</p><p>转载稿写有项目计划收集一百万条 Anthropic 模型完成编程任务的分步示例，约合五千亿 token，团队收集到十万条后停止。有时工程师把 Anthropic 模型的回答直接上传进 Grok。</p><p>转载稿写几天后 Tesla 恢复了 Claude 等工具访问。部分 SpaceX 工程师恢复了访问，但训练 Grok 的人员被永久切断。另一名知情者称 Anthropic 获得了审计 SpaceX 使用其模型的权利。</p><p>转载稿写 Anthropic 预计每月向 SpaceX 支付 30 亿美元租用数据中心算力。SpaceX 和 Tesla 未回应置评请求，Anthropic 和 OpenAI 拒绝置评。</p><p>Hacker News 条目 51121955 发布时间是 2026-12-30T18:09:34+00:00，标题是 SpaceX used Anthropic AI to train Grok，链接指向这篇时报稿。</p><p>Yahoo 转载的路透稿 datePublished 是 2026-12-30T17:00:11+00:00。路透写时报报道 SpaceX 工程师暗中用 Anthropic 模型训练 Grok，并写 SpaceX 股价早盘下跌超过 3%。路透当时写 Anthropic 和 SpaceX 未立即回应置评。</p><p>马斯克随后在 X 发帖。第三方存档页写出时间是 06:14 PM December 30, 2026。帖文写 Grok 训练用了约 130 万亿 token，称少量 Anthropic 编程示例无关紧要。他写自己因所谓 tainted data 争议短暂切断 SpaceX 和 Tesla 对 Anthropic 的使用，并写 they did not cut us off, I cut them off。他写争议很快解决，几天内恢复了访问，并写 Tesla 上周与 Anthropic 签了长期使用协议。</p><p>Business Insider 文章时间是 2026-12-30T19:11:26.594Z，转述马斯克帖文，并写他没有明确否认 Grok 用了 Anthropic 的输出做训练。Engadget 文章 datePublished 是 2026-12-30T18:56:55+00:00，转述时报并写 Anthropic 尚未公开评论这些指控。</p><div class="condition"><strong>适用范围：</strong><ul><li>时报原文核验时无法直接打开，蒸馏经过、内部备忘录和项目规模按 DNYUZ 转载的时报稿核对。</li><li>马斯克承认切断过访问，但把原因写成数据归属争议，并称 Anthropic 编程示例数量很少。他没有逐条否认时报的蒸馏描述。</li><li>Anthropic 在核验时没有公开评论这些指控。</li></ul></div><div class="source"><a href="https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html" target="_blank" rel="noopener noreferrer">The New York Times · 一手来源 · 已核对</a><a href="https://dnyuz.com/2026/12/30/how-elon-musk-copied-anthropics-a-i-and-got-caught/" target="_blank" rel="noopener noreferrer">DNYUZ · 补充来源 · 已核对</a><a href="https://finance.yahoo.com/technology/ai/articles/spacex-covertly-used-anthropic-ai-165400431.html" target="_blank" rel="noopener noreferrer">Reuters · 补充来源 · 已核对</a><a href="https://news.ycombinator.com/item?id=51121955" target="_blank" rel="noopener noreferrer">Hacker News · 补充来源 · 已核对</a><a href="https://elonmuskarchive.org/posts/2138338069463912780" target="_blank" rel="noopener noreferrer">Elon Musk · 补充来源 · 已核对</a></div><p class="source-note">核验说明（The New York Times）：核验说明（The New York Times）：科技频道 RSS 的 pubDate 是 Wed, 30 Dec 2026 18:35:08 +0000，标题是 How Elon Musk Copied Anthropic&#x27;s A.I. and Got Caught，作者是 Grace Kay 和 Cory Weinberg。核验时原文站点返回 HTTP 403。蒸馏、切断访问和项目规模按 DNYUZ 转载的时报稿核对。</p><p class="source-note">核验说明（DNYUZ）：核验说明（DNYUZ）：datePublished 是 2026-12-30 15:32:37。页面写这篇首先刊于 New York Times。disabled effective immediately、一百万人次示例计划、十万条后停止、审计权和每月 30 亿美元算力，取自这篇转载。</p><p class="source-note">核验说明（Reuters）：核验说明（Reuters）：Yahoo 转载页 datePublished 是 2026-12-30T17:00:11+00:00。路透把报道归于纽约时报，并写 SpaceX 股价早盘下跌超过 3%。细节以时报稿为准。</p><p class="source-note">核验说明（Hacker News）：核验说明（Hacker News）：条目 51121955 发布时间是 2026-12-30T18:09:34Z，标题是 SpaceX used Anthropic AI to train Grok，链接指向时报稿。</p><p class="source-note">核验说明（Elon Musk）：核验说明（Elon Musk）：第三方存档页写出时间是 06:14 PM December 30, 2026，这里按美东时间记成 2026-12-30T18:14:00+00:00。切断访问、130 万亿 token、几天内恢复和 Tesla 长期协议，取自这篇存档帖文。X 原帖没有单独打开。</p></details></div></article><div class="columns columns--single"><section class="news-column" id="news" aria-labelledby="news-heading"><div class="section-heading"><h2 id="news-heading">新闻速览</h2><span lang="en">IN BRIEF</span></div><article class="story" id="event-2" aria-labelledby="event-2-title"><div class="kicker"><span class="tag">安全 · Google</span><time datetime="2026-12-30T03:11:00+08:00">12.30 03:11 北京时间</time></div><h3 id="event-2-title">报道称联邦调查局在调查谷歌 Gemini 代码失窃</h3><div><p>金融时报援引知情人士称，联邦调查局正在调查谷歌Gemini代码失窃。谷歌此前只说在与执法部门合作。调查局不确认也不否认立案。被盗是否包括模型权重，谷歌没有说明。</p><p class="caveat">限定：调查局未确认立案，权重是否被盗仍不清楚。</p><div class="source"><a href="https://www.ft.com/content/85a8f4da-e83f-4b60-8903-e438df930d54" target="_blank" rel="noopener noreferrer">原文 · Financial Times</a></div><details><summary>详细与核验</summary><p>The Verge 文章 Google&#x27;s Gemini AI code breach is being investigated by the FBI 的 datePublished 是 2026-12-30T14:28:47+00:00，作者 Jess Weatherbed。文章写金融时报援引一名知情人士称联邦调查局正在调查这起网络攻击，谷歌在与该局合作处理事件。</p><p>The Verge 写 Gemini 4 Hydrogen 和 Carbon 被盗代码的范围仍未确认。谷歌没有回应 The Verge 关于具体拿走了什么的置评请求。文章写谷歌在美国证券交易委员会文件中把这次攻击写成 material cybersecurity incidents。</p><p>金融时报原文地址是 https://www.ft.com/content/85a8f4da-e83f-4b60-8903-e438df930d54。核验时该站返回 HTTP 403。公开检索摘要把这篇的发布时间写成 2026-12-29 19:11 UTC。摘要写谷歌已向联邦调查局报告事件并与该局合作，调查局称既不确认也不否认存在调查。</p><p>NPR 文章发布时间写成 December 30, 2026 12:16 PM ET。文章复述谷歌博客，并写联邦调查局拒绝评论这起调查。</p><p>Alphabet 于 2026-12-29 向美国证券交易委员会提交 8-K，accession 是 0001652044-26-000091，Item 1.05。文件写 12 月 24 日和 25 日测试环境遭入侵，攻击者取得 Gemini 4 Hydrogen 和 Gemini 4 Carbon 的代码副本。文件写正在与执法部门合作，没有点名联邦调查局。签署日期是 December 29, 2026。</p><p>谷歌安全博客 Unauthorized exfiltration from a testing environment 可见日期仍是 Dec 29, 2026。博文写正在与执法部门调查并识别攻击者，没有点名联邦调查局，也没有说明是否拿走模型权重。</p><p>2026-12-30 期已报道谷歌称测试环境遭入侵、Hydrogen 和 Carbon 代码被复制，并写谷歌称正在与执法部门调查。本期新增的是报道点名联邦调查局，以及调查局不确认也不否认。</p><div class="condition"><strong>适用范围：</strong><ul><li>联邦调查局介入取自金融时报对知情人士的转述，以及 The Verge 和 NPR 的跟进。调查局本身不确认也不否认。</li><li>金融时报原文核验时无法直接打开，调查局表态按公开检索摘要和后续报道核对。</li><li>证券交易委员会文件和谷歌博客的日期是 12 月 29 日，上一期没有写入。本期把它们作为背景，用来核对官方仍只写执法部门。</li></ul></div><details><summary>展开：背景与补充</summary><ul><li>2026-12-30 期写过谷歌称测试环境遭入侵，Gemini 4 Hydrogen 和 Carbon 代码被复制，并写谷歌正在与执法部门调查。</li></ul></details><div class="source"><a href="https://www.ft.com/content/85a8f4da-e83f-4b60-8903-e438df930d54" target="_blank" rel="noopener noreferrer">Financial Times · 一手来源 · 已核对</a><a href="https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi" target="_blank" rel="noopener noreferrer">The Verge · 补充来源 · 已核对</a><a href="https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker" target="_blank" rel="noopener noreferrer">NPR · 补充来源 · 已核对</a><a href="https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm" target="_blank" rel="noopener noreferrer">SEC · 一手来源 · 已核对</a><a href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/" target="_blank" rel="noopener noreferrer">Google · 一手来源 · 已核对</a></div><p class="source-note">核验说明（Financial Times）：核验说明（Financial Times）：原文地址对应 FBI investigates theft of Google&#x27;s state of the art AI model。核验时原文站点返回 HTTP 403。公开检索把发布时间写成 2026-12-29 19:11 UTC。调查局介入和不确认不否认，按这篇的公开摘要以及 The Verge、NPR 的转述核对。</p><p class="source-note">核验说明（The Verge）：核验说明（The Verge）：datePublished 是 2026-12-30T14:28:47+00:00。文章把联邦调查局调查归于金融时报的知情人士，并写被盗范围仍未确认。入选依据是这篇落在窗口内的跟进报道。</p><p class="source-note">核验说明（NPR）：核验说明（NPR）：页面写成 December 30, 2026 12:16 PM ET，合 2026-12-30T17:16:00+00:00。文章写联邦调查局拒绝评论这起调查。</p><p class="source-note">核验说明（SEC）：核验说明（SEC）：8-K accession 0001652044-26-000091，Filing Date 是 2026-12-29，Accepted 是 2026-12-29 09:24:27。Item 1.05 写代码副本被取走，并写正在与执法部门合作，没有点名联邦调查局。钟点取自 EDGAR 接受时间。</p><p class="source-note">核验说明（Google）：核验说明（Google）：可见日期仍是 Dec 29, 2026。博文写正在与执法部门调查，没有点名联邦调查局。上一期已用这篇报道入侵本身。</p></details></div></article><article class="story" id="event-3" aria-labelledby="event-3-title"><div class="kicker"><span class="tag">政策 · 加州</span><time datetime="2026-09-30T05:00:00+08:00">09.30 05:00 北京时间</time></div><h3 id="event-3-title">加州客服法将于明年元旦生效，大型企业须提供转人工</h3><div><p>加州一项客服法将于2027年1月1日生效。年收入超过5亿美元的企业须提供转人工入口，并尽量在15分钟内接通真人。聊天机器人不得冒充真人。这项法律已在2026年9月签署。</p><p class="caveat">限定：法律9月已签署，现在进入生效阶段。</p><div class="source"><a href="https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1609" target="_blank" rel="noopener noreferrer">原文 · California Legislative Information</a></div><details><summary>详细与核验</summary><p>华盛顿邮报全国新闻 RSS 列出 I&#x27;d like to speak to a human. In California, that will soon be a right，pubDate 是 Wed, 30 Dec 2026 11:00:01 +0000，作者 Hannah Knowles。摘要写这项针对客服人工智能的法律于 1 月 1 日生效。</p><p>邮报正文写加州通过了全美第一部此类法律，针对被称作 doom loops 和 chatbot purgatory 的客服循环。从 1 月 1 日起，大型公司的客户将有权要求与真人通话。</p><p>加州立法信息站 AB-1609 页面写 Customer service chatbots，Chapter 733。页面写 Approved by Governor September 28, 2026，Filed with Secretary of State September 28, 2026。Date Published 写成 09/29/2026 02:00 PM。</p><p>法案文本把 large private business 定义为全国年总收入超过五亿美元、向客户提供商品和服务的企业。客户指居住在加州的自然人。</p><p>法案第 22626 条禁止大型私营企业把客服聊天机器人说成真人；若合理的人可能误以为在与真人互动，须清楚披露对方是人工智能生成、不是真人。</p><p>法案第 22627 条要求在正常营业时间内，于包括在线聊天机器人和电话在内的客服平台提供简单方式，让客户要求接通客服人员。企业须尽合理努力在提出要求后 15 分钟内接通，或在一个工作日内安排回电或接通。电子邮件、网页联系表和语音留言不适用这 15 分钟要求。</p><p>法案写初次违规民事罚款不超过 5000 美元，此后每次不超过 10000 美元。执法由 public prosecutor 提起，不设立私人诉权。医院相关医疗沟通、消费者信用报告机构、部分电信和供水服务等除外。</p><p>The Independent 文章 datePublished 是 2026-12-30T17:35:42.000Z。文章写法律由 Newsom 在 9 月签署，2027 年 1 月 1 日生效，并复述五亿美元门槛、15 分钟和禁止冒充真人。</p><p>Hacker News 条目 51119124 发布时间是 2026-12-30T14:15:09+00:00，标题与邮报文章相同，链接指向邮报。</p><div class="condition"><strong>适用范围：</strong><ul><li>法律在 2026 年 9 月 28 日签署。本期写的是即将在 2027 年 1 月 1 日生效，不是当天新签署。</li><li>15 分钟是企业须尽的合理努力，法案没有把它写成保证接通。</li><li>五亿美元门槛、披露义务和罚款取自加州立法信息站的法案文本。</li></ul></div><div class="source"><a href="https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1609" target="_blank" rel="noopener noreferrer">California Legislative Information · 一手来源 · 已核对</a><a href="https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/" target="_blank" rel="noopener noreferrer">The Washington Post · 补充来源 · 已核对</a><a href="https://www.independent.co.uk/news/world/americas/california-ai-customer-service-law-b3110280.html" target="_blank" rel="noopener noreferrer">The Independent · 补充来源 · 已核对</a><a href="https://news.ycombinator.com/item?id=51119124" target="_blank" rel="noopener noreferrer">Hacker News · 补充来源 · 已核对</a></div><p class="source-note">核验说明（California Legislative Information）：核验说明（California Legislative Information）：页面写 Date Published: 09/29/2026 02:00 PM，并写州长在 September 28, 2026 批准。五亿美元门槛、转人工、15 分钟、披露义务和罚款，取自这篇法案文本。法律文本日期早于本期窗口，入选依据是即将生效和窗口内的报道。</p><p class="source-note">核验说明（The Washington Post）：核验说明（The Washington Post）：全国新闻 RSS 的 pubDate 是 Wed, 30 Dec 2026 11:00:01 +0000，作者 Hannah Knowles。摘要写法律于 1 月 1 日生效。正文写这是全美第一部此类法律。</p><p class="source-note">核验说明（The Independent）：核验说明（The Independent）：datePublished 是 2026-12-30T17:35:42.000Z。文章写法律 9 月签署、2027 年 1 月 1 日生效，并复述门槛和转人工要求。</p><p class="source-note">核验说明（Hacker News）：核验说明（Hacker News）：条目 51119124 发布时间是 2026-12-30T14:15:09Z，链接指向华盛顿邮报文章。</p></details></div></article></section></div></main>
+    <footer class="paper-footer">
+      <div class="footer-line"><a href="#top">回到报头 ↑</a></div>
+    </footer>
+  </div>
+</body>
+</html>

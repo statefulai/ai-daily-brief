@@ -1,0 +1,341 @@
+{
+  "schema_version": "1",
+  "edition_id": "2026-12-31",
+  "timezone": "Asia/Shanghai",
+  "cutoff_at": "2026-12-31T08:00:00+08:00",
+  "generated_at": "2026-12-31T08:24:43+08:00",
+  "attempt": 1,
+  "status": "published_candidate",
+  "sources": [
+    {
+      "id": "hackernews",
+      "status": "success",
+      "item_count": 30,
+      "error": null
+    },
+    {
+      "id": "github_trending",
+      "status": "success",
+      "item_count": 12,
+      "error": null
+    },
+    {
+      "id": "huggingface",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "hf_papers",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "openai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "anthropic",
+      "status": "success",
+      "item_count": 24,
+      "error": null
+    },
+    {
+      "id": "anthropic_news",
+      "status": "success",
+      "item_count": 27,
+      "error": null
+    },
+    {
+      "id": "google_ai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "huggingface_blog",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "github",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "theverge",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "techcrunch",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "jiqizhixin",
+      "status": "skipped",
+      "item_count": 0,
+      "error": null
+    },
+    {
+      "id": "arxiv_ai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "mistral",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "xai",
+      "status": "success",
+      "item_count": 3,
+      "error": null
+    },
+    {
+      "id": "deepseek",
+      "status": "success",
+      "item_count": 3,
+      "error": null
+    },
+    {
+      "id": "ms_ai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "parliament",
+      "status": "skipped",
+      "item_count": 0,
+      "error": null
+    },
+    {
+      "id": "ruanyf_weekly",
+      "status": "success",
+      "item_count": 20,
+      "error": null
+    },
+    {
+      "id": "reddit",
+      "status": "success",
+      "item_count": 15,
+      "error": null
+    }
+  ],
+  "events": [
+    {
+      "id": "spacex-anthropic-grok-distillation",
+      "placement": "lead",
+      "window": "in_window",
+      "title": "纽约时报报道 SpaceX 用 Anthropic 模型训练 Grok，马斯克称已恢复访问",
+      "kicker": "行业 · SpaceX",
+      "facts": [
+        "纽约时报科技频道 RSS 列出 How Elon Musk Copied Anthropic's A.I. and Got Caught，链接是 https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html，pubDate 是 Wed, 30 Dec 2026 18:35:08 +0000，作者是 Grace Kay 和 Cory Weinberg。摘要写 SpaceX 工程师暗中用 Anthropic 模型训练 Grok，Anthropic 发现后访问被切断。",
+        "核验时纽约时报原文返回 HTTP 403。DNYUZ 转载了这篇时报稿，datePublished 是 2026-12-30 15:32:37，并写 The post appeared first on New York Times。转载稿写上个月 SpaceX 和 Tesla 工程师被告知 Anthropic 模型访问 disabled effective immediately。",
+        "转载稿写时报采访了十多名现任和前任 SpaceX 员工。两名知情者称 SpaceX 工程师暗中用 Anthropic 的人工智能训练 Grok。蒸馏指用一个模型的回答训练另一个模型。稿件写 Anthropic 和多数公司的服务条款禁止这种做法。",
+        "转载稿写 Anthropic 高管得知范围后向 SpaceX 投诉，随后 SpaceX 切断员工访问，Tesla 员工也失去访问。SpaceX 还叫停了涉及数百名用 Anthropic 模型训练 Grok 的工作人员的项目。",
+        "转载稿写一年多来 SpaceX 用 Anthropic 模型改进 Grok，每次被切断后另找办法。一月 Tony Wu 在内部备忘录中告诉工程师 Anthropic 已切断访问。部分工程师改用个人账号，之后又改用 Blackbox AI 等第三方服务。",
+        "转载稿写有项目计划收集一百万条 Anthropic 模型完成编程任务的分步示例，约合五千亿 token，团队收集到十万条后停止。有时工程师把 Anthropic 模型的回答直接上传进 Grok。",
+        "转载稿写几天后 Tesla 恢复了 Claude 等工具访问。部分 SpaceX 工程师恢复了访问，但训练 Grok 的人员被永久切断。另一名知情者称 Anthropic 获得了审计 SpaceX 使用其模型的权利。",
+        "转载稿写 Anthropic 预计每月向 SpaceX 支付 30 亿美元租用数据中心算力。SpaceX 和 Tesla 未回应置评请求，Anthropic 和 OpenAI 拒绝置评。",
+        "Hacker News 条目 51121955 发布时间是 2026-12-30T18:09:34+00:00，标题是 SpaceX used Anthropic AI to train Grok，链接指向这篇时报稿。",
+        "Yahoo 转载的路透稿 datePublished 是 2026-12-30T17:00:11+00:00。路透写时报报道 SpaceX 工程师暗中用 Anthropic 模型训练 Grok，并写 SpaceX 股价早盘下跌超过 3%。路透当时写 Anthropic 和 SpaceX 未立即回应置评。",
+        "马斯克随后在 X 发帖。第三方存档页写出时间是 06:14 PM December 30, 2026。帖文写 Grok 训练用了约 130 万亿 token，称少量 Anthropic 编程示例无关紧要。他写自己因所谓 tainted data 争议短暂切断 SpaceX 和 Tesla 对 Anthropic 的使用，并写 they did not cut us off, I cut them off。他写争议很快解决，几天内恢复了访问，并写 Tesla 上周与 Anthropic 签了长期使用协议。",
+        "Business Insider 文章时间是 2026-12-30T19:11:26.594Z，转述马斯克帖文，并写他没有明确否认 Grok 用了 Anthropic 的输出做训练。Engadget 文章 datePublished 是 2026-12-30T18:56:55+00:00，转述时报并写 Anthropic 尚未公开评论这些指控。"
+      ],
+      "conditions": [
+        "时报原文核验时无法直接打开，蒸馏经过、内部备忘录和项目规模按 DNYUZ 转载的时报稿核对。",
+        "马斯克承认切断过访问，但把原因写成数据归属争议，并称 Anthropic 编程示例数量很少。他没有逐条否认时报的蒸馏描述。",
+        "Anthropic 在核验时没有公开评论这些指控。"
+      ],
+      "background": [],
+      "sources": [
+        {
+          "label": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+          "kind": "primary",
+          "published_at": "2026-12-30T18:35:08+00:00",
+          "verified": true,
+          "note": "核验说明（The New York Times）：科技频道 RSS 的 pubDate 是 Wed, 30 Dec 2026 18:35:08 +0000，标题是 How Elon Musk Copied Anthropic's A.I. and Got Caught，作者是 Grace Kay 和 Cory Weinberg。核验时原文站点返回 HTTP 403。蒸馏、切断访问和项目规模按 DNYUZ 转载的时报稿核对。"
+        },
+        {
+          "label": "DNYUZ",
+          "url": "https://dnyuz.com/2026/12/30/how-elon-musk-copied-anthropics-a-i-and-got-caught/",
+          "kind": "secondary",
+          "published_at": "2026-12-30T15:32:37+00:00",
+          "verified": true,
+          "note": "核验说明（DNYUZ）：datePublished 是 2026-12-30 15:32:37。页面写这篇首先刊于 New York Times。disabled effective immediately、一百万人次示例计划、十万条后停止、审计权和每月 30 亿美元算力，取自这篇转载。"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://finance.yahoo.com/technology/ai/articles/spacex-covertly-used-anthropic-ai-165400431.html",
+          "kind": "secondary",
+          "published_at": "2026-12-30T17:00:11+00:00",
+          "verified": true,
+          "note": "核验说明（Reuters）：Yahoo 转载页 datePublished 是 2026-12-30T17:00:11+00:00。路透把报道归于纽约时报，并写 SpaceX 股价早盘下跌超过 3%。细节以时报稿为准。"
+        },
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51121955",
+          "kind": "secondary",
+          "published_at": "2026-12-30T18:09:34+00:00",
+          "verified": true,
+          "note": "核验说明（Hacker News）：条目 51121955 发布时间是 2026-12-30T18:09:34Z，标题是 SpaceX used Anthropic AI to train Grok，链接指向时报稿。"
+        },
+        {
+          "label": "Elon Musk",
+          "url": "https://elonmuskarchive.org/posts/2138338069463912780",
+          "kind": "secondary",
+          "published_at": "2026-12-30T18:14:00+00:00",
+          "verified": true,
+          "note": "核验说明（Elon Musk）：第三方存档页写出时间是 06:14 PM December 30, 2026，这里按美东时间记成 2026-12-30T18:14:00+00:00。切断访问、130 万亿 token、几天内恢复和 Tesla 长期协议，取自这篇存档帖文。X 原帖没有单独打开。"
+        }
+      ],
+      "lede": "纽约时报报道，SpaceX工程师一年多来用Anthropic模型的回答训练Grok。报道称上月员工访问被停，相关训练项目叫停。马斯克称是他切断访问，几天后已经恢复。",
+      "caveat": "时报原文核验时打不开，细节按转载核对。"
+    },
+    {
+      "id": "google-gemini-fbi-investigation",
+      "placement": "story",
+      "window": "in_window",
+      "title": "报道称联邦调查局在调查谷歌 Gemini 代码失窃",
+      "kicker": "安全 · Google",
+      "facts": [
+        "The Verge 文章 Google's Gemini AI code breach is being investigated by the FBI 的 datePublished 是 2026-12-30T14:28:47+00:00，作者 Jess Weatherbed。文章写金融时报援引一名知情人士称联邦调查局正在调查这起网络攻击，谷歌在与该局合作处理事件。",
+        "The Verge 写 Gemini 4 Hydrogen 和 Carbon 被盗代码的范围仍未确认。谷歌没有回应 The Verge 关于具体拿走了什么的置评请求。文章写谷歌在美国证券交易委员会文件中把这次攻击写成 material cybersecurity incidents。",
+        "金融时报原文地址是 https://www.ft.com/content/85a8f4da-e83f-4b60-8903-e438df930d54。核验时该站返回 HTTP 403。公开检索摘要把这篇的发布时间写成 2026-12-29 19:11 UTC。摘要写谷歌已向联邦调查局报告事件并与该局合作，调查局称既不确认也不否认存在调查。",
+        "NPR 文章发布时间写成 December 30, 2026 12:16 PM ET。文章复述谷歌博客，并写联邦调查局拒绝评论这起调查。",
+        "Alphabet 于 2026-12-29 向美国证券交易委员会提交 8-K，accession 是 0001652044-26-000091，Item 1.05。文件写 12 月 24 日和 25 日测试环境遭入侵，攻击者取得 Gemini 4 Hydrogen 和 Gemini 4 Carbon 的代码副本。文件写正在与执法部门合作，没有点名联邦调查局。签署日期是 December 29, 2026。",
+        "谷歌安全博客 Unauthorized exfiltration from a testing environment 可见日期仍是 Dec 29, 2026。博文写正在与执法部门调查并识别攻击者，没有点名联邦调查局，也没有说明是否拿走模型权重。",
+        "2026-12-30 期已报道谷歌称测试环境遭入侵、Hydrogen 和 Carbon 代码被复制，并写谷歌称正在与执法部门调查。本期新增的是报道点名联邦调查局，以及调查局不确认也不否认。"
+      ],
+      "conditions": [
+        "联邦调查局介入取自金融时报对知情人士的转述，以及 The Verge 和 NPR 的跟进。调查局本身不确认也不否认。",
+        "金融时报原文核验时无法直接打开，调查局表态按公开检索摘要和后续报道核对。",
+        "证券交易委员会文件和谷歌博客的日期是 12 月 29 日，上一期没有写入。本期把它们作为背景，用来核对官方仍只写执法部门。"
+      ],
+      "background": [
+        "2026-12-30 期写过谷歌称测试环境遭入侵，Gemini 4 Hydrogen 和 Carbon 代码被复制，并写谷歌正在与执法部门调查。"
+      ],
+      "sources": [
+        {
+          "label": "Financial Times",
+          "url": "https://www.ft.com/content/85a8f4da-e83f-4b60-8903-e438df930d54",
+          "kind": "primary",
+          "published_at": "2026-12-29T19:11:00+00:00",
+          "verified": true,
+          "note": "核验说明（Financial Times）：原文地址对应 FBI investigates theft of Google's state of the art AI model。核验时原文站点返回 HTTP 403。公开检索把发布时间写成 2026-12-29 19:11 UTC。调查局介入和不确认不否认，按这篇的公开摘要以及 The Verge、NPR 的转述核对。"
+        },
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+          "kind": "secondary",
+          "published_at": "2026-12-30T14:28:47+00:00",
+          "verified": true,
+          "note": "核验说明（The Verge）：datePublished 是 2026-12-30T14:28:47+00:00。文章把联邦调查局调查归于金融时报的知情人士，并写被盗范围仍未确认。入选依据是这篇落在窗口内的跟进报道。"
+        },
+        {
+          "label": "NPR",
+          "url": "https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker",
+          "kind": "secondary",
+          "published_at": "2026-12-30T17:16:00+00:00",
+          "verified": true,
+          "note": "核验说明（NPR）：页面写成 December 30, 2026 12:16 PM ET，合 2026-12-30T17:16:00+00:00。文章写联邦调查局拒绝评论这起调查。"
+        },
+        {
+          "label": "SEC",
+          "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm",
+          "kind": "primary",
+          "published_at": "2026-12-29T14:24:27+00:00",
+          "verified": true,
+          "note": "核验说明（SEC）：8-K accession 0001652044-26-000091，Filing Date 是 2026-12-29，Accepted 是 2026-12-29 09:24:27。Item 1.05 写代码副本被取走，并写正在与执法部门合作，没有点名联邦调查局。钟点取自 EDGAR 接受时间。"
+        },
+        {
+          "label": "Google",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+          "kind": "primary",
+          "published_at": "2026-12-29T14:00:00+00:00",
+          "verified": true,
+          "note": "核验说明（Google）：可见日期仍是 Dec 29, 2026。博文写正在与执法部门调查，没有点名联邦调查局。上一期已用这篇报道入侵本身。"
+        }
+      ],
+      "lede": "金融时报援引知情人士称，联邦调查局正在调查谷歌Gemini代码失窃。谷歌此前只说在与执法部门合作。调查局不确认也不否认立案。被盗是否包括模型权重，谷歌没有说明。",
+      "caveat": "调查局未确认立案，权重是否被盗仍不清楚。"
+    },
+    {
+      "id": "california-ab1609-human-customer-service",
+      "placement": "story",
+      "window": "in_window",
+      "title": "加州客服法将于明年元旦生效，大型企业须提供转人工",
+      "kicker": "政策 · 加州",
+      "facts": [
+        "华盛顿邮报全国新闻 RSS 列出 I'd like to speak to a human. In California, that will soon be a right，pubDate 是 Wed, 30 Dec 2026 11:00:01 +0000，作者 Hannah Knowles。摘要写这项针对客服人工智能的法律于 1 月 1 日生效。",
+        "邮报正文写加州通过了全美第一部此类法律，针对被称作 doom loops 和 chatbot purgatory 的客服循环。从 1 月 1 日起，大型公司的客户将有权要求与真人通话。",
+        "加州立法信息站 AB-1609 页面写 Customer service chatbots，Chapter 733。页面写 Approved by Governor September 28, 2026，Filed with Secretary of State September 28, 2026。Date Published 写成 09/29/2026 02:00 PM。",
+        "法案文本把 large private business 定义为全国年总收入超过五亿美元、向客户提供商品和服务的企业。客户指居住在加州的自然人。",
+        "法案第 22626 条禁止大型私营企业把客服聊天机器人说成真人；若合理的人可能误以为在与真人互动，须清楚披露对方是人工智能生成、不是真人。",
+        "法案第 22627 条要求在正常营业时间内，于包括在线聊天机器人和电话在内的客服平台提供简单方式，让客户要求接通客服人员。企业须尽合理努力在提出要求后 15 分钟内接通，或在一个工作日内安排回电或接通。电子邮件、网页联系表和语音留言不适用这 15 分钟要求。",
+        "法案写初次违规民事罚款不超过 5000 美元，此后每次不超过 10000 美元。执法由 public prosecutor 提起，不设立私人诉权。医院相关医疗沟通、消费者信用报告机构、部分电信和供水服务等除外。",
+        "The Independent 文章 datePublished 是 2026-12-30T17:35:42.000Z。文章写法律由 Newsom 在 9 月签署，2027 年 1 月 1 日生效，并复述五亿美元门槛、15 分钟和禁止冒充真人。",
+        "Hacker News 条目 51119124 发布时间是 2026-12-30T14:15:09+00:00，标题与邮报文章相同，链接指向邮报。"
+      ],
+      "conditions": [
+        "法律在 2026 年 9 月 28 日签署。本期写的是即将在 2027 年 1 月 1 日生效，不是当天新签署。",
+        "15 分钟是企业须尽的合理努力，法案没有把它写成保证接通。",
+        "五亿美元门槛、披露义务和罚款取自加州立法信息站的法案文本。"
+      ],
+      "background": [],
+      "sources": [
+        {
+          "label": "California Legislative Information",
+          "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1609",
+          "kind": "primary",
+          "published_at": "2026-09-29T14:00:00-07:00",
+          "verified": true,
+          "note": "核验说明（California Legislative Information）：页面写 Date Published: 09/29/2026 02:00 PM，并写州长在 September 28, 2026 批准。五亿美元门槛、转人工、15 分钟、披露义务和罚款，取自这篇法案文本。法律文本日期早于本期窗口，入选依据是即将生效和窗口内的报道。"
+        },
+        {
+          "label": "The Washington Post",
+          "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
+          "kind": "secondary",
+          "published_at": "2026-12-30T11:00:01+00:00",
+          "verified": true,
+          "note": "核验说明（The Washington Post）：全国新闻 RSS 的 pubDate 是 Wed, 30 Dec 2026 11:00:01 +0000，作者 Hannah Knowles。摘要写法律于 1 月 1 日生效。正文写这是全美第一部此类法律。"
+        },
+        {
+          "label": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/california-ai-customer-service-law-b3110280.html",
+          "kind": "secondary",
+          "published_at": "2026-12-30T17:35:42.000Z",
+          "verified": true,
+          "note": "核验说明（The Independent）：datePublished 是 2026-12-30T17:35:42.000Z。文章写法律 9 月签署、2027 年 1 月 1 日生效，并复述门槛和转人工要求。"
+        },
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51119124",
+          "kind": "secondary",
+          "published_at": "2026-12-30T14:15:09+00:00",
+          "verified": true,
+          "note": "核验说明（Hacker News）：条目 51119124 发布时间是 2026-12-30T14:15:09Z，链接指向华盛顿邮报文章。"
+        }
+      ],
+      "lede": "加州一项客服法将于2027年1月1日生效。年收入超过5亿美元的企业须提供转人工入口，并尽量在15分钟内接通真人。聊天机器人不得冒充真人。这项法律已在2026年9月签署。",
+      "caveat": "法律9月已签署，现在进入生效阶段。"
+    }
+  ],
+  "contribution_count": 0,
+  "failure": null,
+  "content_hash": "sha256:c250e7641a7ad37f966589063d152a298005281519d9b9c0af87f69b4088ccf5"
+}
