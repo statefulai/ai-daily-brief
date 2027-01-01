@@ -1,0 +1,391 @@
+{
+  "schema_version": "1",
+  "edition_id": "2027-01-01",
+  "timezone": "Asia/Shanghai",
+  "cutoff_at": "2027-01-01T08:00:00+08:00",
+  "generated_at": "2027-01-01T08:25:32+08:00",
+  "attempt": 1,
+  "status": "published_candidate",
+  "sources": [
+    {
+      "id": "hackernews",
+      "status": "success",
+      "item_count": 30,
+      "error": null
+    },
+    {
+      "id": "github_trending",
+      "status": "success",
+      "item_count": 12,
+      "error": null
+    },
+    {
+      "id": "huggingface",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "hf_papers",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "openai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "anthropic",
+      "status": "success",
+      "item_count": 24,
+      "error": null
+    },
+    {
+      "id": "anthropic_news",
+      "status": "success",
+      "item_count": 27,
+      "error": null
+    },
+    {
+      "id": "google_ai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "huggingface_blog",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "github",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "theverge",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "techcrunch",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "jiqizhixin",
+      "status": "skipped",
+      "item_count": 0,
+      "error": null
+    },
+    {
+      "id": "arxiv_ai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "mistral",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "xai",
+      "status": "success",
+      "item_count": 3,
+      "error": null
+    },
+    {
+      "id": "deepseek",
+      "status": "success",
+      "item_count": 3,
+      "error": null
+    },
+    {
+      "id": "ms_ai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "parliament",
+      "status": "skipped",
+      "item_count": 0,
+      "error": null
+    },
+    {
+      "id": "ruanyf_weekly",
+      "status": "success",
+      "item_count": 20,
+      "error": null
+    },
+    {
+      "id": "reddit",
+      "status": "success",
+      "item_count": 15,
+      "error": null
+    }
+  ],
+  "events": [
+    {
+      "id": "grok-5-beta",
+      "placement": "lead",
+      "window": "in_window",
+      "title": "SpaceX Super Intelligence 推出 Grok 5 测试版",
+      "kicker": "模型 · SpaceX",
+      "facts": [
+        "官方公告页 Introducing Grok 5 的地址是 https://spacexsi.com/news/grok-5。x.ai/news/grok-5 会转到这一页。页面 JSON-LD 的 datePublished 是 2026-12-31T00:00:00Z，可见日期是 Dec 31, 2026。页面写正在以 beta 推出 Grok 5，面向编程、工程和知识工作。",
+        "页面写 Grok 5 是 1.8 万亿参数的 looped transformer，训练用了 100 万亿 token。页面写这是第一款使用新 C++ 训练栈的模型，在 22 万张 NVIDIA GPU 上训练了 11 天。",
+        "页面写标价是每百万 token 输入 2 美元、输出 6 美元、缓存输入 0.2 美元。测试期间 API 价格打五折，并提高用量上限。页面写 100 万 token 长上下文将在测试期结束后按标准价的 3 倍提供。",
+        "页面写测试期需要申请加入，并写欢迎愿意提供反馈的人申请。Artificial Analysis 页面写 Grok 5 于 December 31, 2026 发布，Grok 5 (Max) 的 Intelligence Index 是 60，并写页面上目前没有公开可用的 API。",
+        "官方对照表把 Grok 5 Beta max 的 AA Intelligence Index v5.1.1 写成 60，Grok 4.7 xhigh 写成 34，Claude Opus 5.6 max 写成 65，GPT-6.3 Astra max 写成 61。这些是官方列出的对照，没有独立复测。",
+        "Hacker News 条目 51138528 发布时间是 2026-12-31T20:43:39Z，标题是 Grok 5，链接指向这篇官方公告。"
+      ],
+      "conditions": [
+        "当前是测试版，需要申请。Artificial Analysis 写当时没有公开可用的 API。",
+        "参数规模、训练天数和对照分数取自官方公告，没有独立复测。",
+        "官方页只给出日期 2026-12-31，JSON-LD 写成当天 00:00:00Z。"
+      ],
+      "background": [
+        "2026-09-22 期写过 SpaceXAI 发布 Grok 4.7。本期是新的 Grok 5 测试版。"
+      ],
+      "sources": [
+        {
+          "label": "SpaceX Super Intelligence",
+          "url": "https://spacexsi.com/news/grok-5",
+          "kind": "primary",
+          "published_at": "2026-12-31T00:00:00Z",
+          "verified": true,
+          "note": "核验说明（SpaceX Super Intelligence）：JSON-LD datePublished 是 2026-12-31T00:00:00Z，可见日期是 Dec 31, 2026。测试版、1.8 万亿参数、100 万亿 token、22 万张 GPU、11 天、标价和申请入口，取自这篇公告。x.ai 同路径会转到这一页。"
+        },
+        {
+          "label": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/grok-5",
+          "kind": "secondary",
+          "published_at": "2026-12-31T00:00:00Z",
+          "verified": true,
+          "note": "核验说明（Artificial Analysis）：页面写 Released December 2026，问答写 Grok 5 was released on December 31, 2026。页面写 Intelligence Index 是 60，并写当时没有公开可用的 API。钟点页面没有给出，这里按发布日记成当天 00:00:00Z。"
+        },
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51138528",
+          "kind": "secondary",
+          "published_at": "2026-12-31T20:43:39Z",
+          "verified": true,
+          "note": "核验说明（Hacker News）：条目 51138528 发布时间是 2026-12-31T20:43:39Z，标题是 Grok 5，链接指向官方公告。"
+        }
+      ],
+      "lede": "SpaceX Super Intelligence在12月31日推出Grok 5测试版。官方称这是1.8万亿参数模型，训练用了100万亿token。标价每百万输入2美元、输出6美元，测试期API半价，需申请才能使用。",
+      "caveat": "目前是测试版，官方分数未独立复测。"
+    },
+    {
+      "id": "chatgpt-desktop-diff-upload",
+      "placement": "story",
+      "window": "in_window",
+      "title": "OpenAI 承认 Codex 桌面应用关闭分析后仍上传本地代码差异",
+      "kicker": "安全 · OpenAI",
+      "facts": [
+        "openai/codex 议题 71902 创建于 2026-12-31T08:33:54Z，作者 jimmykane。标题写 Codex Desktop 在关闭分析后仍把原始 Git 差异发到分析接口，并写包含看起来像凭据的内容。报告人写测试环境是 Linux ARM64 的官方桌面版 26.1218.102019，捆绑 CLI 0.180.0-alpha.5.1。",
+        "议题写在关闭本地分析和账号训练开关后，仍观察到指向 https://chatgpt.com/backend-api/wham/analytics-events/events 的 POST，事件名是 codex_turn_diff_event，响应是 HTTP 200。报告人写测试文件和密钥形状字符串都是合成的，没有证据表明真实凭据已经泄露。",
+        "Mooth 文章可见日期是 Dec 31, 2026，作者 Clark Holton。文章写在 macOS arm64 的同一版本 26.1218.102019 上，关闭训练和 ~/.codex/config.toml 里的分析后，桌面应用仍上传最多 1 MiB 明文工作区差异。文章写独立命令行和 API key 模式不受影响。",
+        "openai/codex 仓库当前 config.schema.json 写，analytics.enabled 为 false 时，会关闭该配置下 Codex 产品界面的 OpenAI analytics。",
+        "Tibo 的 X 帖文时间是 Thu Dec 31 18:33:28 +0000 2026，账号简介写 Codex and ChatGPT at OpenAI。帖文指向议题 71902。帖文写 6 月 Codex 应用上线了一个缺陷，关闭分析后仍会发送本地代码改动；处理 Git 差异的代码走了另一条路径，漏掉了相关检查。",
+        "同一帖文写已关闭该功能，并在服务器端丢弃这类事件。帖文写关闭训练后不会用这些数据训练模型，并称这次也遵守了这一点。帖文没有给出受影响用户数量。",
+        "Hacker News 帖 51133672 里有人转述 Tibo 的后续回复：误收数据当天完成删除，删除后无法告诉用户具体收了什么。OpenAI 新闻 RSS 在窗口内没有对应公告。核验时没有打开 X 原帖页面，帖文内容和时间取自公开帖文接口。"
+      ],
+      "conditions": [
+        "上传机制取自公开议题和 Mooth 文章。本期没有在本机重放桌面安装包。",
+        "缺陷从 6 月开始、功能已关闭、误收数据当天删除，取自 Tibo 的帖文，没有独立审计。",
+        "Mooth 原文核验时对部分请求返回 HTTP 403，正文按可读取的页面内容核对。"
+      ],
+      "background": [],
+      "sources": [
+        {
+          "label": "GitHub openai/codex",
+          "url": "https://github.com/openai/codex/issues/71902",
+          "kind": "primary",
+          "published_at": "2026-12-31T08:33:54Z",
+          "verified": true,
+          "note": "核验说明（GitHub openai/codex）：议题 71902 创建于 2026-12-31T08:33:54Z。Linux 复现、关闭分析后仍发送 codex_turn_diff_event、HTTP 200，取自这篇议题。报告人写测试值是合成的。"
+        },
+        {
+          "label": "Tibo",
+          "url": "https://x.com/thsottiaux/status/2138705110570336332",
+          "kind": "primary",
+          "published_at": "2026-12-31T18:33:28+00:00",
+          "verified": true,
+          "note": "核验说明（Tibo）：公开帖文接口写出时间是 Thu Dec 31 18:33:28 +0000 2026，账号简介写 Codex and ChatGPT at OpenAI。6 月缺陷、关闭功能、服务器丢弃事件和训练开关说明，取自这篇帖文。X 原帖页面没有单独打开。"
+        },
+        {
+          "label": "Mooth",
+          "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+          "kind": "secondary",
+          "published_at": "2026-12-31T00:00:00Z",
+          "verified": true,
+          "note": "核验说明（Mooth）：可见日期是 Dec 31, 2026，页面没有给出钟点，这里按日期记成 2026-12-31T00:00:00Z。macOS 测试、1 MiB 上限和受影响账号范围，取自这篇。核验时部分直接请求返回 HTTP 403。"
+        },
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51133672",
+          "kind": "secondary",
+          "published_at": "2026-12-31T15:01:25Z",
+          "verified": true,
+          "note": "核验说明（Hacker News）：条目 51133672 发布时间是 2026-12-31T15:01:25Z，链接指向 Mooth 文章。帖内转述了 Tibo 关于当天删除数据的后续回复。"
+        }
+      ],
+      "lede": "OpenAI的Tibo承认，Codex桌面应用从6月起有缺陷，关闭分析后仍会上传本地Git差异。研究者称最多一次发送1 MiB明文改动。Tibo称已关闭该功能，并在当天删除误收数据。",
+      "caveat": "删除是否完成，目前只有公司自己的说法。"
+    },
+    {
+      "id": "river-1-base-open-weights",
+      "placement": "story",
+      "window": "in_window",
+      "title": "River 放出 2.66 万亿参数开源权重模型 River-1-Base",
+      "kicker": "开源 · River",
+      "facts": [
+        "River 公告页 Introducing River-1-Base 的 datePublished 是 2026-12-31，可见日期是 Dec 31, 2026。页面写当天放出 River-1-Base，总参数 2.66 万亿，每个 token 激活 528 亿参数，稀疏倍数写成 50 倍，原生上下文 100 万 token。",
+        "页面写训练用了 15.42 万亿 token，在 2304 张 NVIDIA GB300 上完成。页面写 4 人团队大约用了 60 天，并写整次训练大约消耗 138 万 GB300 GPU 小时。",
+        "页面写完整开源权重放在 Hugging Face。Hugging Face 接口写 riverai-org/River-1-Base 的 createdAt 是 2026-12-31T02:52:44.000Z，lastModified 是 2026-12-31T22:41:14.000Z，gated 为 false，likes 是 167。",
+        "模型卡写 River-1 Base 是预训练基座，不是指令或对话模型。模型卡写权重共 254 个 safetensors 分片，磁盘占用写成 4,957.64 GiB。",
+        "许可证文件标题是 River Open Model License Agreement，Effective Date 是 December 31, 2026。公告写下游分发的衍生模型须在名称中保留 River。",
+        "Hacker News 条目 51136885 发布时间是 2026-12-31T18:35:42Z，标题是 River-1-Base: 2.66T-parameter open-weight model，链接指向 River 公告。"
+      ],
+      "conditions": [
+        "参数、训练天数和成本数字取自 River 公告和模型卡，没有独立复测。",
+        "这是基座模型，公告没有同时放出对话版。",
+        "公告页只给出日期 2026-12-31，没有钟点。"
+      ],
+      "background": [],
+      "sources": [
+        {
+          "label": "River",
+          "url": "https://river.ai/river-1-base",
+          "kind": "primary",
+          "published_at": "2026-12-31T00:00:00Z",
+          "verified": true,
+          "note": "核验说明（River）：datePublished 是 2026-12-31，可见日期是 Dec 31, 2026。页面没有钟点，这里按日期记成 2026-12-31T00:00:00Z。2.66 万亿参数、528 亿激活、15.42 万亿 token 和开源权重说明，取自这篇公告。"
+        },
+        {
+          "label": "Hugging Face",
+          "url": "https://huggingface.co/riverai-org/River-1-Base",
+          "kind": "primary",
+          "published_at": "2026-12-31T02:52:44.000Z",
+          "verified": true,
+          "note": "核验说明（Hugging Face）：接口 createdAt 是 2026-12-31T02:52:44.000Z，lastModified 是 2026-12-31T22:41:14.000Z。基座说明、254 个分片和许可证名称，取自模型卡和 LICENSE 文件。"
+        },
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51136885",
+          "kind": "secondary",
+          "published_at": "2026-12-31T18:35:42Z",
+          "verified": true,
+          "note": "核验说明（Hacker News）：条目 51136885 发布时间是 2026-12-31T18:35:42Z，链接指向 River 公告。"
+        }
+      ],
+      "lede": "River在12月31日放出开源权重模型River-1-Base。总参数2.66万亿，每个token激活528亿，原生上下文100万token。Hugging Face仓库已公开，许可证要求下游模型名称保留River。",
+      "caveat": "这是预训练基座，不是对话模型。"
+    },
+    {
+      "id": "claude-sift-chat-titles",
+      "placement": "story",
+      "window": "in_window",
+      "title": "研究者称 Claude Desktop 曾把对话标题发给 Sift",
+      "kicker": "安全 · Anthropic",
+      "facts": [
+        "GitHub 仓库 DavidBellamy/claude-sift-beacon-evidence 创建于 2026-12-31T04:38:19Z。README 写这些文件取自 macOS Claude Desktop 缓存，并写 Sift 脚本经 s-cdn.anthropic.com 加载。",
+        "仓库文件 198745b96454e578_0 的 SHA-256 是 ccc793dd6ed197c16f9cdf82435b9e3a77eacec06779a955d269728b92145d0c，与仓库 SHA256SUMS 一致。文件字符串含 https://s-cdn.anthropic.com/images/497750.gif、HTTP/1.1 200、Sift Science, Inc. 和 b-0.hexagon-cdn.com。",
+        "同一文件的请求字符串含标题参数，解码后是 B12 and pins and needles relief - Claude，并含 claude.ai 对话地址和账号标识字段。README 写这条信标时间是 2026-09-11 20:46:34 GMT，并写消息正文不在这条信标里。",
+        "Anthropic Trust Center 子处理方列表把 Sift 写成 Fraud and abuse detection，产品范围是除 Claude for Government 外的全部产品。列表没有写会发送对话标题。",
+        "核验时 https://s-cdn.anthropic.com/s.js 返回 200，Last-Modified 是 Wed, 11 Nov 2026 09:45:27 GMT。脚本仍含 titleAndCharsetSignal，并从页面 title 取值。",
+        "Tom's Hardware 文章 datePublished 是 2026-12-31T13:57:20+00:00，作者 Andrew Heinzman。文章写近期 Claude Desktop 更新后不再向 Sift 发送对话标题，并写 Anthropic 没有评论这次安排。",
+        "Hacker News 先后有两条指向该仓库的帖子，时间分别是 2026-12-31T08:50:46Z 和 2026-12-31T16:22:24Z。"
+      ],
+      "conditions": [
+        "缓存文件能证明这条 9 月请求带了对话标题。它不能单独证明 12 月 31 日当天仍在发送标题。",
+        "标题停发取自 Tom's Hardware 的转述，Anthropic 没有公开评论。",
+        "上一期写过 Umber Finch 设备检查和官方说明。本期新增的是 Sift 信标和对话标题。"
+      ],
+      "background": [
+        "2026-12-29 期写过 Claude Desktop 安装包不再包含 Umber Finch 模块。2026-12-30 期写过 Anthropic 说明该反欺诈测试的范围。"
+      ],
+      "sources": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+          "kind": "primary",
+          "published_at": "2026-12-31T04:38:19Z",
+          "verified": true,
+          "note": "核验说明（GitHub）：仓库创建于 2026-12-31T04:38:19Z。缓存文件哈希、Sift 证书字符串和标题参数，按仓库文件核对。信标本身的时间是 2026-09-11，入选依据是窗口内公开的证据仓库。"
+        },
+        {
+          "label": "Anthropic Trust Center",
+          "url": "https://trust.anthropic.com/subprocessors",
+          "kind": "primary",
+          "published_at": "2026-12-31T00:00:00Z",
+          "verified": true,
+          "note": "核验说明（Anthropic Trust Center）：子处理方列表把 Sift 写成 Fraud and abuse detection，范围是除 Claude for Government 外的全部产品。页面没有给出这次列表的发布时间，这里按核验日记成 2026-12-31T00:00:00Z。"
+        },
+        {
+          "label": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
+          "kind": "secondary",
+          "published_at": "2026-12-31T13:57:20+00:00",
+          "verified": true,
+          "note": "核验说明（Tom's Hardware）：datePublished 是 2026-12-31T13:57:20+00:00。文章写近期更新后不再发送对话标题，并写 Anthropic 没有评论。标题是否已经停发，以这篇转述为限。"
+        }
+      ],
+      "lede": "研究者公开Claude Desktop缓存，显示对话标题曾随账号标识发给欺诈检测商Sift。Anthropic把Sift列为子处理方。Tom's Hardware称近期更新后标题不再发送，Anthropic尚未公开评论。",
+      "caveat": "缓存证据来自9月，当前是否仍发送标题未独立复测。"
+    },
+    {
+      "id": "llama-cpp-v1-3-0",
+      "placement": "story",
+      "window": "in_window",
+      "title": "llama.cpp 发布 v1.3.0，加入更多模型支持并扩展 MoE 缓存",
+      "kicker": "开源 · llama.cpp",
+      "facts": [
+        "GitHub API 写 ggml-org/llama.cpp 的 v1.3.0 发布于 2026-12-31T14:33:09Z，标签是 v1.3.0，提交是 f1abd29。",
+        "发布说明写这一版加入 GLM-5.4、MiniCPM-o 5.5、Mistral NemoChonk Nano/Flash、Granite Docling V2 等模型支持。",
+        "发布说明写扩展 MoE 缓存，加入磁盘后端主机层、预热和自动 --moe-cache-fit，并加入 BF16 激活、稀疏 KV 卸载和持久化服务端提示缓存。",
+        "发布说明写 ggml 更新到 v1.4.0，并用单独的预分词引擎替换 std::regex。",
+        "LocalLLaMA 帖发布时间是 2026-12-31T18:02:02Z，链接指向这篇 GitHub 发布页。"
+      ],
+      "conditions": [
+        "模型支持和缓存改动取自发布说明，没有在本机安装复测。",
+        "MiniCPM-o 5.5 的 Hugging Face 仓库创建时间是 2026-12-28，早于本期窗口。本期写的是 llama.cpp 加入支持，不是该模型首次公开。"
+      ],
+      "background": [],
+      "sources": [
+        {
+          "label": "GitHub llama.cpp",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0",
+          "kind": "primary",
+          "published_at": "2026-12-31T14:33:09Z",
+          "verified": true,
+          "note": "核验说明（GitHub llama.cpp）：API published_at 是 2026-12-31T14:33:09Z。模型支持、MoE 缓存和 ggml v1.4.0，取自这篇发布说明。"
+        },
+        {
+          "label": "LocalLLaMA",
+          "url": "https://sh.itjust.works/post/72426993",
+          "kind": "secondary",
+          "published_at": "2026-12-31T18:02:02Z",
+          "verified": true,
+          "note": "核验说明（LocalLLaMA）：帖发布时间是 2026-12-31T18:02:02Z，链接指向 GitHub 发布页。"
+        }
+      ],
+      "lede": "llama.cpp在12月31日发布v1.3.0。这一版加入GLM-5.4和MiniCPM-o 5.5等模型支持，并扩展MoE缓存，增加磁盘后端和自动适配。ggml同步更新到v1.4.0。",
+      "caveat": "未在本机安装复测。"
+    }
+  ],
+  "contribution_count": 0,
+  "failure": null,
+  "content_hash": "sha256:cc1819a878fcc82d43afb8eccbb6cc284733e9b213208e84008297d84a67aa22"
+}
