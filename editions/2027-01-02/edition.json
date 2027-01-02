@@ -1,0 +1,300 @@
+{
+  "schema_version": "1",
+  "edition_id": "2027-01-02",
+  "timezone": "Asia/Shanghai",
+  "cutoff_at": "2027-01-02T08:00:00+08:00",
+  "generated_at": "2027-01-02T08:19:41.833264+08:00",
+  "attempt": 1,
+  "status": "published_candidate",
+  "sources": [
+    {
+      "id": "hackernews",
+      "status": "success",
+      "item_count": 28,
+      "error": null
+    },
+    {
+      "id": "github_trending",
+      "status": "success",
+      "item_count": 12,
+      "error": null
+    },
+    {
+      "id": "huggingface",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "hf_papers",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "openai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "anthropic",
+      "status": "success",
+      "item_count": 24,
+      "error": null
+    },
+    {
+      "id": "anthropic_news",
+      "status": "success",
+      "item_count": 27,
+      "error": null
+    },
+    {
+      "id": "google_ai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "huggingface_blog",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "github",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "theverge",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "techcrunch",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "jiqizhixin",
+      "status": "skipped",
+      "item_count": 0,
+      "error": null
+    },
+    {
+      "id": "arxiv_ai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "mistral",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "xai",
+      "status": "success",
+      "item_count": 3,
+      "error": null
+    },
+    {
+      "id": "deepseek",
+      "status": "success",
+      "item_count": 3,
+      "error": null
+    },
+    {
+      "id": "ms_ai",
+      "status": "success",
+      "item_count": 10,
+      "error": null
+    },
+    {
+      "id": "parliament",
+      "status": "skipped",
+      "item_count": 0,
+      "error": null
+    },
+    {
+      "id": "ruanyf_weekly",
+      "status": "success",
+      "item_count": 20,
+      "error": null
+    },
+    {
+      "id": "reddit",
+      "status": "success",
+      "item_count": 15,
+      "error": null
+    }
+  ],
+  "events": [
+    {
+      "id": "anthropic-sift-official-admission",
+      "placement": "lead",
+      "window": "in_window",
+      "title": "Anthropic 承认曾把 Claude 对话标题和部分位置数据发给 Sift",
+      "kicker": "安全 · Anthropic",
+      "facts": [
+        "Claude Help Center 文章标题是 Chat titles and location data erroneously shared with our fraud prevention provider。JSON-LD 只有 dateModified，值为 2027-01-01T02:04:16Z。页面时间元素写 Updated today，可见日期是 January 1, 2027。页面没有 datePublished。",
+        "文章写 Anthropic 无意中把对话、项目和作品标题发给用于识别虚假账号和欺诈的供应商 Sift。少数情况下还共享了手机位置数据。文章写 Sift 不需要这些数据，公司本不该发送。",
+        "文章写多数标题是 Claude 自动生成的短摘要，但也可能逐字引用提示词，用户也可以直接改标题。文章写完整对话没有发送。文章写 Sift 保证不用这些标题数据训练模型。",
+        "文章写这些标题没有从 Claude API、Amazon Bedrock、Google Vertex AI、Microsoft Foundry、Claude Code 命令行、第三方模式下的 Claude Desktop，以及 Claude for Government 发出。",
+        "文章列出受影响范围：网页版和 Claude Desktop 的全部套餐，2024 年 6 月到 2026 年 12 月；网页版 Claude Code，2026 年 1 月到 5 月；Claude Desktop 上的 Claude Code，2026 年 1 月到 12 月；网页和桌面端的 Claude Duet，2026 年 9 月到 12 月。",
+        "文章写如果用户从带预填提示词的链接打开 Claude，页面地址可能包含该提示词。Claude Console 的页面地址可能包含搜索文本、用量筛选，或共享 Playground 链接里的提示词开头。API 请求和回复没有共享。",
+        "文章写如果用户给了 Claude 手机应用位置权限，Sift 可能收集了 2025 年 9 月到 2026 年 7 月期间发布的应用中的设备位置。",
+        "文章要求 iOS 和 Android 用户确认应用版本是 1.260709 或更新，网页和桌面用户刷新已打开的标签并重启 Claude Desktop。文章写公司正在审计发给其他供应商的数据，并会继续更新这一页。",
+        "The Verge 文章 datePublished 是 2027-01-01T16:56:47+00:00，作者 Emma Roth。文章转述同一份说明，并写向 Anthropic 进一步询问时对方拒绝置评。"
+      ],
+      "conditions": [
+        "帮助中心没有给出受影响用户数量，也没有给出钟点以外的首次发布时间。窗口依据是 dateModified 2027-01-01T02:04:16Z。",
+        "位置数据只写在用户授予手机应用位置权限、且应用发布于 2025 年 9 月到 2026 年 7 月的情况下。",
+        "完整对话未发送，取自 Anthropic 自己的说明，没有独立审计。"
+      ],
+      "background": [
+        "2027-01-01 期写过研究者称 Claude Desktop 曾把对话标题发给 Sift，并写当时 Anthropic 没有公开评论。本期新增的是官方承认、持续时间、位置数据和修复要求。"
+      ],
+      "sources": [
+        {
+          "label": "Claude Help Center",
+          "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+          "kind": "primary",
+          "published_at": "2027-01-01T02:04:16Z",
+          "verified": true,
+          "note": "核验说明（Claude Help Center）：JSON-LD 只有 dateModified，值为 2027-01-01T02:04:16Z，页面写 Updated today，可见日期是 January 1, 2027。没有 datePublished。误发标题和位置、受影响产品与时间、未发送完整对话、应用版本 1.260709，取自这篇。"
+        },
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "kind": "secondary",
+          "published_at": "2027-01-01T16:56:47+00:00",
+          "verified": true,
+          "note": "核验说明（The Verge）：datePublished 是 2027-01-01T16:56:47+00:00，作者 Emma Roth。文章转述 Anthropic 的说明，并写进一步询问时对方拒绝置评。"
+        }
+      ],
+      "lede": "Anthropic在帮助中心承认，曾误把Claude对话、项目和作品标题发给反欺诈商Sift，部分手机应用还可能发送过位置。网页和桌面全套餐从2024年6月持续到2026年12月。用户需更新手机应用，或刷新网页并重启桌面端。",
+      "caveat": "完整对话未发送。帮助中心没有给出受影响用户数。"
+    },
+    {
+      "id": "ny-raise-act-in-effect",
+      "placement": "story",
+      "window": "in_window",
+      "title": "纽约 RAISE 法案生效，前沿模型开发者须登记并报告重大安全事件",
+      "kicker": "政策 · 纽约",
+      "facts": [
+        "纽约州金融服务局新闻稿可见日期是 January 1, 2027。页面时间元素 datetime 是 2027-01-01T10:40:55-05:00。新闻稿写州长 Kathy Hochul 当天宣布 Responsible AI Safety and Education（RAISE）法案已经生效。",
+        "新闻稿写从当日起，在纽约运营的前沿人工智能开发者须向州政府登记，并遵守安全、透明和报告要求，其中包括通过 RAISE Portal 在 72 小时内报告重大安全事件。",
+        "新闻稿写该门户在 2026 年 11 月上线，现在公众也可以向 DIGIT 报告疑似重大安全事件。",
+        "新闻稿列出前沿开发者须做的事：72 小时内向 DIGIT 报告重大安全事件；若事件造成死亡或严重人身伤害的紧迫风险，24 小时内通知有关当局；发布新的或有实质差异的前沿模型时公布透明度报告。",
+        "新闻稿写大型前沿开发者还须制定、实施并公布人工智能安全框架和透明度报告，向 DIGIT 提交季度灾难性风险评估，向 DIGIT 登记，至少每两年提交一次披露声明，并缴纳评估费用。",
+        "新闻稿写 DIGIT 当天公布已登记为大型前沿开发者的公司：Anthropic PBC、Google LLC、Meta Platforms, Inc.、Microsoft Corporation、OpenAI OpCo, LLC、SpaceX Super Intelligence LLC。",
+        "新闻稿写从 2028 年起，DIGIT 将发布年度报告，汇总收到的事件报告。",
+        "The Verge 综述 datePublished 是 2027-01-01T13:00:00+00:00，把 RAISE 法案写成要求前沿模型开发者公布安全框架，并向总检察长报告重大安全事件。新闻稿写的执行机构是设在金融服务局内的 DIGIT。"
+      ],
+      "conditions": [
+        "72 小时、24 小时和登记要求取自金融服务局新闻稿。新闻稿没有写出前沿模型的算力门槛。",
+        "The Verge 把报告对象写成总检察长。新闻稿写的是向 DIGIT 报告。正文以新闻稿为准。",
+        "已登记名单是 DIGIT 当天公布的大型前沿开发者，不是全部前沿开发者名单。"
+      ],
+      "background": [],
+      "sources": [
+        {
+          "label": "New York DFS",
+          "url": "https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20270101",
+          "kind": "primary",
+          "published_at": "2027-01-01T10:40:55-05:00",
+          "verified": true,
+          "note": "核验说明（New York DFS）：可见日期是 January 1, 2027，页面 datetime 是 2027-01-01T10:40:55-05:00。法案生效、登记、72 小时报告、大型开发者额外义务和六家已登记公司，取自这篇新闻稿。"
+        },
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+          "kind": "secondary",
+          "published_at": "2027-01-01T13:00:00+00:00",
+          "verified": true,
+          "note": "核验说明（The Verge）：datePublished 是 2027-01-01T13:00:00+00:00。综述把 RAISE 法案列入 2027 年生效的规则。报告对象的写法与金融服务局新闻稿不同，事实以新闻稿为准。"
+        }
+      ],
+      "lede": "纽约州宣布RAISE法案当天生效。在该州运营的前沿模型开发者须登记，并在72小时内报告重大安全事件。已登记的大型开发者包括OpenAI、Anthropic、谷歌、Meta、微软和SpaceX Super Intelligence。",
+      "caveat": "新闻稿没有写出前沿模型的算力门槛。"
+    },
+    {
+      "id": "colorado-california-ai-rules-operative",
+      "placement": "story",
+      "window": "in_window",
+      "title": "科罗拉多自动决策法和加州内容来源规定开始施行",
+      "kicker": "政策 · 美国州法",
+      "facts": [
+        "科罗拉多州议会 SB26-189 页面写州长在 05/14/2026 签署。页面摘要写，从 2027 年 1 月 1 日起，用于实质影响重大决定的自动决策技术开发者，须向部署方提供预期用途、训练数据类别、已知限制，以及使用和人工复核说明。",
+        "同一摘要写，部署方须在自动决策技术作出造成不利结果的重大决定后 30 天内，向消费者提供该技术所起作用的简明说明。消费者可以要求更正事实错误的个人数据，并在不利结果后要求有意义的人工复核和重新考虑。",
+        "同一摘要写，总检察长按欺骗性商业行为执法；在 2030 年 1 月 1 日前启动执法前，须给予 60 天改正机会；该法不创设新的私人诉权。",
+        "科罗拉多 2026 年会期法律第 131 章写，除另有规定外，该法于 2027 年 1 月 1 日生效，并适用于当天及以后作出的重大决定。同一节写，部分条款在通过时生效。批准日期写 May 14, 2026。",
+        "加州商业与职业法典第 22757.3.1 条写，大型在线平台须检测内容是否带有来源数据，向用户显示这些数据是否表明内容由生成式人工智能生成或实质性修改、或由采集设备采集，并允许用户查看来源数据。条文写本条于 2027 年 1 月 1 日开始施行，并由 2026 年第 856 章 AB 2713 修正，生效日期是 2027 年 1 月 1 日。",
+        "加州商业与职业法典第 22757.3.2 条写，生成式人工智能系统托管平台不得明知而提供未按规定放置披露的生成式系统。条文写本条于 2027 年 1 月 1 日开始施行。",
+        "The Verge 综述 datePublished 是 2027-01-01T13:00:00+00:00，把科罗拉多 SB 26-189 以及加州 AB 2713、AB 853 列入 2027 年生效的规则。"
+      ],
+      "conditions": [
+        "科罗拉多法在 2026 年 5 月 14 日签署。本期写的是 2027 年 1 月 1 日生效，不是当天新签署。",
+        "科罗拉多部分条款在通过时已经生效。正文写的是开发者说明义务和整法生效安排。",
+        "加州立法信息站对直接请求返回 HTTP 403。条文内容按可读取的法典页面核对。",
+        "大型在线平台的具体用户数门槛，这次没有从定义条款单独核对，正文不写用户数。"
+      ],
+      "background": [
+        "2026-10-01 期写过加州签署 AB 2713 等透明法案。2026-12-31 期写过加州客服法将于元旦生效。本期写的是科罗拉多自动决策法和加州来源披露、托管披露规定开始施行。"
+      ],
+      "sources": [
+        {
+          "label": "Colorado General Assembly",
+          "url": "https://leg.colorado.gov/bills/sb26-189",
+          "kind": "primary",
+          "published_at": null,
+          "verified": true,
+          "note": "核验说明（Colorado General Assembly）：页面写州长在 05/14/2026 签署。从 2027 年 1 月 1 日起的开发者说明义务、30 天不利结果说明、人工复核、60 天改正期和无新私人诉权，取自这篇法案摘要。页面没有给出这次页面本身的发布时间。"
+        },
+        {
+          "label": "Colorado Session Laws",
+          "url": "https://leg.colorado.gov/laws/session-laws/SB26-189/131/download",
+          "kind": "primary",
+          "published_at": null,
+          "verified": true,
+          "note": "核验说明（Colorado Session Laws）：第 131 章写除另有规定外该法于 January 1, 2027 生效，适用于当天及以后的重大决定，部分条款在通过时生效。批准日期是 May 14, 2026。文件没有单独的发布时间。"
+        },
+        {
+          "label": "California Legislative Information",
+          "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22757.3.1.",
+          "kind": "primary",
+          "published_at": null,
+          "verified": true,
+          "note": "核验说明（California Legislative Information）：第 22757.3.1 条写大型在线平台须检测、展示并允许查看来源数据，本条于 January 1, 2027 开始施行，并由 AB 2713 修正。直接请求返回 HTTP 403，条文按可读取的法典页面核对。页面没有钟点。"
+        },
+        {
+          "label": "California Legislative Information",
+          "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22757.3.2.",
+          "kind": "primary",
+          "published_at": null,
+          "verified": true,
+          "note": "核验说明（California Legislative Information）：第 22757.3.2 条写托管平台不得明知而提供未按规定披露的生成式系统，本条于 January 1, 2027 开始施行。直接请求返回 HTTP 403，条文按可读取的法典页面核对。"
+        },
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+          "kind": "secondary",
+          "published_at": "2027-01-01T13:00:00+00:00",
+          "verified": true,
+          "note": "核验说明（The Verge）：datePublished 是 2027-01-01T13:00:00+00:00。综述把这几项州法列入 2027 年生效规则。具体义务以州议会和法典文本为准。"
+        }
+      ],
+      "lede": "科罗拉多SB26-189从当天起生效，用于重大决定的自动决策工具开发者须向部署方提供用途、训练数据类别和已知限制。加州两项规定同日开始施行：大型平台须检测并展示内容来源信息，托管平台不得明知而提供未按规定披露的生成式系统。",
+      "caveat": "科罗拉多部分条款在签署时已生效。"
+    }
+  ],
+  "contribution_count": 0,
+  "failure": null,
+  "content_hash": "sha256:45ae6d8cf9e96e35ffd3f209d334788d1bf7f455661d9970adb67149b709d889"
+}
